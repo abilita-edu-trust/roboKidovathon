@@ -16,7 +16,7 @@ export const KID_TEAMS = 5;
 export const KID_TEAM_SIZE = 4;
 
 /** Kid InnoHack registration closes at the end of 3 December 2026, Swedish time (the database stops it then too:
- *  fut_inno_innohack_settings.kid_ideas_close_at). Guardians confirm by 5 December 2026 at 10:00. */
+ *  fut_inno_innohack_settings.kid_ideas_close_at). Guardians confirm by 12 December 2026 at 09:00. */
 export const KID_REGISTRATION_CLOSE_AT = '2026-12-03T23:59:59+01:00';
 export const KID_REGISTRATION_CLOSE = { en: '3 December 2026 at 23:59 Swedish time', sv: '3 december 2026 kl. 23.59 svensk tid' };
 export const kidRegistrationClosed = (now: number = Date.now()): boolean => now > Date.parse(KID_REGISTRATION_CLOSE_AT);
@@ -193,7 +193,7 @@ export function innohackTracks(register: (tab: string) => string): ProgrammeTrac
       scheduleHeading: bi('Kid InnoHack programme', 'Program för Kid InnoHack'),
       schedule: [
         row(bi('By 3 December 2026', 'Senast 3 december 2026'), bi('Register', 'Anmälan'),
-          bi('Closes at 23:59 Swedish time. Each child’s guardian confirms by email by 5 December, 10:00.', 'Stänger kl. 23.59 svensk tid. Varje barns vårdnadshavare bekräftar via e-post senast 5 december kl. 10.00.')),
+          bi('Register by 23:59 Swedish time. Each child’s guardian confirms by email by 12 December, 09:00.', 'Anmäl senast kl. 23.59 svensk tid. Varje barns vårdnadshavare bekräftar via e-post senast 12 december kl. 09.00.')),
         row(bi('5 December 2026, 11:00–12:00', '5 december 2026 kl. 11.00–12.00'), bi('Kickoff at MISV', 'Kickoff på MISV'),
           bi('Challenge release, team formation, NABC and understanding the problem.', 'Utmaningarna presenteras, lagen bildas, NABC och att förstå problemet.')),
         row(bi('7 December 2026, 17:30–18:30', '7 december 2026 kl. 17.30–18.30'), bi('Checkpoint 1 (online)', 'Avstämning 1 (digitalt)'),

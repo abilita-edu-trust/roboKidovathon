@@ -236,8 +236,8 @@ const KidFields: React.FC<FieldsProps> = ({ v, set, ctx }) => {
       <Section title={L('Guardian confirmation', 'Vårdnadshavarens bekräftelse')} icon={ShieldCheck}>
         <Note>
           {L(
-            `After you send this, each child’s parent or guardian gets an email with a secure link to confirm that the child takes part, by 5 December 2026 at 10:00 Swedish time. There are ${KID_PLACES} places: the organisers confirm each child’s place and team by email after that.`,
-            `När du har skickat får varje barns förälder eller vårdnadshavare ett mejl med en säker länk för att bekräfta att barnet deltar, senast den 5 december 2026 kl. 10.00 svensk tid. Det finns ${KID_PLACES} platser: arrangörerna bekräftar sedan varje barns plats och lag via e-post.`,
+            `After you send this, each child’s parent or guardian gets an email with a secure link to confirm that the child takes part, by 12 December 2026 at 09:00 Swedish time. There are ${KID_PLACES} places: the organisers confirm each child’s place and team by email after that.`,
+            `När du har skickat får varje barns förälder eller vårdnadshavare ett mejl med en säker länk för att bekräfta att barnet deltar, senast den 12 december 2026 kl. 09.00 svensk tid. Det finns ${KID_PLACES} platser: arrangörerna bekräftar sedan varje barns plats och lag via e-post.`,
           )}
         </Note>
         <label className="flex items-start gap-2.5 cursor-pointer select-none">
@@ -322,8 +322,8 @@ export const kidForm: FormDef = {
   done: (ctx, v) => ({
     title: ctx.L('Thanks! Now the guardians confirm', 'Tack! Nu bekräftar vårdnadshavarna'),
     body: ctx.L(
-      `Each child’s parent or guardian has an email with a link to confirm by 5 December 2026 at 10:00 Swedish time. The organisers then form five teams of four and confirm each child’s place and team by email. A copy is on its way to ${str(v.email)}.`,
-      `Varje barns förälder eller vårdnadshavare har fått ett mejl med en länk för att bekräfta senast den 5 december 2026 kl. 10.00 svensk tid. Arrangörerna bildar sedan fem lag med fyra barn och bekräftar varje barns plats och lag via e-post. En kopia är på väg till ${str(v.email)}.`,
+      `Each child’s parent or guardian has an email with a link to confirm by 12 December 2026 at 09:00 Swedish time. The organisers then form five teams of four and confirm each child’s place and team by email. A copy is on its way to ${str(v.email)}.`,
+      `Varje barns förälder eller vårdnadshavare har fått ett mejl med en länk för att bekräfta senast den 12 december 2026 kl. 09.00 svensk tid. Arrangörerna bildar sedan fem lag med fyra barn och bekräftar varje barns plats och lag via e-post. En kopia är på väg till ${str(v.email)}.`,
     ),
   }),
 };

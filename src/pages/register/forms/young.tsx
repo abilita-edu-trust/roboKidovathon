@@ -182,8 +182,8 @@ const YoungFields: React.FC<FieldsProps> = ({ v, set, ctx }) => {
           <>
             <Note>
               {L(
-                'Your parent or guardian gets an email with a link to confirm that you may take part, by 10 December 2026 at 12:00 Swedish time.',
-                'Din förälder eller vårdnadshavare får ett mejl med en länk för att bekräfta att du får delta, senast den 10 december 2026 kl. 12.00 svensk tid.',
+                'Your parent or guardian gets an email with a link to confirm that you may take part, by 12 December 2026 at 09:00 Swedish time.',
+                'Din förälder eller vårdnadshavare får ett mejl med en länk för att bekräfta att du får delta, senast den 12 december 2026 kl. 09.00 svensk tid.',
               )}
             </Note>
             <Grid>
@@ -202,8 +202,8 @@ const YoungFields: React.FC<FieldsProps> = ({ v, set, ctx }) => {
 const guardianLine = (v: Values, ctx: FormCtx) =>
   v.under18 === 'yes'
     ? ctx.L(
-        ` Your parent or guardian (${str(v.guardianEmail)}) now gets an email to confirm by 10 December 2026 at 12:00.`,
-        ` Din förälder eller vårdnadshavare (${str(v.guardianEmail)}) får nu ett mejl för att bekräfta senast den 10 december 2026 kl. 12.00.`,
+        ` Your parent or guardian (${str(v.guardianEmail)}) now gets an email to confirm by 12 December 2026 at 09:00.`,
+        ` Din förälder eller vårdnadshavare (${str(v.guardianEmail)}) får nu ett mejl för att bekräfta senast den 12 december 2026 kl. 09.00.`,
       )
     : '';
 

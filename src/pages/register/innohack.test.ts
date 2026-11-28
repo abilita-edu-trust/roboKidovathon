@@ -245,17 +245,17 @@ describe('Future InnoHack pages, shared track data and programme section', () =>
     expect(CITY_SITES.riga.site.hero.facts).toContainEqual({ label: 'FINAL DATE', value: '6 FEBRUARY 2027' });
   });
 
-  it('tells senders that guardians confirm by 5 December 2026 at 10:00 Swedish time', () => {
+  it('tells senders that guardians confirm by 12 December 2026 at 09:00 Swedish time', () => {
     const done = kidForm.done(ctxFor({ programme: 'hack', track: 'kid', role: 'school', activity: 'kid-idea' }), { email: 'a@b.se' });
-    expect(done.body).toContain('by 5 December 2026 at 10:00 Swedish time');
+    expect(done.body).toContain('by 12 December 2026 at 09:00 Swedish time');
   });
 });
 
 describe('privacy notice (approved 21 November 2026)', () => {
-  it('is published, at the version the database records with each guardian confirmation (2026-11-26)', async () => {
+  it('is published, at the version the database records with each guardian confirmation (2026-11-28)', async () => {
     const { PRIVACY_NOTICE_APPROVED, PRIVACY_VERSION } = await import('../PrivacyNoticePage');
     expect(PRIVACY_NOTICE_APPROVED).toBe(true);
-    expect(PRIVACY_VERSION).toBe('2026-11-26');
+    expect(PRIVACY_VERSION).toBe('2026-11-28');
   });
 
   it('covers the organisations, legal basis, guardian and photo consent, retention and deletion, in English and Swedish', async () => {
@@ -272,14 +272,14 @@ describe('privacy notice (approved 21 November 2026)', () => {
       }
     }
     const text = JSON.stringify(PRIVACY_SECTIONS);
-    expect(text).toContain('5 December 2026 at 10:00 Swedish time');
+    expect(text).toContain('12 December 2026 at 09:00 Swedish time');
     // The controller and the one contact address for data requests.
     expect(text).toContain('INIAC is the data controller');
     expect(text.match(/contact@iniac\.se/g)?.length).toBeGreaterThanOrEqual(5);
     expect(text).not.toMatch(/robokidovation\.se/);
     expect(text).toContain('until 12 December 2027');
     expect(text).toContain('until 12 December 2028');
-    expect(text).toContain('5 december 2026 kl. 10.00 svensk tid');
+    expect(text).toContain('12 december 2026 kl. 09.00 svensk tid');
   });
 });
 
@@ -308,19 +308,26 @@ describe('idea deadline 1 December 2026 and no fees in the registration forms (v
     expect(ideaForm.intro(ctxFor({ programme: 'hack', track: 'young', role: 'team', activity: 'idea' }))).toContain('Ideas close on 1 December 2026 at 23:59 Swedish time.');
     expect(ideaForm.intro(ctxFor({ programme: 'hack', role: 'team', activity: 'idea' }))).not.toContain('December');
     const done = kidForm.done(ctxFor({ programme: 'hack', track: 'kid', role: 'team', activity: 'kid-idea' }), { email: 'a@b.se' });
-    expect(done.body).toContain('by 5 December 2026 at 10:00');
+    expect(done.body).toContain('by 12 December 2026 at 09:00');
   });
 
-  it('closes Kid InnoHack after 3 December 2026 23:59 Swedish time, whatever the Site CMS switch says', async () => {
-    const { kidRegistrationClosed, innohackTracks } = await import('../../content/sections/innohack');
-    const { closeKidAfterDeadline } = await import('../../content/innohackContext');
-    const before = Date.parse('2026-12-03T23:59:00+01:00');
-    const after = Date.parse('2026-12-04T00:00:30+01:00');
-    expect([kidRegistrationClosed(before), kidRegistrationClosed(after)]).toEqual([false, true]);
-    const open = innohackTracks((t) => t).map((t) => (t.id === 'kid' ? { ...t, registrationOpen: true } : t));
-    expect(closeKidAfterDeadline(open, before).find((t) => t.id === 'kid')!.registrationOpen).toBe(true);
-    const closed = closeKidAfterDeadline(open, after);
-    expect(closed.find((t) => t.id === 'kid')).toMatchObject({ registrationOpen: false, closedMessage: { en: 'Registration closed on 3 December 2026' } });
-    expect(closed.find((t) => t.id === 'young')!.registrationOpen).toBe(true);
+  it('keeps Kid and Young InnoHack open after their deadlines (3 and 7 December 2026); only the Site CMS switch closes them', async () => {
+    const { innohackTracksFrom } = await import('../../content/innohackContext');
+    const { journeyDefaults } = await import('../../content/sections/journey');
+    const after = Date.parse('2026-12-10T12:00:00+01:00');
+    vi.useFakeTimers();
+    vi.setSystemTime(after);
+    try {
+      // The organisers' switches as they are live (both on), then Kid switched off.
+      const withSwitches = (kid: boolean) => {
+        const j = JSON.parse(JSON.stringify(journeyDefaults(VFI_SITE)));
+        for (const p of j.programmes) for (const t of p.tracks ?? []) t.registrationOpen = t.id === 'kid' ? kid : true;
+        return [{ id: 'journey', type: 'journey', visible: true, data: j }] as never;
+      };
+      expect(innohackTracksFrom(withSwitches(true)).map((t) => [t.id, t.registrationOpen])).toEqual([['kid', true], ['young', true]]);
+      expect(innohackTracksFrom(withSwitches(false)).map((t) => [t.id, t.registrationOpen])).toEqual([['kid', false], ['young', true]]);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
