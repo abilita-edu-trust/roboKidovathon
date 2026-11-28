@@ -180,6 +180,6 @@ describe('what the details form sends', () => {
     expect(done.body).not.toMatch(/first choice|guarantee/i);
     expect(youngForm.submitLabel(ctxFor(young({ team: 'create' })))).toBe('Start the team');
     const minorDone = youngForm.done(ctxFor(young({ team: 'individual' })), { email: 'kim@example.com', under18: 'yes', guardianEmail: 'maria@example.com' });
-    expect(minorDone.body).toMatch(/maria@example\.com\) now gets an email to confirm by 10 December 2026 at 12:00/);
+    expect(minorDone.body).toMatch(/maria@example\.com\) now gets an email to confirm by 12 December 2026 at 09:00/);
   });
 });
