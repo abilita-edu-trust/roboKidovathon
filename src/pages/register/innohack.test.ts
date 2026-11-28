@@ -311,16 +311,23 @@ describe('idea deadline 1 December 2026 and no fees in the registration forms (v
     expect(done.body).toContain('by 5 December 2026 at 10:00');
   });
 
-  it('closes Kid InnoHack after 3 December 2026 23:59 Swedish time, whatever the Site CMS switch says', async () => {
-    const { kidRegistrationClosed, innohackTracks } = await import('../../content/sections/innohack');
-    const { closeKidAfterDeadline } = await import('../../content/innohackContext');
-    const before = Date.parse('2026-12-03T23:59:00+01:00');
-    const after = Date.parse('2026-12-04T00:00:30+01:00');
-    expect([kidRegistrationClosed(before), kidRegistrationClosed(after)]).toEqual([false, true]);
-    const open = innohackTracks((t) => t).map((t) => (t.id === 'kid' ? { ...t, registrationOpen: true } : t));
-    expect(closeKidAfterDeadline(open, before).find((t) => t.id === 'kid')!.registrationOpen).toBe(true);
-    const closed = closeKidAfterDeadline(open, after);
-    expect(closed.find((t) => t.id === 'kid')).toMatchObject({ registrationOpen: false, closedMessage: { en: 'Registration closed on 3 December 2026' } });
-    expect(closed.find((t) => t.id === 'young')!.registrationOpen).toBe(true);
+  it('keeps Kid and Young InnoHack open after their deadlines (3 and 7 December 2026); only the Site CMS switch closes them', async () => {
+    const { innohackTracksFrom } = await import('../../content/innohackContext');
+    const { journeyDefaults } = await import('../../content/sections/journey');
+    const after = Date.parse('2026-12-10T12:00:00+01:00');
+    vi.useFakeTimers();
+    vi.setSystemTime(after);
+    try {
+      // The organisers' switches as they are live (both on), then Kid switched off.
+      const withSwitches = (kid: boolean) => {
+        const j = JSON.parse(JSON.stringify(journeyDefaults(VFI_SITE)));
+        for (const p of j.programmes) for (const t of p.tracks ?? []) t.registrationOpen = t.id === 'kid' ? kid : true;
+        return [{ id: 'journey', type: 'journey', visible: true, data: j }] as never;
+      };
+      expect(innohackTracksFrom(withSwitches(true)).map((t) => [t.id, t.registrationOpen])).toEqual([['kid', true], ['young', true]]);
+      expect(innohackTracksFrom(withSwitches(false)).map((t) => [t.id, t.registrationOpen])).toEqual([['kid', false], ['young', true]]);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
