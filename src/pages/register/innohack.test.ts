@@ -283,29 +283,29 @@ describe('privacy notice (approved 21 November 2026)', () => {
   });
 });
 
-describe('idea deadline 1 December 2026 and no fees in the registration forms (vfi and IBK)', () => {
+describe('idea deadline 7 December 2026 and no fees in the registration forms (vfi and IBK)', () => {
   it('hides the participation-fee box under every form on vfi and IBK; Riga, Eskilstuna and Växjö already do', () => {
     expect(VFI_SITE.intake.showFees).toBe(false);
     expect(CITY_SITES.ibk.site.intake.showFees).toBe(false);
     for (const s of ['riga', 'esk', 'vxo'] as const) expect(CITY_SITES[s].site.intake.showFees).toBe(false);
   });
 
-  it('names 3 December 2026 for Kid InnoHack registration, and 1 December 2026 for the public ideas', async () => {
+  it('names 3 December 2026 for Kid InnoHack registration, and 7 December 2026 for the public ideas', async () => {
     const { innohackTracks, IDEAS_CLOSE_AT, KID_REGISTRATION_CLOSE_AT } = await import('../../content/sections/innohack');
-    expect(IDEAS_CLOSE_AT).toBe('2026-12-01T23:59:59+01:00');
+    expect(IDEAS_CLOSE_AT).toBe('2026-12-07T23:59:59+01:00');
     expect(KID_REGISTRATION_CLOSE_AT).toBe('2026-12-03T23:59:59+01:00');
     const kid = innohackTracks((t) => `/register?tab=${t}`)[0];
     expect(kid.schedule[0].date).toEqual({ en: 'By 3 December 2026', sv: 'Senast 3 december 2026' });
     expect(JSON.stringify(kid)).not.toMatch(/Växhuset|Five ideas|selected/);
     const all = () => true;
     expect(activityChoices('hack', all, { track: 'kid', role: 'team' })[0].desc.en).toContain('Register by 3 December');
-    expect(activityChoices('hack', all, { track: 'kid', role: 'team' })[1].desc.en).toContain('by 1 December 2026');
+    expect(activityChoices('hack', all, { track: 'kid', role: 'team' })[1].desc.en).toContain('by 7 December 2026');
     const young = activityChoices('hack', all, { track: 'young', role: 'team' }).find((c) => c.id === 'idea')!;
-    expect(young.desc.en).toBe('Share an idea by 1 December 2026; approved ideas go up for everyone to vote on.');
+    expect(young.desc.en).toBe('Share an idea by 7 December 2026; approved ideas go up for everyone to vote on.');
     // Other hackathons (Riga, Växjö) keep the plain card.
     expect(activityChoices('hack', all, { role: 'team' }).find((c) => c.id === 'idea')!.desc.en).not.toContain('December');
     const { ideaForm } = await import('./forms/idea');
-    expect(ideaForm.intro(ctxFor({ programme: 'hack', track: 'young', role: 'team', activity: 'idea' }))).toContain('Ideas close on 1 December 2026 at 23:59 Swedish time.');
+    expect(ideaForm.intro(ctxFor({ programme: 'hack', track: 'young', role: 'team', activity: 'idea' }))).toContain('Ideas close on 7 December 2026 at 23:59 Swedish time.');
     expect(ideaForm.intro(ctxFor({ programme: 'hack', role: 'team', activity: 'idea' }))).not.toContain('December');
     const done = kidForm.done(ctxFor({ programme: 'hack', track: 'kid', role: 'team', activity: 'kid-idea' }), { email: 'a@b.se' });
     expect(done.body).toContain('by 12 December 2026 at 09:00');

@@ -281,7 +281,7 @@ export const VFI_SITE: SiteConfig = {
     ),
     register: { label: same('REGISTER SCHOOL, ASSOCIATION OR TEAM'), target: 'register' },
     copyright: '© 2026 VÄSTERÅS FUTURE INNOVATORS · INDISK BARNKLUBB VÄSTERÅS',
-    adminHref: null,
+    adminHref: 'https://iniac.se/auth',
   },
 
   volunteerCta: {

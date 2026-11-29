@@ -1,32 +1,6 @@
 import { supabase } from './supabase';
 import type { IdeasCityFilter } from '../context/SiteContext';
 
-export interface IdeaSubmission {
-  id: string;
-  public_id: string;
-  student_name: string;
-  student_age?: number | null;
-  student_grade?: string | null;
-  contact_email: string;
-  contact_phone?: string | null;
-  school_name: string;
-  school_id?: string | null;
-  country_slug: string;
-  city_slug: string;
-  city_name?: string | null;
-  country_name?: string | null;
-  idea_title: string;
-  idea_description?: string | null;
-  photo_url?: string | null;
-  voice_note_url?: string | null;
-  video_url?: string | null;
-  video_type?: 'file' | 'link' | 'none';
-  category?: string;
-  status: 'pending' | 'approved' | 'rejected';
-  votes_count: number;
-  created_at: string;
-}
-
 export interface SubmitIdeaPayload {
   student_name: string;
   /** Site language when sent; the receipt email uses it. */
@@ -47,6 +21,8 @@ export interface SubmitIdeaPayload {
   video_url?: string | null;
   video_type?: 'file' | 'link' | 'none';
   category?: string;
+  /** Kid InnoHack or Young InnoHack: which programme's form the idea came from. */
+  track?: IdeaTrack | null;
   problem_statement?: string;
   beneficiaries?: string;
   develop_further?: string;
@@ -129,29 +105,46 @@ export async function submitIdea(payload: SubmitIdeaPayload) {
   return data as { id: string; public_id: string; school_mapped: boolean; status: string };
 }
 
-// The only idea columns the public may read (migration 0014); contact details stay private.
-const PUBLIC_IDEA_COLUMNS =
-  'id, public_id, student_name, school_name, country_slug, city_slug, city_name, country_name, idea_title, idea_description, photo_url, voice_note_url, video_url, video_type, category, status, votes_count, created_at';
+export type IdeaTrack = 'kid' | 'young';
 
-/** Fetch approved ideas for public showcase & voting, optionally for one city's site. */
-export async function fetchApprovedIdeas(filter?: IdeasCityFilter): Promise<IdeaSubmission[]> {
-  let query = supabase
-    .from('idea_submissions')
-    .select(PUBLIC_IDEA_COLUMNS)
-    .eq('status', 'approved');
-  if (filter?.only) {
-    query = query.eq('country_slug', filter.only.countrySlug).eq('city_slug', filter.only.citySlug);
-  } else if (filter?.exclude?.length) {
-    query = query.not('city_slug', 'in', `(${filter.exclude.join(',')})`);
-  }
-  const { data, error } = await query.order('votes_count', { ascending: false });
+/**
+ * One idea as the public sees it: only what an organiser has approved and published in the Admin Panel.
+ * Names, ages, grades, contact details, voice notes and videos are never part of it: the database function
+ * fut_inno_public_ideas returns nothing else, and the ideas table itself is closed to the public.
+ */
+export interface PublicIdea {
+  id: string;
+  public_id: string;
+  track: IdeaTrack | null;
+  title: string;
+  problem: string | null;
+  solution: string | null;
+  image_url: string | null;
+  school_name: string;
+  country_slug: string;
+  city_slug: string;
+  votes_count: number;
+  published_at: string;
+}
 
+/** Published ideas for the public vote (most votes first), optionally for one city's site. vfi and IBK read the same list. */
+export async function fetchApprovedIdeas(filter?: IdeasCityFilter): Promise<PublicIdea[]> {
+  const { data, error } = await supabase.rpc('fut_inno_public_ideas');
   if (error) {
-    console.error('Fetch approved ideas error:', error);
+    console.error('Fetch published ideas error:', error);
     return [];
   }
-  return data || [];
+  return ((data as PublicIdea[] | null) || []).filter((i) =>
+    filter?.only
+      ? i.country_slug === filter.only.countrySlug && i.city_slug === filter.only.citySlug
+      : !filter?.exclude?.includes(i.city_slug),
+  );
 }
+
+/** The public filter tabs: All Ideas, Kid InnoHack, Young InnoHack. */
+export type IdeaTrackFilter = 'all' | IdeaTrack;
+export const matchesTrack = (idea: PublicIdea, f: IdeaTrackFilter) => f === 'all' || idea.track === f;
+export const TRACK_NAME: Record<IdeaTrack, string> = { kid: 'Kid InnoHack', young: 'Young InnoHack' };
 
 /** Cast a vote for an idea */
 export async function voteForIdea(ideaId: string) {
@@ -200,46 +193,4 @@ export async function fetchRegisteredSchools(): Promise<{ name: string; city: st
     console.warn('Failed to fetch registered schools:', err);
     return [];
   }
-}
-
-/** Admin: List all ideas with optional status and format filters */
-export async function adminListIdeas(
-  statusFilter: string = 'all',
-  formatFilter: string = 'all'
-): Promise<IdeaSubmission[]> {
-  const { data, error } = await supabase.rpc('admin_list_ideas', {
-    p_filter_status: statusFilter === 'all' ? null : statusFilter,
-    p_format_filter: formatFilter === 'all' ? null : formatFilter,
-  });
-
-  if (error) {
-    console.error('adminListIdeas error:', error);
-    throw new Error(error.message || 'Failed to fetch ideas for moderation');
-  }
-
-  return (data || []) as IdeaSubmission[];
-}
-
-/** Admin: Curate English title/description and approve/reject idea */
-export async function adminCurateIdea(params: {
-  ideaId: string;
-  englishTitle: string;
-  englishDescription: string;
-  category: string;
-  status: 'approved' | 'rejected' | 'pending';
-}) {
-  const { data, error } = await supabase.rpc('admin_curate_idea', {
-    p_idea_id: params.ideaId,
-    p_english_title: params.englishTitle,
-    p_english_description: params.englishDescription,
-    p_category: params.category,
-    p_status: params.status,
-  });
-
-  if (error) {
-    console.error('adminCurateIdea error:', error);
-    throw new Error(error.message || 'Failed to curate idea');
-  }
-
-  return data;
 }

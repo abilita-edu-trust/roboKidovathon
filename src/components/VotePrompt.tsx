@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useT } from '../content/useT';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, Building, Check, Heart, Lightbulb, Trophy, X } from 'lucide-react';
-import { IdeaSubmission, fetchApprovedIdeas, hasVotedLocally, voteForIdea } from '../lib/ideasService';
+import { PublicIdea, fetchApprovedIdeas, hasVotedLocally, voteForIdea } from '../lib/ideasService';
 import { useSite } from '../context/SiteContext';
 
 const SESSION_KEY = 'vote_prompt_shown';
@@ -24,7 +24,7 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
   const site = useSite();
   const { lang } = useT();
   const [open, setOpen] = useState(false);
-  const [ideas, setIdeas] = useState<IdeaSubmission[] | null>(null);
+  const [ideas, setIdeas] = useState<PublicIdea[] | null>(null);
   const [voted, setVoted] = useState<Record<string, boolean>>({});
   const [voting, setVoting] = useState<string | null>(null);
   // The floating button waits until the visitor scrolls past the hero, so it never covers it.
@@ -78,7 +78,7 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
     fn();
   };
 
-  const handleVote = async (idea: IdeaSubmission) => {
+  const handleVote = async (idea: PublicIdea) => {
     setVoting(idea.id);
     try {
       const res = await voteForIdea(idea.id);
@@ -201,8 +201,8 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
                             {idx + 1}
                           </span>
                           <div className="min-w-0 flex-1">
-                            <div className="font-headline font-bold text-sm text-[#0A1930] truncate" title={idea.idea_title}>
-                              {idea.idea_title}
+                            <div className="font-headline font-bold text-sm text-[#0A1930] truncate" title={idea.title}>
+                              {idea.title}
                             </div>
                             <div className="flex items-center gap-1 text-[13px] text-slate-500 truncate">
                               <Building className="w-3 h-3 shrink-0" />

@@ -7,26 +7,33 @@ import {
   CheckCircle2,
   Copy,
   Check,
-  Play,
-  Pause,
-  Volume2,
-  Video,
   Image as ImageIcon,
   Building,
   Heart,
   X,
-  ExternalLink,
   Sparkles,
   ArrowLeft,
   AlertCircle
 } from 'lucide-react';
 import {
-  IdeaSubmission,
+  PublicIdea,
+  IdeaTrackFilter,
+  TRACK_NAME,
   fetchApprovedIdeas,
+  matchesTrack,
   voteForIdea,
   hasVotedLocally
 } from '../lib/ideasService';
+
+// The three filter tabs, the same as on the home page's voting section.
+const TRACK_TABS: { id: IdeaTrackFilter; label: string }[] = [
+  { id: 'all', label: 'All Ideas' },
+  { id: 'kid', label: TRACK_NAME.kid },
+  { id: 'young', label: TRACK_NAME.young },
+];
+const trackName = (idea: PublicIdea) => (idea.track ? TRACK_NAME[idea.track] : 'Innovation');
 import { useSite } from '../context/SiteContext';
+import { hasFutureInnohack } from '../content/innohackContext';
 
 interface IdeasVotingPageProps {
   onNavigateHome: () => void;
@@ -40,21 +47,17 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
   onNavigateAdmin,
 }) => {
   const site = useSite();
-  const [ideas, setIdeas] = useState<IdeaSubmission[]>([]);
+  const [ideas, setIdeas] = useState<PublicIdea[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchTerm, setSearchTerm] = useState('');
-  const [selectedCategory, setSelectedCategory] = useState('all');
+  const [track, setTrack] = useState<IdeaTrackFilter>('all');
   const [selectedSchool, setSelectedSchool] = useState('all');
 
   // Modal Pop-up State
-  const [selectedIdea, setSelectedIdea] = useState<IdeaSubmission | null>(null);
+  const [selectedIdea, setSelectedIdea] = useState<PublicIdea | null>(null);
   const [isVoting, setIsVoting] = useState(false);
   const [voteFeedback, setVoteFeedback] = useState<string | null>(null);
   const [copiedLink, setCopiedLink] = useState(false);
-  const [isPlayingAudio, setIsPlayingAudio] = useState(false);
-
-  // Audio player ref
-  const audioRef = React.useRef<HTMLAudioElement | null>(null);
 
   // Load ideas and check deep-link URL ?idea=...
   useEffect(() => {
@@ -83,15 +86,7 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
     }
   };
 
-  // Distinct schools and categories
-  const categories = useMemo(() => {
-    const set = new Set<string>();
-    ideas.forEach((i) => {
-      if (i.category) set.add(i.category);
-    });
-    return Array.from(set);
-  }, [ideas]);
-
+  // Distinct schools
   const schools = useMemo(() => {
     const set = new Set<string>();
     ideas.forEach((i) => {
@@ -110,23 +105,21 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
   // Filtered Ideas
   const filteredIdeas = useMemo(() => {
     return ideas.filter((item) => {
-      if (selectedCategory !== 'all' && item.category !== selectedCategory) return false;
+      if (!matchesTrack(item, track)) return false;
       if (selectedSchool !== 'all' && item.school_name !== selectedSchool) return false;
 
       if (searchTerm.trim()) {
         const query = searchTerm.toLowerCase();
-        const matchTitle = item.idea_title.toLowerCase().includes(query);
-        const matchStudent = item.student_name.toLowerCase().includes(query);
+        const matchTitle = item.title.toLowerCase().includes(query);
         const matchSchool = item.school_name.toLowerCase().includes(query);
-        const matchId = item.public_id.toLowerCase().includes(query);
-        return matchTitle || matchStudent || matchSchool || matchId;
+        return matchTitle || matchSchool;
       }
       return true;
     });
-  }, [ideas, selectedCategory, selectedSchool, searchTerm]);
+  }, [ideas, track, selectedSchool, searchTerm]);
 
   // Handle Vote Action
-  const handleVote = async (idea: IdeaSubmission) => {
+  const handleVote = async (idea: PublicIdea) => {
     setIsVoting(true);
     setVoteFeedback(null);
     try {
@@ -150,22 +143,11 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
     }
   };
 
-  const handleCopyIdeaLink = (idea: IdeaSubmission) => {
+  const handleCopyIdeaLink = (idea: PublicIdea) => {
     const url = `${window.location.origin}${site.ideasPath}?idea=${idea.public_id}`;
     navigator.clipboard.writeText(url);
     setCopiedLink(true);
     setTimeout(() => setCopiedLink(false), 2500);
-  };
-
-  const toggleAudio = () => {
-    if (!audioRef.current) return;
-    if (isPlayingAudio) {
-      audioRef.current.pause();
-      setIsPlayingAudio(false);
-    } else {
-      audioRef.current.play();
-      setIsPlayingAudio(true);
-    }
   };
 
   return (
@@ -200,10 +182,10 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
             {site.location && site.location.countrySlug !== 'sweden'
-              ? `Explore innovative prototypes, blueprints, and pitches created by students in ${site.cityName}. Listen to their voice notes, watch their videos, and vote for the top innovations!`
+              ? `Explore innovative ideas created by students in ${site.cityName}. Read the problem each idea solves and vote for the top innovations!`
               : <>
-                  Explore innovative prototypes, blueprints, and pitches created by Swedish students.
-                  Listen to their voice notes, watch their videos, and vote for the top innovations!
+                  Explore innovative ideas from Kid InnoHack and Young InnoHack participants.
+                  Read the problem each idea solves and vote for the top innovations!
                 </>}
           </p>
         </div>
@@ -259,18 +241,15 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                   </div>
 
                   <h3 className="font-headline font-bold text-xs line-clamp-2 text-[#0A1930] group-hover:text-[#006AA7] transition-colors">
-                    {item.idea_title}
+                    {item.title}
                   </h3>
                   <div className="text-[13px] font-semibold text-[#006AA7] truncate mt-1">
                     {item.school_name}
                   </div>
-                  <div className="text-xs font-mono-code text-slate-400 truncate">
-                    ID: {item.public_id}
-                  </div>
                 </div>
 
                 <div className="mt-3 pt-2 border-t border-slate-200 flex items-center justify-between text-xs font-mono-code text-slate-500">
-                  <span>{item.public_id}</span>
+                  <span>{trackName(item)}</span>
                   <span className="text-[#006AA7] font-semibold group-hover:underline">
                     View & Vote →
                   </span>
@@ -284,13 +263,13 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
         <div className="bg-white border border-slate-200 p-4 space-y-3">
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-3">
             {/* Search Input */}
-            <div className="sm:col-span-2 relative">
+            <div className="sm:col-span-3 relative">
               <Search className="w-4 h-4 text-slate-400 absolute left-3 top-3" />
               <input
                 type="text"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                placeholder={site.location ? 'Search by idea title, student name, or school...' : 'Search by idea title, student name, or school (e.g. Hydro)...'}
+                placeholder="Search by idea title or school..."
                 className="w-full pl-9 pr-3 py-2 bg-slate-50 border border-slate-300 focus:border-[#006AA7] text-xs sm:text-sm text-[#0A1930] focus:outline-none"
               />
             </div>
@@ -310,23 +289,27 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                 ))}
               </select>
             </div>
-
-            {/* Category Filter */}
-            <div>
-              <select
-                value={selectedCategory}
-                onChange={(e) => setSelectedCategory(e.target.value)}
-                className="w-full px-3 py-2 bg-slate-50 border border-slate-300 text-xs sm:text-sm text-[#0A1930] focus:outline-none"
-              >
-                <option value="all">All Categories</option>
-                {categories.map((cat) => (
-                  <option key={cat} value={cat}>
-                    {cat}
-                  </option>
-                ))}
-              </select>
-            </div>
           </div>
+
+          {/* Category Filter: All Ideas, Kid InnoHack, Young InnoHack (on the sites that run Future InnoHack) */}
+          {hasFutureInnohack(site) && <div className="flex flex-wrap items-center gap-1.5 pt-1">
+            <span className="text-[13px] font-mono-code text-slate-500 uppercase mr-1">Category</span>
+            {TRACK_TABS.map((tr) => (
+              <button
+                key={tr.id}
+                type="button"
+                aria-pressed={track === tr.id}
+                onClick={() => setTrack(tr.id)}
+                className={`py-1 px-3 uppercase text-[13px] font-bold border transition-colors ${
+                  track === tr.id
+                    ? 'bg-[#006AA7] text-white border-[#006AA7]'
+                    : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
+                }`}
+              >
+                {tr.label}
+              </button>
+            ))}
+          </div>}
 
           {/* Admin Formats Review Shortcut */}
           {onNavigateAdmin && (
@@ -392,10 +375,10 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                   >
                     {/* Media Thumbnail */}
                     <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
-                      {idea.photo_url ? (
+                      {idea.image_url ? (
                         <img
-                          src={idea.photo_url}
-                          alt={idea.idea_title}
+                          src={idea.image_url}
+                          alt={idea.title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                         />
                       ) : (
@@ -409,7 +392,7 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
 
                       {/* Category Badge */}
                       <span className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#0A1930]/80 backdrop-blur-sm text-white text-xs font-mono-code font-bold uppercase tracking-wider">
-                        {idea.category || 'Innovation'}
+                        {trackName(idea)}
                       </span>
 
                       {/* Vote Count Pill */}
@@ -426,18 +409,25 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                     {/* Content Body */}
                     <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
                       <div>
-                        {/* ID Token */}
-                        <div className="flex items-center justify-between text-xs font-mono-code text-slate-400 mb-1">
-                          <span>{idea.public_id}</span>
+                        <div className="flex items-center justify-end text-xs font-mono-code text-slate-400 mb-1">
                           <span className="text-emerald-700 font-bold uppercase">Approved</span>
                         </div>
 
                         <h4 className="font-headline font-black text-base text-[#0A1930] group-hover:text-[#006AA7] transition-colors line-clamp-2">
-                          {idea.idea_title}
+                          {idea.title}
                         </h4>
 
-                        <p className="text-xs text-slate-600 line-clamp-2 font-light mt-1.5 leading-relaxed">
-                          {idea.idea_description || 'No description provided.'}
+                        {idea.problem && (
+                          <p className="text-xs text-slate-600 line-clamp-2 font-light mt-1.5 leading-relaxed">
+                            <span className="font-headline font-bold text-[#0A1930] uppercase tracking-wider text-[11px] mr-1">Problem</span>
+                            {idea.problem}
+                          </p>
+                        )}
+                        <p className="text-xs text-slate-600 line-clamp-3 font-light mt-1.5 leading-relaxed">
+                          {idea.problem && (
+                            <span className="font-headline font-bold text-[#0A1930] uppercase tracking-wider text-[11px] mr-1">Solution</span>
+                          )}
+                          {idea.solution || 'No description provided.'}
                         </p>
                       </div>
 
@@ -448,28 +438,6 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                             <Building className="w-3.5 h-3.5 text-[#006AA7] shrink-0" />
                             <span>{idea.school_name}</span>
                           </div>
-                          <div className="text-[13px] text-slate-500 font-mono-code truncate">
-                            Idea ID: {idea.public_id}
-                          </div>
-                        </div>
-
-                        {/* Media Icons */}
-                        <div className="flex items-center gap-1 text-slate-400 shrink-0">
-                          {idea.voice_note_url && (
-                            <span title="Has Voice Note" className="p-1 bg-sky-50 text-[#006AA7]">
-                              🎙️
-                            </span>
-                          )}
-                          {idea.video_url && (
-                            <span title="Has Video" className="p-1 bg-purple-50 text-purple-600">
-                              🎥
-                            </span>
-                          )}
-                          {idea.photo_url && (
-                            <span title="Has Photo" className="p-1 bg-amber-50 text-amber-600">
-                              🖼️
-                            </span>
-                          )}
                         </div>
                       </div>
                     </div>
@@ -480,7 +448,7 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
           )}
         </div>
 
-        {/* ── POP-UP MODAL (AS SPECIFIED BY USER: NO KID NAME, SCHOOL NAME FOLLOWED BY IDEA ID) ── */}
+        {/* ── POP-UP MODAL: the public card only (no names, ages, grades or contact details) ── */}
         <AnimatePresence>
           {selectedIdea && (
             <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
@@ -515,18 +483,17 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                   </div>
 
                   <h3 className="font-headline font-black text-2xl uppercase tracking-tight text-[#0A1930]">
-                    {selectedIdea.idea_title}
+                    {selectedIdea.title}
                   </h3>
 
-                  {/* USER MANDATED: SCHOOL NAME FOLLOWED BY IDEA ID (NO KID NAME) */}
+                  {/* School and programme only: no names */}
                   <div className="mt-3 flex flex-wrap items-center gap-2">
                     <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-[#006AA7]/10 border border-[#006AA7]/30 text-[#006AA7] text-xs sm:text-sm font-headline font-black uppercase tracking-wide">
                       <Building className="w-4 h-4 shrink-0 text-[#006AA7]" />
                       <span>School: {selectedIdea.school_name}</span>
                     </div>
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-slate-100 border border-slate-300 text-slate-700 font-mono-code text-xs font-bold">
-                      <span className="text-slate-400">IDEA ID:</span>
-                      <span className="text-[#0A1930] font-black">{selectedIdea.public_id}</span>
+                    <div className="inline-flex items-center px-3 py-1.5 bg-[#0A1930] text-white font-mono-code text-xs font-bold uppercase tracking-wider">
+                      {trackName(selectedIdea)}
                     </div>
                   </div>
 
@@ -538,108 +505,44 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                       </strong>
                       .
                     </p>
-                    <p className="font-mono-code text-xs text-slate-600">
-                      Idea ID:{' '}
-                      <strong className="text-[#0A1930] font-bold bg-white px-2 py-0.5 border border-sky-300">
-                        {selectedIdea.public_id}
-                      </strong>
-                    </p>
                   </div>
                 </div>
 
-                {/* Idea Full Description */}
+                {/* Problem, proposed solution and concept picture: the texts an organiser published */}
                 <div className="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed font-light mb-6">
+                  {selectedIdea.problem && (
+                    <div>
+                      <h5 className="font-headline font-bold text-xs uppercase tracking-wider text-slate-900 mb-1">
+                        Problem:
+                      </h5>
+                      <p className="whitespace-pre-line bg-slate-50 p-4 border border-slate-200">
+                        {selectedIdea.problem}
+                      </p>
+                    </div>
+                  )}
+
                   <div>
                     <h5 className="font-headline font-bold text-xs uppercase tracking-wider text-slate-900 mb-1">
-                      Concept Description:
+                      Proposed Solution:
                     </h5>
                     <p className="whitespace-pre-line bg-slate-50 p-4 border border-slate-200">
-                      {selectedIdea.idea_description || 'No written description available.'}
+                      {selectedIdea.solution || 'No written description available.'}
                     </p>
                   </div>
 
-                  {/* Photo / Blueprint Display */}
-                  {selectedIdea.photo_url && (
+                  {selectedIdea.image_url && (
                     <div>
                       <h5 className="font-headline font-bold text-xs uppercase tracking-wider text-slate-900 mb-1 flex items-center gap-1.5">
                         <ImageIcon className="w-3.5 h-3.5 text-[#006AA7]" />
-                        <span>Uploaded Picture / Blueprint:</span>
+                        <span>Concept Picture:</span>
                       </h5>
                       <div className="w-full max-h-72 border border-slate-200 overflow-hidden bg-slate-50 flex items-center justify-center">
                         <img
-                          src={selectedIdea.photo_url}
-                          alt={selectedIdea.idea_title}
+                          src={selectedIdea.image_url}
+                          alt={selectedIdea.title}
                           className="max-h-72 w-full object-contain"
                         />
                       </div>
-                    </div>
-                  )}
-
-                  {/* Voice Note Audio Player */}
-                  {selectedIdea.voice_note_url && (
-                    <div className="p-4 bg-sky-50/60 border border-sky-200 space-y-2">
-                      <h5 className="font-headline font-bold text-xs uppercase tracking-wider text-[#006AA7] flex items-center gap-1.5">
-                        <Volume2 className="w-4 h-4" />
-                        <span>Innovator Voice Note (Recorded Audio):</span>
-                      </h5>
-                      <div className="flex items-center gap-3">
-                        <button
-                          type="button"
-                          onClick={toggleAudio}
-                          aria-label={isPlayingAudio ? 'Pause voice note' : 'Play voice note'}
-                          title={isPlayingAudio ? 'Pause voice note' : 'Play voice note'}
-                          className="w-10 h-10 rounded-full bg-[#006AA7] hover:bg-[#013A63] text-white flex items-center justify-center transition-colors shadow"
-                        >
-                          {isPlayingAudio ? (
-                            <Pause className="w-4 h-4" />
-                          ) : (
-                            <Play className="w-4 h-4 ml-0.5" />
-                          )}
-                        </button>
-                        <div className="text-xs text-slate-600 font-mono-code">
-                          {isPlayingAudio ? 'Playing voice note...' : 'Click to listen to the audio presentation'}
-                        </div>
-                        <audio
-                          ref={audioRef}
-                          src={selectedIdea.voice_note_url}
-                          onEnded={() => setIsPlayingAudio(false)}
-                          className="hidden"
-                        />
-                      </div>
-                    </div>
-                  )}
-
-                  {/* Video Presentation */}
-                  {selectedIdea.video_url && (
-                    <div>
-                      <h5 className="font-headline font-bold text-xs uppercase tracking-wider text-purple-900 mb-1 flex items-center gap-1.5">
-                        <Video className="w-4 h-4 text-purple-600" />
-                        <span>Pitch Video Presentation:</span>
-                      </h5>
-                      {selectedIdea.video_type === 'link' ||
-                      selectedIdea.video_url.includes('youtube.com') ||
-                      selectedIdea.video_url.includes('youtu.be') ? (
-                        <div className="p-3 bg-purple-50 border border-purple-200 flex items-center justify-between">
-                          <span className="font-mono-code text-xs truncate max-w-sm text-purple-800">
-                            {selectedIdea.video_url}
-                          </span>
-                          <a
-                            href={selectedIdea.video_url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="py-1 px-3 bg-purple-600 hover:bg-purple-700 text-white text-xs font-headline font-bold uppercase flex items-center gap-1 shrink-0"
-                          >
-                            <span>Open Video</span>
-                            <ExternalLink className="w-3 h-3" />
-                          </a>
-                        </div>
-                      ) : (
-                        <video
-                          src={selectedIdea.video_url}
-                          controls
-                          className="w-full max-h-72 border border-slate-200 bg-black"
-                        />
-                      )}
                     </div>
                   )}
                 </div>
