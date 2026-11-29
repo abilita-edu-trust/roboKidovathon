@@ -22,8 +22,6 @@ import { EventsPage } from './pages/EventsPage';
 import { IntakeRegisterPage, IntakeProgramTab } from './pages/IntakeRegisterPage';
 import { REGISTER_TABS } from './pages/register/flow';
 import { IdeasVotingPage } from './pages/IdeasVotingPage';
-import { AdminIdeasCurationPage } from './pages/AdminIdeasCurationPage';
-import { AdminLoginGate } from './components/AdminLoginGate';
 import { cityPageFor } from './components/city/citySites';
 import { CityPage } from './components/city/CityPage';
 import { GuardianConfirmPage } from './pages/GuardianConfirmPage';
@@ -43,6 +41,9 @@ import type { PartnerLogo } from './data/roboData';
 import { RoboCursor } from './components/RoboCursor';
 import { useLanguage, useSiteLanguage } from './context/LanguageContext';
 import { hrefToTarget, initialRouteFromLocation, isExternalHref, pathForRoute, routeFromPath } from './lib/routes';
+
+/** The INIAC Admin Panel's sign-in (the city sites' footers link here too). */
+const ADMIN_PANEL_URL = 'https://iniac.se/auth';
 
 /** The VFI register page and the RoboHack city register pages (e.g. 'vxo-register'). */
 const isRegisterRoute = (route: string) => route === 'register' || route.endsWith('-register');
@@ -334,13 +335,20 @@ export function App() {
         {currentRoute === 'guardian' && <GuardianConfirmPage onNavigateHome={() => handleNavigate('future-innovators')} />}
         {currentRoute === 'privacy' && <PrivacyNoticePage onNavigateHome={() => handleNavigate('future-innovators')} />}
 
+        {/* The old website admin (idea curation) is retired: ideas and registrations are managed in the Admin Panel. */}
         {currentRoute === 'admin' && (
-          <AdminLoginGate>
-            <AdminIdeasCurationPage
-              onNavigateHome={() => handleNavigate('future-innovators')}
-              onNavigateVoting={() => handleNavigate('ideas')}
-            />
-          </AdminLoginGate>
+          <section className="w-full min-h-[60vh] bg-[#F8FAFC] text-[#0A1930] pt-28 pb-24 px-4">
+            <div className="max-w-xl mx-auto bg-white border border-slate-200 p-8 text-center space-y-4">
+              <h1 className="font-headline font-black text-2xl uppercase tracking-tight">Admin Portal</h1>
+              <p className="text-sm text-slate-600">Ideas, public voting and registrations are managed in the INIAC Admin Panel.</p>
+              <a
+                href={ADMIN_PANEL_URL}
+                className="inline-flex items-center gap-2 py-2.5 px-5 bg-[#0A1930] hover:bg-[#006AA7] text-white text-xs font-headline font-bold uppercase tracking-wider"
+              >
+                Open the Admin Panel
+              </a>
+            </div>
+          </section>
         )}
       </main>
 

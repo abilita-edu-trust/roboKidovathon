@@ -226,12 +226,12 @@ const CHALLENGE_CARD: Choice<ActivityId> = {
   desc: bi('10–12 December 2026, hybrid or fully online. On your own or in a team; choose two themes. Register by 7 December.', '10–12 december 2026, hybrid eller helt digitalt. Själv eller i lag; välj två teman. Anmäl dig senast 7 december.'),
 };
 
-/** Kid and Young InnoHack's public idea (vfi and IBK) closes on 1 December 2026; other hackathons keep the plain card. */
+/** Kid and Young InnoHack's public idea (vfi and IBK) closes on 7 December 2026; other hackathons keep the plain card. */
 const YOUNG_IDEA_CARD: Choice<ActivityId> = {
   ...ACTIVITY_CARDS.idea,
   desc: bi(
-    'Share an idea by 1 December 2026; approved ideas go up for everyone to vote on.',
-    'Dela en idé senast 1 december 2026; godkända idéer visas så att alla kan rösta.',
+    'Share an idea by 7 December 2026; approved ideas go up for everyone to vote on.',
+    'Dela en idé senast 7 december 2026; godkända idéer visas så att alla kan rösta.',
   ),
 };
 

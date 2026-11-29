@@ -227,7 +227,7 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
   const accent = accentOf(path.programme);
   // Kid InnoHack while it is closed: every step after the track explains that instead of asking.
   const kidBlocked = path.track === 'kid' && !kidOpen;
-  // Public ideas (Kid and Young InnoHack's separate idea activity) close on 1 December 2026; the rest stays as it is.
+  // Public ideas (Kid and Young InnoHack's separate idea activity) close on 7 December 2026; the rest stays as it is.
   const youngIdeaClosed = path.programme === 'hack' && !!path.track && path.activity === 'idea' && ideasClosed();
   const shownTrack = trackOf(path.track);
   // Build & Play is on the RoboKidovation final's day and at its venue (5 December 2026, MISV).
@@ -867,7 +867,7 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
           <div className="p-5 bg-[#FFFBEA] border-2 border-[#FFCD00] space-y-3">
             <p className="flex items-center gap-2 font-headline font-black text-sm uppercase tracking-tight text-[#0A1930]">
               <Lock className="w-4 h-4 text-[#006AA7]" aria-hidden="true" />
-              {L('Idea submissions closed on 1 December 2026', 'Idéinlämningen stängde den 1 december 2026')}
+              {L('Idea submissions closed on 7 December 2026', 'Idéinlämningen stängde den 7 december 2026')}
             </p>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
               {path.track === 'kid'

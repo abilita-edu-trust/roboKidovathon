@@ -218,6 +218,7 @@ export const ideaForm: FormDef = {
       video_url: videoUrl,
       video_type: upload ? 'file' : link ? 'link' : 'none',
       category: ctx.path.theme ?? '',
+      track: ctx.path.track ?? null,
       problem_statement: str(v.problemStatement),
       beneficiaries: str(v.beneficiaries),
       develop_further: v.developFurther ?? '',

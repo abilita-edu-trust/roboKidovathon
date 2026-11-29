@@ -21,9 +21,9 @@ export const KID_REGISTRATION_CLOSE_AT = '2026-12-03T23:59:59+01:00';
 export const KID_REGISTRATION_CLOSE = { en: '3 December 2026 at 23:59 Swedish time', sv: '3 december 2026 kl. 23.59 svensk tid' };
 export const kidRegistrationClosed = (now: number = Date.now()): boolean => now > Date.parse(KID_REGISTRATION_CLOSE_AT);
 
-/** Public ideas (the separate "Submit an idea" activity, Kid and Young) close at the end of 1 December 2026. */
-export const IDEAS_CLOSE_AT = '2026-12-01T23:59:59+01:00';
-export const IDEAS_CLOSE = { en: '1 December 2026 at 23:59 Swedish time', sv: '1 december 2026 kl. 23.59 svensk tid' };
+/** Public ideas (the separate "Submit an idea" activity, Kid and Young) close at the end of 7 December 2026 (extended from 1 December). */
+export const IDEAS_CLOSE_AT = '2026-12-07T23:59:59+01:00';
+export const IDEAS_CLOSE = { en: '7 December 2026 at 23:59 Swedish time', sv: '7 december 2026 kl. 23.59 svensk tid' };
 export const ideasClosed = (now: number = Date.now()): boolean => now > Date.parse(IDEAS_CLOSE_AT);
 
 /** Both Future InnoHack finals (Kid and Young) are at Mälardalen University on 12 December 2026. */

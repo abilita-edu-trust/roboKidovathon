@@ -1,11 +1,8 @@
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import {
   Sparkles,
   Trophy,
   Heart,
-  Play,
-  Pause,
-  Volume2,
   Building,
   Copy,
   Check,
@@ -13,12 +10,15 @@ import {
   Image as ImageIcon
 } from 'lucide-react';
 import {
-  IdeaSubmission,
+  PublicIdea,
+  IdeaTrackFilter,
   fetchApprovedIdeas,
+  matchesTrack,
   voteForIdea,
   hasVotedLocally
 } from '../lib/ideasService';
 import { useSite } from '../context/SiteContext';
+import { hasFutureInnohack } from '../content/innohackContext';
 import { fill } from '../content/core';
 import { useT } from '../content/useT';
 import { voteDefaults, type VoteData } from '../content/sections/live';
@@ -39,14 +39,11 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
 }) => {
   const site = useSite();
   const { t } = useT();
-  const [ideas, setIdeas] = useState<IdeaSubmission[]>([]);
+  const [ideas, setIdeas] = useState<PublicIdea[]>([]);
   const [loading, setLoading] = useState(true);
-  const [selectedSegregation, setSelectedSegregation] = useState<string>('all');
+  const [track, setTrack] = useState<IdeaTrackFilter>('all');
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [votedMap, setVotedMap] = useState<Record<string, boolean>>({});
-  const [activeAudioId, setActiveAudioId] = useState<string | null>(null);
-
-  const audioRefs = useRef<Record<string, HTMLAudioElement>>({});
 
   useEffect(() => {
     let cancelled = false;
@@ -73,24 +70,20 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
     };
   }, []);
 
-  // Distinct categories / segregations
-  const segregations = useMemo(() => {
-    const set = new Set<string>();
-    ideas.forEach((i) => {
-      if (i.category) set.add(i.category);
-    });
-    return Array.from(set);
-  }, [ideas]);
+  // The three filter tabs: All Ideas, Kid InnoHack, Young InnoHack (on the sites that run Future InnoHack)
+  const showTracks = hasFutureInnohack(site);
+  const tracks: { id: IdeaTrackFilter; label: string }[] = [
+    { id: 'all', label: t(data.filterAll) },
+    { id: 'kid', label: t(data.filterKid) },
+    { id: 'young', label: t(data.filterYoung) },
+  ];
+  const trackName = (idea: PublicIdea) =>
+    idea.track === 'kid' ? t(data.filterKid) : idea.track === 'young' ? t(data.filterYoung) : t(data.defaultCategory);
 
   // Filtered Ideas preview (up to 6 cards on home)
-  const filteredIdeas = useMemo(() => {
-    return ideas.filter((item) => {
-      if (selectedSegregation !== 'all' && item.category !== selectedSegregation) return false;
-      return true;
-    });
-  }, [ideas, selectedSegregation]);
+  const filteredIdeas = useMemo(() => ideas.filter((item) => matchesTrack(item, track)), [ideas, track]);
 
-  const handleVote = async (idea: IdeaSubmission) => {
+  const handleVote = async (idea: PublicIdea) => {
     try {
       const res = await voteForIdea(idea.id);
       if (res.voted) {
@@ -104,31 +97,11 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
     }
   };
 
-  const handleCopyLink = (idea: IdeaSubmission) => {
+  const handleCopyLink = (idea: PublicIdea) => {
     const url = `${window.location.origin}${site.ideasPath}?idea=${idea.public_id}`;
     navigator.clipboard.writeText(url);
     setCopiedId(idea.id);
     setTimeout(() => setCopiedId(null), 2500);
-  };
-
-  const toggleAudio = (ideaId: string, url: string) => {
-    if (activeAudioId === ideaId) {
-      const current = audioRefs.current[ideaId];
-      if (current) current.pause();
-      setActiveAudioId(null);
-    } else {
-      if (activeAudioId && audioRefs.current[activeAudioId]) {
-        audioRefs.current[activeAudioId].pause();
-      }
-      let audio = audioRefs.current[ideaId];
-      if (!audio) {
-        audio = new Audio(url);
-        audio.onended = () => setActiveAudioId(null);
-        audioRefs.current[ideaId] = audio;
-      }
-      audio.play();
-      setActiveAudioId(ideaId);
-    }
   };
 
   return (
@@ -168,38 +141,28 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
       </div>
 
       {/* Segregation Filters & Media Switcher */}
-      <div className="bg-slate-50 p-3.5 border border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
+      {(showTracks || onNavigateAdmin) && <div className="bg-slate-50 p-3.5 border border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs">
         {/* Category Segregation Pills */}
-        <div className="flex flex-wrap items-center gap-1.5">
+        {showTracks && <div className="flex flex-wrap items-center gap-1.5">
           <span className="text-[13px] font-mono-code text-slate-500 uppercase mr-1">
             {t(data.categoryLabel)}
           </span>
-          <button
-            type="button"
-            onClick={() => setSelectedSegregation('all')}
-            className={`py-1 px-3 uppercase text-[13px] font-bold border transition-colors ${
-              selectedSegregation === 'all'
-                ? 'bg-[#006AA7] text-white border-[#006AA7]'
-                : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
-            }`}
-          >
-            {t(data.allCategories)}
-          </button>
-          {segregations.map((cat) => (
+          {tracks.map((tr) => (
             <button
-              key={cat}
+              key={tr.id}
               type="button"
-              onClick={() => setSelectedSegregation(cat)}
+              aria-pressed={track === tr.id}
+              onClick={() => setTrack(tr.id)}
               className={`py-1 px-3 uppercase text-[13px] font-bold border transition-colors ${
-                selectedSegregation === cat
+                track === tr.id
                   ? 'bg-[#006AA7] text-white border-[#006AA7]'
                   : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
               }`}
             >
-              {cat}
+              {tr.label}
             </button>
           ))}
-        </div>
+        </div>}
 
         {/* Admin Formats Curation Link (Format filters visible only to Admin) */}
         {onNavigateAdmin && (
@@ -211,7 +174,7 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
             <span>🛡️ Admin Formats Curation</span>
           </button>
         )}
-      </div>
+      </div>}
 
       {/* Ideas Showcase Grid */}
       {loading ? (
@@ -238,7 +201,6 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {filteredIdeas.slice(0, 6).map((idea) => {
             const hasVoted = votedMap[idea.id] || false;
-            const isPlaying = activeAudioId === idea.id;
 
             return (
               <div
@@ -247,10 +209,10 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
               >
                 {/* Media Image / Blueprint Preview */}
                 <div className="relative h-40 w-full bg-slate-100 overflow-hidden">
-                  {idea.photo_url ? (
+                  {idea.image_url ? (
                     <img
-                      src={idea.photo_url}
-                      alt={idea.idea_title}
+                      src={idea.image_url}
+                      alt={idea.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     />
                   ) : (
@@ -264,7 +226,7 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
 
                   {/* Category Badge */}
                   <span className="absolute top-2.5 left-2.5 px-2 py-0.5 bg-[#0A1930]/85 backdrop-blur-sm text-white text-xs font-mono-code font-bold uppercase tracking-wider">
-                    {idea.category || t(data.defaultCategory)}
+                    {trackName(idea)}
                   </span>
 
                   {/* Vote Count Pill */}
@@ -281,43 +243,31 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
                 {/* Content */}
                 <div className="p-4 flex-1 flex flex-col justify-between space-y-3">
                   <div>
-                    {/* STRICT GDPR: SCHOOL NAME FOLLOWED BY IDEA ID (NO KID NAME) */}
+                    {/* Only the school: no names, ages, grades or contact details */}
                     <div className="flex flex-wrap items-center gap-1.5 mb-2">
                       <span className="inline-flex items-center gap-1 px-2 py-0.5 bg-[#006AA7]/10 text-[#006AA7] text-[13px] font-headline font-black uppercase">
                         <Building className="w-3 h-3" />
                         <span>{idea.school_name}</span>
                       </span>
-                      <span className="px-2 py-0.5 bg-slate-100 text-slate-700 text-xs font-mono-code font-bold border border-slate-200">
-                        {idea.public_id}
-                      </span>
                     </div>
 
                     <h4 className="font-headline font-black text-base text-[#0A1930] group-hover:text-[#006AA7] transition-colors line-clamp-2">
-                      {idea.idea_title}
+                      {idea.title}
                     </h4>
 
-                    <p className="text-xs text-slate-600 line-clamp-2 mt-1 font-light leading-relaxed">
-                      {idea.idea_description || t(data.defaultDescription)}
+                    {idea.problem && (
+                      <p className="text-xs text-slate-600 line-clamp-2 mt-1 font-light leading-relaxed">
+                        <span className="font-headline font-bold text-[#0A1930] uppercase tracking-wider text-[11px] mr-1">{t(data.problemLabel)}</span>
+                        {idea.problem}
+                      </p>
+                    )}
+                    <p className="text-xs text-slate-600 line-clamp-3 mt-1 font-light leading-relaxed">
+                      {idea.problem && (
+                        <span className="font-headline font-bold text-[#0A1930] uppercase tracking-wider text-[11px] mr-1">{t(data.solutionLabel)}</span>
+                      )}
+                      {idea.solution || t(data.defaultDescription)}
                     </p>
                   </div>
-
-                  {/* Voice note inline player if available */}
-                  {idea.voice_note_url && (
-                    <div className="p-2 bg-sky-50 border border-sky-200 flex items-center justify-between text-xs">
-                      <div className="flex items-center gap-2 text-[#006AA7] font-semibold text-[13px]">
-                        <Volume2 className="w-3.5 h-3.5" />
-                        <span>{isPlaying ? t(data.playing) : t(data.voiceNote)}</span>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => toggleAudio(idea.id, idea.voice_note_url!)}
-                        className="py-1 px-2.5 bg-[#006AA7] hover:bg-[#013A63] text-white text-xs font-headline font-bold uppercase flex items-center gap-1 transition-colors"
-                      >
-                        {isPlaying ? <Pause className="w-3 h-3" /> : <Play className="w-3 h-3" />}
-                        <span>{isPlaying ? t(data.pause) : t(data.listen)}</span>
-                      </button>
-                    </div>
-                  )}
 
                   {/* Single Action Button: Vote for this Idea & Share */}
                   <div className="pt-2 border-t border-slate-100 flex items-center gap-2">

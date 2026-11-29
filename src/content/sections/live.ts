@@ -58,6 +58,13 @@ export interface VoteData {
   allIdeasButton: Bi;
   categoryLabel: Bi;
   allCategories: Bi;
+  /** The three filter tabs: All Ideas, Kid InnoHack, Young InnoHack. */
+  filterAll: Bi;
+  filterKid: Bi;
+  filterYoung: Bi;
+  /** Labels on each card for the two texts an organiser publishes. */
+  problemLabel: Bi;
+  solutionLabel: Bi;
   loading: Bi;
   emptyTitle: Bi;
   emptyText: Bi;
@@ -84,11 +91,16 @@ export interface VoteData {
 export const voteDefaults = (): VoteData => ({
   eyebrow: bi('COMMUNITY VOTING ARENA // {city}'),
   title: bi('Vote for an Idea of Young Minds'),
-  intro: bi('Explore innovations submitted by students across schools. Listen to voice notes, inspect blueprints, and vote to propel the best ideas to {finals}!'),
+  intro: bi('Explore innovations submitted by students across schools and vote to propel the best ideas to {finals}!'),
   submitButton: bi('+ Submit Idea'),
   allIdeasButton: bi('All Ideas Arena'),
   categoryLabel: bi('Category:'),
   allCategories: bi('All Segregations'),
+  filterAll: bi('All Ideas', 'Alla idéer'),
+  filterKid: bi('Kid InnoHack', 'Kid InnoHack'),
+  filterYoung: bi('Young InnoHack', 'Young InnoHack'),
+  problemLabel: bi('Problem', 'Problem'),
+  solutionLabel: bi('Solution', 'Lösning'),
   loading: bi("Loading young minds' ideas..."),
   emptyTitle: bi('No ideas in this segregation yet'),
   emptyText: bi('Be the first school student to submit an idea in this category!'),
