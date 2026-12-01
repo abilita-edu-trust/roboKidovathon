@@ -14,9 +14,9 @@ export type PublicCompetition = {
 };
 export type ScoreFeed = { serverNow: string; events: PublicCompetition[] };
 
-export async function publishedScores(): Promise<ScoreFeed> {
+export async function publishedScores(signal: AbortSignal): Promise<ScoreFeed> {
   if (!isSupabaseConfigured) throw new Error('The scoreboard connection is unavailable.');
-  const { data, error } = await supabase.rpc('robo_sprint_scoreboard');
+  const { data, error } = await supabase.rpc('robo_sprint_scoreboard').abortSignal(signal);
   if (error || !Array.isArray(data?.events) || !Number.isFinite(Date.parse(data.serverNow))) throw new Error('Could not load the live scoreboard.');
   return data;
 }

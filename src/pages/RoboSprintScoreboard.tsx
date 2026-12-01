@@ -12,25 +12,34 @@ function useFeed() {
   const [offset, setOffset] = useState(0);
   useEffect(() => {
     let disposed = false;
-    let pending = false;
+    let pending: AbortController | null = null;
     const refresh = async () => {
       if (disposed || pending || document.visibilityState === 'hidden') return;
-      pending = true;
+      const request = new AbortController();
+      pending = request;
+      const timeout = window.setTimeout(() => request.abort(), 7000);
       const requestStart = Date.now();
       try {
-        const data = await publishedScores();
+        const data = await publishedScores(request.signal);
         if (!disposed) {
           setOffset(Date.parse(data.serverNow) - (Date.now() + requestStart) / 2);
           setFeed(data); setFailed(false);
         }
       } catch {
         if (!disposed) setFailed(true);
-      } finally { pending = false; }
+      } finally { window.clearTimeout(timeout); pending = null; }
     };
     void refresh();
     const interval = window.setInterval(refresh, 3000);
     document.addEventListener('visibilitychange', refresh);
-    return () => { disposed = true; window.clearInterval(interval); document.removeEventListener('visibilitychange', refresh); };
+    window.addEventListener('focus', refresh);
+    return () => {
+      disposed = true;
+      pending?.abort();
+      window.clearInterval(interval);
+      document.removeEventListener('visibilitychange', refresh);
+      window.removeEventListener('focus', refresh);
+    };
   }, []);
   return { feed, failed, offset };
 }
