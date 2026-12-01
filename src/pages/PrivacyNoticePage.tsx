@@ -9,7 +9,7 @@ import { ArrowLeft } from 'lucide-react';
 import { useT } from '../content/useT';
 
 /** The version guardians confirm against (also stored with each confirmation by the database). */
-export const PRIVACY_VERSION = '2026-11-28';
+export const PRIVACY_VERSION = '2026-12-01';
 
 /** False until the organisers approve the text below. Kid InnoHack must not open before this is true. */
 export const PRIVACY_NOTICE_APPROVED = true;
@@ -125,8 +125,8 @@ export const PRIVACY_SECTIONS: PrivacySection[] = [
     title: tx('Guardian confirmation', 'Vårdnadshavarens bekräftelse'),
     paragraphs: [
       tx(
-        'Every child in Kid InnoHack, and every Young InnoHack participant under 18, needs their parent’s or guardian’s confirmation. When a registration is sent, each guardian named in the form gets an email with a personal link. The link works for 7 days, and at the latest until 12 December 2026 at 09:00 Swedish time. A guardian whose link has expired can ask for a new one on the confirmation page until then.',
-        'Varje barn i Kid InnoHack, och varje deltagare under 18 år i Young InnoHack, behöver bekräftelse från sin förälder eller vårdnadshavare. När en anmälan skickas in får varje vårdnadshavare som anges i formuläret ett e-postmeddelande med en personlig länk. Länken gäller i 7 dagar, dock längst till den 12 december 2026 kl. 09.00 svensk tid. En vårdnadshavare vars länk har gått ut kan be om en ny på bekräftelsesidan fram till dess.',
+        'Every child in Kid InnoHack, and every Young InnoHack participant under 18, needs their parent’s or guardian’s confirmation. When a registration is sent, each guardian named in the form gets an email with a personal link. The link works until 12 December 2026 at 09:00 Swedish time.',
+        'Varje barn i Kid InnoHack, och varje deltagare under 18 år i Young InnoHack, behöver bekräftelse från sin förälder eller vårdnadshavare. När en anmälan skickas in får varje vårdnadshavare som anges i formuläret ett e-postmeddelande med en personlig länk. Länken gäller till den 12 december 2026 kl. 09.00 svensk tid.',
       ),
       tx(
         'A child or participant can only take part when their guardian has confirmed by then. If a guardian declines, or has not confirmed in time, they do not take part.',

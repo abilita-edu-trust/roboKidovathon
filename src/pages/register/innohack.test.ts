@@ -252,10 +252,10 @@ describe('Future InnoHack pages, shared track data and programme section', () =>
 });
 
 describe('privacy notice (approved 21 November 2026)', () => {
-  it('is published, at the version the database records with each guardian confirmation (2026-11-28)', async () => {
+  it('is published, at the version the database records with each guardian confirmation (2026-12-01: guardian links work until the deadline)', async () => {
     const { PRIVACY_NOTICE_APPROVED, PRIVACY_VERSION } = await import('../PrivacyNoticePage');
     expect(PRIVACY_NOTICE_APPROVED).toBe(true);
-    expect(PRIVACY_VERSION).toBe('2026-11-28');
+    expect(PRIVACY_VERSION).toBe('2026-12-01');
   });
 
   it('covers the organisations, legal basis, guardian and photo consent, retention and deletion, in English and Swedish', async () => {
