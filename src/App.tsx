@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useMemo } from 'react';
+import { lazy, Suspense, useState, useEffect, useCallback, useMemo } from 'react';
 import { Navbar } from './components/Navbar';
 import { RefWorkflowMindMap } from './components/RefWorkflowMindMap';
 import { RefTrackComparison } from './components/RefTrackComparison';
@@ -41,6 +41,9 @@ import type { PartnerLogo } from './data/roboData';
 import { RoboCursor } from './components/RoboCursor';
 import { useLanguage, useSiteLanguage } from './context/LanguageContext';
 import { hrefToTarget, initialRouteFromLocation, isExternalHref, pathForRoute, routeFromPath } from './lib/routes';
+
+const RoboSprintScoreboard = lazy(() => import('./pages/RoboSprintScoreboard'));
+const ROBO_SPRINT_META = { title: 'Robo Sprint Scoring | RoboKidovation', description: 'Live RoboKidovation standings and match results.' };
 
 /** The INIAC Admin Panel's sign-in (the city sites' footers link here too). */
 const ADMIN_PANEL_URL = 'https://iniac.se/auth';
@@ -98,7 +101,8 @@ export function App() {
 
   // Tab title and description of the site the page belongs to (vfi, a city site, or IBK);
   // the built page per site carries the same text for link previews.
-  const pageMeta = cityPageFor(currentRoute)?.city.meta ?? SITE_META.vfi;
+  const pageMeta = currentRoute === 'robo-sprint-scoring'
+    ? ROBO_SPRINT_META : cityPageFor(currentRoute)?.city.meta ?? SITE_META.vfi;
   useEffect(() => {
     document.title = pageMeta.title;
     document.querySelector('meta[name="description"]')?.setAttribute('content', pageMeta.description);
@@ -168,10 +172,18 @@ export function App() {
   const innohackTracks = useMemo(() => innohackTracksFrom(sections), [sections]);
   const fadeIn = `transition-opacity duration-300 ${ready ? 'opacity-100' : 'opacity-0'}`;
   // Header and footer from the same document, on every page of the site.
-  const site = useMemo(() => applyFrame(baseSite, sections, language), [baseSite, sections, language]);
+  const site = useMemo(() => {
+    const frame = applyFrame(baseSite, sections, language);
+    if (homeCity || frame.nav.links.some(({ id }) => id === 'robo-sprint-scoring')) return frame;
+    return { ...frame, nav: { ...frame.nav, links: [...frame.nav.links, { id: 'robo-sprint-scoring', label: { en: 'Live scoring', sv: 'Livepoäng' } }] } };
+  }, [baseSite, homeCity, sections, language]);
   /** Header/footer links may point to other sites. */
   const navigateOrOpen = (target: string, tab?: IntakeProgramTab) =>
     isExternalHref(target) ? goHref(target) : handleNavigate(target, tab);
+
+  if (currentRoute === 'robo-sprint-scoring') {
+    return <Suspense fallback={<p role="status" className="p-6">Loading live scoring…</p>}><RoboSprintScoreboard /></Suspense>;
+  }
 
   if (cityPage) {
     const { city, page, path } = cityPage;
