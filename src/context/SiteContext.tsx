@@ -63,6 +63,10 @@ export interface SiteConfig {
   designV2?: boolean;
   /** City the site belongs to; null = the open multi-city VFI intake. */
   location: SiteLocation | null;
+  /** vfi and IBK: the city every registration and idea from the site's forms is filed under. Their events are all in
+   *  Västerås, so the forms no longer ask for a country and city (two Västerås children were filed under Stockholm and
+   *  hidden from the Västerås Admin lists; audit AUD-09, 1 December 2026). Display stays as for location null. */
+  formLocation?: SiteLocation;
   cityName: string;
   /** Name of the hackathon programme, e.g. "Young Inno Hack" or "RoboHack". */
   hackLabel: string;
@@ -172,6 +176,7 @@ export const CITY_SITE_SLUGS = ['vaxjo', 'eskilstuna', 'riga'];
 export const VFI_SITE: SiteConfig = {
   designV2: true,
   location: null,
+  formLocation: { countrySlug: 'sweden', citySlug: 'vasteras', countryName: 'Sweden', cityName: 'Västerås' },
   cityName: 'Västerås',
   hackLabel: 'Future InnoHack',
   finalsLabel: 'the Västerås Finals',

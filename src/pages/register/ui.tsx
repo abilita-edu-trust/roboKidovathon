@@ -4,7 +4,7 @@ import React from 'react';
 import { Check, type LucideIcon } from 'lucide-react';
 import { ACCENTS, useAccent } from './ChoiceCards';
 import { supabase } from '../../lib/supabase';
-import type { SiteConfig } from '../../context/SiteContext';
+import type { SiteConfig, SiteLocation } from '../../context/SiteContext';
 import type { Language } from '../../context/LanguageContext';
 import { pick } from '../../content/core';
 import type { RegisterPath, RegisterProgramme } from './flow';
@@ -333,15 +333,18 @@ export const MemberRows: React.FC<{
 
 export const memberRows = (n: number): Member[] => Array.from({ length: n }, () => ({ full_name: '', grade: '' }));
 
-// ── Location: city sites are locked to their city; the VFI site asks ──
+// ── Location: city sites are locked to their city, vfi and IBK to Västerås; any other site asks ──
+
+/** The city a site's forms file everything under, or null when the form asks for it. */
+export const lockedLocation = (site: SiteConfig): SiteLocation | null => site.location ?? site.formLocation ?? null;
 
 /** Initial location values for an unlocked site. */
 export const locationInitial = (site: SiteConfig): Values =>
-  site.location ? {} : { countrySlug: 'sweden', citySlug: 'vasteras', customCity: '' };
+  lockedLocation(site) ? {} : { countrySlug: 'sweden', citySlug: 'vasteras', customCity: '' };
 
 export const LocationFields: React.FC<FieldsProps & { allowCustom?: boolean }> = ({ v, set, ctx, allowCustom = true }) => {
   const { L, site } = ctx;
-  if (site.location) return null;
+  if (lockedLocation(site)) return null;
   const cities = CITIES_BY_COUNTRY[v.countrySlug] || [];
   const changeCountry = (slug: string) => {
     set('countrySlug', slug);
@@ -397,8 +400,8 @@ export interface ResolvedLocation {
 }
 
 export function resolveLocation(v: Values, site: SiteConfig): ResolvedLocation {
-  if (site.location) {
-    const l = site.location;
+  const l = lockedLocation(site);
+  if (l) {
     return { country_slug: l.countrySlug, city_slug: l.citySlug, country_name: l.countryName, city_name: l.cityName };
   }
   const country = v.countrySlug || 'sweden';
@@ -413,7 +416,7 @@ export function resolveLocation(v: Values, site: SiteConfig): ResolvedLocation {
 
 /** The review row for the location (unlocked sites only). */
 export const locationRow = (v: Values, ctx: FormCtx): SummaryRow[] => {
-  if (ctx.site.location) return [];
+  if (lockedLocation(ctx.site)) return [];
   const l = resolveLocation(v, ctx.site);
   return [[ctx.L('Location', 'Plats'), `${l.city_name}, ${l.country_name}`]];
 };
