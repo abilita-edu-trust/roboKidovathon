@@ -5,6 +5,7 @@
 export const ROUTE_PATHS: Record<string, string> = {
   'future-innovators': '/',
   challenges: '/competition',
+  'robo-sprint-scoring': '/robokidovation/live-scoring',
   workflow: '/workflow',
   events: '/events',
   about: '/about',
