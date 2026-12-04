@@ -192,7 +192,7 @@ export const COMPETITION_CATEGORIES: CompetitionCategory[] = [
     format: 'Arena Ball-Transfer Challenge',
     objective: 'Move as many balls as possible from your side into the opponent’s side before time ends. Each match begins with an equal number of balls on both sides of the arena.',
     dimensions: '2.44 m × 1.22 m arena (8 ft × 4 ft)',
-    scoring: 'Each ball successfully moved into the opponent’s side scores 5 points. Ties are broken by fewer balls remaining on your own side, then a one-minute tie-break round, then sudden death on the first ball.',
+    scoring: 'Each ball transferred to the opponent’s side scores 5 points.',
     keyRule: 'This mode builds confidence, mechanisms, movement and teamwork. Robots may push or guide balls but must not trap them permanently, and must stay within the arena throughout play.',
     tieBreak: ['Fewer balls remaining on own side', 'One-minute tie-break round', 'Sudden-death first-ball challenge'],
     judgingWeights: [
@@ -238,11 +238,11 @@ export const COMPETITION_CATEGORIES: CompetitionCategory[] = [
     title: 'ROBOKIDO SENIOR',
     division: 'SENIOR LEAGUE',
     ageRange: 'GRADES 7 – 9',
-    duration: '6 MINUTES PER MATCH',
+    duration: '3 MINUTES PER MATCH',
     format: 'Multi-Phase Arena Challenge: Agility & Cup Stacking',
     objective: 'Deploy gear-driven robotic arms and high-torque drivetrains to maneuver arena barriers, capture scoring cups, and stack them onto platform targets.',
     dimensions: 'Shared 8 ft × 4 ft divided arena mat',
-    scoring: 'Scored cups on designated podiums + fewest penalty balls at final whistle.',
+    scoring: 'Each valid cup placed on a designated podium scores 1 point.',
     keyRule: 'Each team starts with 5 balls in their court. Focus is on precision control, robotic arm kinematics, gear ratios, and strategic placement under pressure.',
     tieBreak: ['Fewest penalty balls', 'Fastest cup placement time', 'Referee discretion'],
     judgingWeights: [
@@ -277,7 +277,8 @@ export const COMPETITION_CATEGORIES: CompetitionCategory[] = [
     rulesLink: 'challenges',
     specs: [
       { label: 'ARENA SIZE', value: '8 ft × 4 ft Divided Court' },
-      { label: 'MATCH LENGTH', value: '6 Minutes' },
+      { label: 'MATCH LENGTH', value: '3 Minutes' },
+      { label: 'SCORING', value: '1 Point Per Valid Cup' },
       { label: 'STARTING BALLS', value: '5 Per Team Court' },
       { label: 'FOCUS', value: 'Arm Kinematics, Gearing, Speed' },
     ]
@@ -530,7 +531,7 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     id: 'faq-4',
     question: 'How does the ROBO-SPRINT challenge work?',
-    answer: 'It’s an arena ball-transfer challenge. Each match begins with an equal number of balls on both sides, and teams try to move as many as possible into the opponent’s side. Every ball moved across scores 5 points. Both the Junior and Senior leagues play 3-minute matches; ties are broken by fewer balls remaining, then a tie-break round, then sudden death.',
+    answer: 'Both leagues play 3-minute heats. Junior teams score 5 points per ball transferred to the opponent’s side. Junior ties go to the team with fewer balls left on its own side, then to a 60-second playoff and first-ball sudden death if needed. Senior teams score 1 point per valid cup placed. Senior ties use fewest penalty balls, then fastest cup placement, then the referee’s decision.',
     category: 'Competition & Arena'
   },
   {
