@@ -18,7 +18,7 @@ import {
   hasVotedLocally,
   canVote
 } from '../lib/ideasService';
-import { ideasClosed } from '../content/sections/innohack';
+import { useIdeasOpen } from '../lib/cityStatus';
 import { useSite } from '../context/SiteContext';
 import { hasFutureInnohack } from '../content/innohackContext';
 import { fill } from '../content/core';
@@ -75,7 +75,7 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
   // Once no idea can be voted for (the city's vote has closed), the section shows the ideas with their final votes.
   const votingOpen = ideas.length === 0 || ideas.some(canVote);
   // The idea buttons go once ideas can no longer be sent in.
-  const ideasOpen = !ideasClosed();
+  const ideasOpen = useIdeasOpen(site);
 
   // The three filter tabs: All Ideas, Kid InnoHack, Young InnoHack (on the sites that run Future InnoHack)
   const showTracks = hasFutureInnohack(site);

@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, Building, Check, Heart, Lightbulb, Trophy, X } from 'lucide-react';
 import { PublicIdea, canVote, fetchApprovedIdeas, hasVotedLocally, voteForIdea } from '../lib/ideasService';
 import { useSite } from '../context/SiteContext';
-import { ideasClosed } from '../content/sections/innohack';
+import { useIdeasOpen } from '../lib/cityStatus';
 
 const SESSION_KEY = 'vote_prompt_shown';
 const DELAY_MS = 6000;
@@ -53,7 +53,8 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
   }, [site.ideasFilter]);
 
   // Open while some idea can be voted for; with no ideas yet, while ideas can still be sent in.
-  const active = ideas !== null && (ideas.length > 0 ? ideas.some(canVote) : !ideasClosed());
+  const ideasOpen = useIdeasOpen(site);
+  const active = ideas !== null && (ideas.length > 0 ? ideas.some(canVote) : ideasOpen);
 
   useEffect(() => {
     if (!active) return;
@@ -254,7 +255,7 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
                     See all ideas
                     <ArrowRight className="w-4 h-4" />
                   </button>
-                  {!ideasClosed() && (
+                  {ideasOpen && (
                   <button
                     type="button"
                     onClick={() => go(onSubmitIdea)}

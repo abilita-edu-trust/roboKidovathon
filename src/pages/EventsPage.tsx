@@ -1,18 +1,30 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, MapPin, Calendar } from 'lucide-react';
+import { ArrowLeft, ArrowRight, MapPin, Calendar, CheckCircle2 } from 'lucide-react';
 import { UPCOMING_EVENTS, UpcomingEvent } from '../data/roboData';
 import { VenueBanner } from '../components/VenueBanner';
 
 interface EventsPageProps {
   onNavigateHome: () => void;
   onOpenRegister: () => void;
+  /** The register page on the workshop booking, which stays open after the season. */
+  onBookWorkshop?: () => void;
+  /** The ideas page with the final votes. */
+  onNavigateVoting?: () => void;
 }
+
+/** The autumn 2026 season ended with the Future InnoHack final on 12 December 2026. From then the page is the season's
+ *  record: every event marked completed, no registration buttons, and what can still be booked. */
+const SEASON_END = new Date('2026-12-12T23:59:59+01:00');
+export const seasonCompleted = (now: number = Date.now()) => now > SEASON_END.getTime();
 
 export const EventsPage: React.FC<EventsPageProps> = ({
   onNavigateHome,
   onOpenRegister,
+  onBookWorkshop,
+  onNavigateVoting,
 }) => {
+  const done = seasonCompleted();
   return (
     <div className="w-full min-h-screen bg-white text-[#0A1930] pt-28 pb-24 px-3 sm:px-6 select-none">
       <div className="w-full space-y-16">
@@ -43,13 +55,35 @@ export const EventsPage: React.FC<EventsPageProps> = ({
             className="font-headline font-black uppercase tracking-tight leading-[1.02]"
             style={{ fontSize: 'clamp(3.2rem, 7.5vw, 6.5rem)' }}
           >
-            <span className="text-stroke block">UPCOMING</span>
-            <span className="text-[#0A1930] block">EVENTS</span>
+            <span className="text-stroke block">{done ? '2026 SEASON' : 'UPCOMING'}</span>
+            <span className="text-[#0A1930] block">{done ? 'COMPLETED' : 'EVENTS'}</span>
           </h1>
 
           <p className="mt-4 text-sm sm:text-base text-slate-600 font-light max-w-2xl leading-relaxed">
-            A clear timeline of the autumn season in Västerås: qualifiers in participating schools and associations on 12–25 November, then the Robo-Sprint City Final at Mälardalen International School (MISV) on 5 December 2026 and the Future InnoHack final presentations at Mälardalen University, Västerås on 12 December 2026.
+            {done
+              ? 'The autumn 2026 season in Västerås has ended: qualifiers in participating schools and associations on 12–25 November, the Robo-Sprint City Final at Mälardalen International School (MISV) on 5 December 2026 and the Future InnoHack final presentations at Mälardalen University, Västerås on 12 December 2026. Registration for these events is closed; every registration made is kept.'
+              : 'A clear timeline of the autumn season in Västerås: qualifiers in participating schools and associations on 12–25 November, then the Robo-Sprint City Final at Mälardalen International School (MISV) on 5 December 2026 and the Future InnoHack final presentations at Mälardalen University, Västerås on 12 December 2026.'}
           </p>
+          {done && (
+            <div className="mt-6 flex flex-wrap gap-3">
+              <button
+                onClick={onBookWorkshop ?? onOpenRegister}
+                className="bg-[#FFCD00] hover:bg-[#FACC15] text-[#0A1930] font-syne font-black text-xs uppercase tracking-wider py-3.5 px-6 shadow-md flex items-center gap-2 transition-all active:scale-95"
+              >
+                <span>BOOK A SCHOOL WORKSHOP OR DEMO</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </button>
+              {onNavigateVoting && (
+                <button
+                  onClick={onNavigateVoting}
+                  className="border border-slate-300 hover:bg-slate-50 text-[#0A1930] font-syne font-black text-xs uppercase tracking-wider py-3.5 px-6 flex items-center gap-2 transition-colors"
+                >
+                  <span>SEE THE IDEAS AND FINAL VOTES</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
+          )}
         </motion.div>
 
         {/* ── CHRONOLOGICAL EVENT CARDS ── */}
@@ -64,7 +98,7 @@ export const EventsPage: React.FC<EventsPageProps> = ({
           >
             <div className="lg:col-span-3 space-y-2">
               <span className="inline-block text-xs font-mono-code font-bold text-[#006AA7] uppercase tracking-wider">
-                STAGE 01 QUALIFIERS
+                STAGE 01 QUALIFIERS{done && ' · COMPLETED'}
               </span>
               <div className="flex items-center gap-2 text-[#006AA7] pt-2">
                 <Calendar className="w-4 h-4" />
@@ -153,13 +187,20 @@ export const EventsPage: React.FC<EventsPageProps> = ({
                     </div>
                   )}
 
-                  <button
-                    onClick={onOpenRegister}
-                    className="bg-[#FFCD00] hover:bg-[#FACC15] text-[#0A1930] font-syne font-black text-xs uppercase tracking-wider py-3.5 px-6 shadow-md flex items-center gap-2 transition-all active:scale-95"
-                  >
-                    <span>{event.cta}</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
+                  {done ? (
+                    <span className="inline-flex items-center gap-2 text-xs font-mono-code font-bold text-slate-600 uppercase tracking-wider py-3.5 px-1">
+                      <CheckCircle2 className="w-4 h-4 text-[#006AA7]" aria-hidden="true" />
+                      <span>Completed</span>
+                    </span>
+                  ) : (
+                    <button
+                      onClick={onOpenRegister}
+                      className="bg-[#FFCD00] hover:bg-[#FACC15] text-[#0A1930] font-syne font-black text-xs uppercase tracking-wider py-3.5 px-6 shadow-md flex items-center gap-2 transition-all active:scale-95"
+                    >
+                      <span>{event.cta}</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </button>
+                  )}
                 </div>
               </div>
             </motion.div>
@@ -172,17 +213,19 @@ export const EventsPage: React.FC<EventsPageProps> = ({
         {/* ── BOTTOM FAQ BANNER ── */}
         <div className="p-8 sm:p-12 bg-[#013A63] text-white text-center space-y-4">
           <h3 className="font-headline font-black text-2xl uppercase tracking-tight">
-            Questions About Event Attendance &amp; Schedules?
+            {done ? 'Bring Robotics to Your School' : 'Questions About Event Attendance & Schedules?'}
           </h3>
           <p className="text-xs sm:text-sm text-slate-200 font-light max-w-lg mx-auto leading-relaxed">
-            School coordinators and parents can register student teams or request spectator passes for the Grand Finale in Västerås.
+            {done
+              ? 'Schools and associations can still book a hands-on workshop or a demo. Dates for the next season will be published on this site once they are confirmed.'
+              : 'School coordinators and parents can register student teams or request spectator passes for the Grand Finale in Västerås.'}
           </p>
           <div className="pt-2">
             <button
-              onClick={onOpenRegister}
+              onClick={done ? onBookWorkshop ?? onOpenRegister : onOpenRegister}
               className="bg-[#FFCD00] hover:bg-[#FACC15] text-[#0A1930] font-syne font-black text-xs sm:text-sm uppercase tracking-wider py-3.5 px-8 shadow-md transition-all active:scale-95"
             >
-              <span>REGISTER SCHOOL, ASSOCIATION OR TEAM</span>
+              <span>{done ? 'BOOK A WORKSHOP OR DEMO' : 'REGISTER SCHOOL, ASSOCIATION OR TEAM'}</span>
             </button>
           </div>
         </div>

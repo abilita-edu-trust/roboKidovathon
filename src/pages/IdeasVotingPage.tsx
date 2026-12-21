@@ -25,7 +25,7 @@ import {
   hasVotedLocally,
   canVote
 } from '../lib/ideasService';
-import { ideasClosed } from '../content/sections/innohack';
+import { useIdeasOpen } from '../lib/cityStatus';
 
 // The three filter tabs, the same as on the home page's voting section.
 const TRACK_TABS: { id: IdeaTrackFilter; label: string }[] = [
@@ -107,7 +107,7 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
   // Once no idea can be voted for (the city's vote has closed), the page shows the ideas with their final votes;
   // the idea buttons go once ideas can no longer be sent in.
   const votingOpen = ideas.length === 0 || ideas.some(canVote);
-  const ideasOpen = !ideasClosed();
+  const ideasOpen = useIdeasOpen(site);
 
   // Filtered Ideas
   const filteredIdeas = useMemo(() => {

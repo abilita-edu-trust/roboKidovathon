@@ -48,7 +48,7 @@ import {
 } from './flow';
 import { FORMS } from './forms';
 import { UserFacingError, lockedLocation, type FormCtx, type SubmitResult, type SummaryRow, type Values } from './ui';
-import { formTypeOf, isFormClosed, useCityStatus } from '../../lib/cityStatus';
+import { formTypeOf, ideasOpenFor, isFormClosed, useCityStatus } from '../../lib/cityStatus';
 import { ANY_THEME, lookupTeamCode, normaliseCode, useYoungState, youngRegistrationClosed } from '../../content/youngChallenges';
 import { ChallengesClosed, ChoicesStep, TeamStep, choicesError, teamStepError, themeChoiceName } from './YoungSteps';
 import { AccentContext, ACCENTS, ChoiceGroup, type Accent, type ChoiceItem } from './ChoiceCards';
@@ -234,8 +234,11 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
   const kidBlocked = path.track === 'kid' && !kidOpen;
   // A form the city has closed: the form step explains that instead of asking.
   const formClosed = isFormClosed(cityStatus, formTypeOf(formId, path));
-  /** A pathway whose form the city has closed: greyed with the reason on vfi and IBK, left out elsewhere. */
+  const ideaFormClosed = formClosed && formId === 'idea';
+  /** A pathway whose form the city has closed: greyed with the reason on vfi and IBK, left out elsewhere. The idea
+   *  pathway's form is only known once a theme is picked, so it follows the site's idea rule (ideasOpenFor) directly. */
   const activityClosed = (a: ActivityId) => {
+    if (a === 'idea') return !ideasOpenFor(site, cityStatus);
     const p = { ...path, activity: a };
     return isFormClosed(cityStatus, formTypeOf(formFor(p), p));
   };
@@ -829,7 +832,7 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
               title: T(c.title),
               desc: T(c.desc),
               icon: registerIcon(c.icon),
-              closed: activityClosed(c.id) ? L('Registration closed', 'Anmälan är stängd') : undefined,
+              closed: activityClosed(c.id) ? (c.id === 'idea' ? L('Ideas closed', 'Idéer stängda') : L('Registration closed', 'Anmälan är stängd')) : undefined,
             }))}
           />
           {path.programme === 'hack' && path.activity && themeChoices(path).length > 0 && (
@@ -886,13 +889,15 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
           <div className="p-5 bg-[#FFFBEA] border-2 border-[#FFCD00] space-y-3">
             <p className="flex items-center gap-2 font-headline font-black text-sm uppercase tracking-tight text-[#0A1930]">
               <Lock className="w-4 h-4 text-[#006AA7]" aria-hidden="true" />
-              {L('Registration closed', 'Anmälan är stängd')}
+              {ideaFormClosed ? L('Idea submissions have closed', 'Idéinlämningen är stängd') : L('Registration closed', 'Anmälan är stängd')}
             </p>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              {L(
-                'This form no longer takes registrations. Every registration already made is kept.',
-                'Formuläret tar inte längre emot anmälningar. Alla anmälningar som redan gjorts finns kvar.',
-              )}
+              {ideaFormClosed
+                ? L('This form no longer takes ideas. Every idea already sent is kept.', 'Formuläret tar inte längre emot idéer. Alla idéer som redan skickats finns kvar.')
+                : L(
+                    'This form no longer takes registrations. Every registration already made is kept.',
+                    'Formuläret tar inte längre emot anmälningar. Alla anmälningar som redan gjorts finns kvar.',
+                  )}
             </p>
             <button type="button" onClick={() => goToKind(steps.includes('activity') ? 'activity' : 'role')} className={outlineBtn}>
               <ArrowLeft className="w-3.5 h-3.5" />
@@ -909,9 +914,12 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
               {L('Idea submissions closed on 7 December 2026', 'Idéinlämningen stängde den 7 december 2026')}
             </p>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              {path.track === 'kid'
-                ? L('You can still register for Kid InnoHack until 3 December 2026.', 'Du kan fortfarande anmäla dig till Kid InnoHack till och med 3 december 2026.')
-                : L('You can still register for the Young InnoHack hackathon.', 'Du kan fortfarande anmäla dig till hackathonet Young InnoHack.')}
+              {/* Point to the track's registration only while it is still open (both closed when the season ended). */}
+              {path.track === 'kid' && kidOpen
+                ? L('You can still register for Kid InnoHack.', 'Du kan fortfarande anmäla dig till Kid InnoHack.')
+                : path.track === 'young' && young.registrationOpen
+                  ? L('You can still register for the Young InnoHack hackathon.', 'Du kan fortfarande anmäla dig till hackathonet Young InnoHack.')
+                  : L('Every idea already sent is kept, and the published ones are on the ideas page.', 'Alla idéer som redan skickats finns kvar, och de publicerade finns på idésidan.')}
             </p>
             <button type="button" onClick={() => goToKind('activity')} className={outlineBtn}>
               <ArrowLeft className="w-3.5 h-3.5" />
