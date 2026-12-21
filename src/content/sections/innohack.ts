@@ -230,7 +230,8 @@ export function innohackTracks(register: (tab: string) => string): ProgrammeTrac
       ],
       image: '',
       imageAlt: bi('Students and professionals working on a challenge', 'Studenter och yrkesverksamma som arbetar med en utmaning'),
-      registrationOpen: true,
+      // Closed since the 12 December 2026 final (also by its database switch); the Site CMS switch reopens it.
+      registrationOpen: false,
       closedMessage: bi('Registration has closed', 'Anmälan är stängd'),
       audiences: [
         audience({
