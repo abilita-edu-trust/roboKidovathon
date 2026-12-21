@@ -15,8 +15,10 @@ import {
   fetchApprovedIdeas,
   matchesTrack,
   voteForIdea,
-  hasVotedLocally
+  hasVotedLocally,
+  canVote
 } from '../lib/ideasService';
+import { ideasClosed } from '../content/sections/innohack';
 import { useSite } from '../context/SiteContext';
 import { hasFutureInnohack } from '../content/innohackContext';
 import { fill } from '../content/core';
@@ -70,6 +72,11 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
     };
   }, []);
 
+  // Once no idea can be voted for (the city's vote has closed), the section shows the ideas with their final votes.
+  const votingOpen = ideas.length === 0 || ideas.some(canVote);
+  // The idea buttons go once ideas can no longer be sent in.
+  const ideasOpen = !ideasClosed();
+
   // The three filter tabs: All Ideas, Kid InnoHack, Young InnoHack (on the sites that run Future InnoHack)
   const showTracks = hasFutureInnohack(site);
   const tracks: { id: IdeaTrackFilter; label: string }[] = [
@@ -114,21 +121,23 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
             <span>{fill(t(data.eyebrow), { city: site.designV2 ? site.cityName : site.cityName.toUpperCase() })}</span>
           </div>
           <h3 className="font-headline font-black text-2xl sm:text-3xl uppercase tracking-tight text-[#0A1930]">
-            {t(data.title)}
+            {t(votingOpen ? data.title : data.closedTitle)}
           </h3>
           <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-xl">
-            {fill(t(data.intro), { finals: site.finalsLabel })}
+            {votingOpen ? fill(t(data.intro), { finals: site.finalsLabel }) : t(data.closedIntro)}
           </p>
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
-          <button
-            type="button"
-            onClick={onNavigateSubmit}
-            className="py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-headline font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-sm transition-all"
-          >
-            <span>{t(data.submitButton)}</span>
-          </button>
+          {ideasOpen && (
+            <button
+              type="button"
+              onClick={onNavigateSubmit}
+              className="py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-headline font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-sm transition-all"
+            >
+              <span>{t(data.submitButton)}</span>
+            </button>
+          )}
           <button
             type="button"
             onClick={onNavigateIdeas}
@@ -190,12 +199,14 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
           <p className="text-xs text-slate-500 mt-1">
             {t(data.emptyText)}
           </p>
-          <button
-            onClick={onNavigateSubmit}
-            className="mt-3 py-2 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-headline font-bold text-xs uppercase"
-          >
-            {t(data.emptyButton)}
-          </button>
+          {ideasOpen && (
+            <button
+              onClick={onNavigateSubmit}
+              className="mt-3 py-2 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-headline font-bold text-xs uppercase"
+            >
+              {t(data.emptyButton)}
+            </button>
+          )}
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -271,6 +282,7 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
 
                   {/* Single Action Button: Vote for this Idea & Share */}
                   <div className="pt-2 border-t border-slate-100 flex items-center gap-2">
+                    {canVote(idea) ? (
                     <button
                       type="button"
                       disabled={hasVoted}
@@ -284,6 +296,11 @@ export const VoteYoungMindsSection: React.FC<VoteYoungMindsSectionProps> = ({
                       <Heart className={`w-3.5 h-3.5 ${hasVoted ? 'fill-current' : ''}`} />
                       <span>{hasVoted ? t(data.voted) : t(data.voteButton)}</span>
                     </button>
+                    ) : (
+                      <span className="flex-1 py-2.5 px-3 bg-slate-100 text-slate-600 font-headline font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-1.5">
+                        {t(data.votingClosed)}
+                      </span>
+                    )}
 
                     <button
                       type="button"

@@ -2,8 +2,9 @@ import React, { useEffect, useState } from 'react';
 import { useT } from '../content/useT';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, Building, Check, Heart, Lightbulb, Trophy, X } from 'lucide-react';
-import { PublicIdea, fetchApprovedIdeas, hasVotedLocally, voteForIdea } from '../lib/ideasService';
+import { PublicIdea, canVote, fetchApprovedIdeas, hasVotedLocally, voteForIdea } from '../lib/ideasService';
 import { useSite } from '../context/SiteContext';
+import { ideasClosed } from '../content/sections/innohack';
 
 const SESSION_KEY = 'vote_prompt_shown';
 const DELAY_MS = 6000;
@@ -19,6 +20,7 @@ interface VotePromptProps {
  * "Vote for an idea" popup: opens once per browser session, 6 s after the
  * visit starts, and any time from the floating button in the bottom-left corner.
  * Shows the current top ideas so visitors can vote without leaving the page.
+ * Once no idea on the site can be voted for (its city's vote has closed), neither the popup nor the button shows.
  */
 export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea }) => {
   const site = useSite();
@@ -37,7 +39,24 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  // The ideas are read up front: whether anything can still be voted for decides if the prompt shows at all.
   useEffect(() => {
+    let live = true;
+    fetchApprovedIdeas(site.ideasFilter).then((list) => {
+      if (!live) return;
+      setIdeas(list);
+      setVoted(Object.fromEntries(list.map((i) => [i.id, hasVotedLocally(i.id)])));
+    });
+    return () => {
+      live = false;
+    };
+  }, [site.ideasFilter]);
+
+  // Open while some idea can be voted for; with no ideas yet, while ideas can still be sent in.
+  const active = ideas !== null && (ideas.length > 0 ? ideas.some(canVote) : !ideasClosed());
+
+  useEffect(() => {
+    if (!active) return;
     let alreadyShown = false;
     try {
       alreadyShown = sessionStorage.getItem(SESSION_KEY) === '1';
@@ -55,16 +74,7 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
       }
     }, DELAY_MS);
     return () => window.clearTimeout(timer);
-  }, []);
-
-  // Load the leaderboard the first time the popup opens.
-  useEffect(() => {
-    if (!open || ideas) return;
-    fetchApprovedIdeas(site.ideasFilter).then((list) => {
-      setIdeas(list);
-      setVoted(Object.fromEntries(list.map((i) => [i.id, hasVotedLocally(i.id)])));
-    });
-  }, [open, ideas, site.ideasFilter]);
+  }, [active]);
 
   useEffect(() => {
     if (!open) return;
@@ -96,6 +106,8 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
   };
 
   const top = (ideas ?? []).slice(0, TOP_N);
+
+  if (!active) return null;
 
   return (
     <>
@@ -212,6 +224,7 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
                               <span>{idea.votes_count}</span>
                             </div>
                           </div>
+                          {canVote(idea) && (
                           <button
                             type="button"
                             onClick={() => handleVote(idea)}
@@ -225,6 +238,7 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
                             {isVoted ? <Check className="w-3.5 h-3.5" /> : <Heart className="w-3.5 h-3.5" />}
                             {isVoted ? 'Voted' : 'Vote'}
                           </button>
+                          )}
                         </li>
                       );
                     })}
@@ -240,6 +254,7 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
                     See all ideas
                     <ArrowRight className="w-4 h-4" />
                   </button>
+                  {!ideasClosed() && (
                   <button
                     type="button"
                     onClick={() => go(onSubmitIdea)}
@@ -248,6 +263,7 @@ export const VotePrompt: React.FC<VotePromptProps> = ({ onGoToVote, onSubmitIdea
                     <Lightbulb className="w-4 h-4" />
                     Submit an idea
                   </button>
+                  )}
                 </div>
               </div>
             </motion.div>
