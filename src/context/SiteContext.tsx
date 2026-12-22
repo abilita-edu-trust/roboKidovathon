@@ -30,8 +30,9 @@ export interface IdeasCityFilter {
 
 export interface IntakeVolunteerConfig {
   eventOptions: { value: string; en: string; sv: string; lv?: string }[];
-  eyebrow: Bilingual;
-  intro: Bilingual;
+  eyebrow?: Bilingual;
+  /** The volunteer form's intro; the form's own wording when left out. */
+  intro?: Bilingual;
   teamName: string;
 }
 
@@ -378,6 +379,18 @@ export const VFI_SITE: SiteConfig = {
       { label: '2026 FINALS · SWEDEN', value: '2, 5 & 12 DECEMBER' },
       { label: 'NEXT · RIGA (PLANNED)', value: '6 FEBRUARY 2027' },
     ],
+  },
+  intake: {
+    ...VFI_SITE_2026.intake,
+    // The volunteer and mentor form stays open after the 2026 season (workshops, demos and 2027 events), so it no
+    // longer offers the completed December 2026 events. Same stored values as before, for the Admin filters.
+    volunteer: {
+      eventOptions: [
+        { value: 'school-workshops-demos', en: 'In-school workshops & demos', sv: 'Workshoppar och demos på skolor' },
+        { value: 'any-vfi-event', en: 'Any VFI event', sv: 'Valfritt VFI-evenemang' },
+      ],
+      teamName: 'VFI',
+    },
   },
   footer: {
     ...VFI_SITE_2026.footer,
