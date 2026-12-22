@@ -631,8 +631,8 @@
          "lv": ""
         },
         "description": {
-         "en": "Lgr22-aligned workshops with kits and instructors, leading to an inter-school final for your best teams.",
-         "lv": ""
+         "en": "Curriculum-aligned workshops with kits and instructors, leading to an inter-school final for your best teams.",
+         "lv": "Mācību saturam atbilstošas darbnīcas ar komplektiem un instruktoriem, kas noslēdzas ar starpskolu finālu jūsu labākajām komandām."
         },
         "steps": [
          {
@@ -647,8 +647,8 @@
          },
          {
           "title": {
-           "en": "Plan with Lgr22",
-           "lv": ""
+           "en": "Plan with the curriculum",
+           "lv": "Plāno atbilstoši mācību saturam"
           },
           "description": {
            "en": "Link the sessions to technology and maths goals.",
@@ -698,8 +698,8 @@
         },
         "benefits": [
          {
-          "en": "Connect learning to LGR22",
-          "lv": ""
+          "en": "Connect learning to the curriculum",
+          "lv": "Saisti mācīšanos ar mācību saturu"
          },
          {
           "en": "Bring practical STEM into classrooms",
@@ -1863,8 +1863,8 @@
        "lv": ""
       },
       "summary": {
-       "en": "Lgr22 curriculum-aligned robotics demos and 20-hour STEM workshops delivered straight to your school.",
-       "lv": ""
+       "en": "Curriculum-aligned robotics demos and 20-hour STEM workshops delivered straight to your school.",
+       "lv": "Mācību saturam atbilstošas robotikas demonstrācijas un 20 stundu STEM darbnīcas tieši jūsu skolā."
       },
       "eligibility": {
        "en": "Primary, middle and secondary schools, and educational associations.",
@@ -1895,8 +1895,8 @@
          "lv": ""
         },
         "badge": {
-         "en": "Lgr22 Aligned",
-         "lv": ""
+         "en": "Curriculum aligned",
+         "lv": "Atbilst mācību saturam"
         }
        },
        {

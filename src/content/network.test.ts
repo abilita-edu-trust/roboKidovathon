@@ -145,7 +145,8 @@ describe('the vfi and Riga network: home pages', () => {
       ['robokidovation', '6 February 2027 · planned', []],
       ['innohack', 'Dates to be announced', [['kid', 'Dates to be announced'], ['young', 'University Grand Finale under discussion']]],
     ]);
-    const leak = /MISV|Västerås|Mälardalen|\bMDU\b|Eskilstuna|Växhuset|ABF|(October|November|December) 2026|SEK/;
+    // Nor the Swedish curriculum (Lgr22).
+    const leak = /MISV|Västerås|Mälardalen|\bMDU\b|Eskilstuna|Växhuset|(October|November|December) 2026|\bSEK\b|\bABF\b|lgr ?22/i;
     // The Swedish journey and the menu, hero and footer links to it are about Sweden on purpose.
     const own = sections('riga').filter((s) => !['season-2026', 'header', 'hero', 'footer'].includes(s.type));
     for (const s of own)

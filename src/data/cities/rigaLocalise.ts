@@ -139,6 +139,18 @@ const TEXT: Record<string, Bi> = {
     'Teams will be formed during the first workshop.',
     'Komandas tiks izveidotas pirmās darbnīcas laikā.',
   ),
+  // The Swedish curriculum (Lgr22) is not Riga's: the wording Riga's Site CMS content already uses.
+  'Lgr22-aligned workshops with kits and instructors, leading to an inter-school final for your best teams.': L(
+    'Curriculum-aligned workshops with kits and instructors, leading to an inter-school final for your best teams.',
+    'Mācību saturam atbilstošas darbnīcas ar komplektiem un instruktoriem, kas noslēdzas ar starpskolu finālu jūsu labākajām komandām.',
+  ),
+  'Plan with Lgr22': L('Plan with the curriculum', 'Plāno atbilstoši mācību saturam'),
+  'Connect learning to LGR22': L('Connect learning to the curriculum', 'Saisti mācīšanos ar mācību saturu'),
+  'Lgr22 curriculum-aligned robotics demos and 20-hour STEM workshops delivered straight to your school.': L(
+    'Curriculum-aligned robotics demos and 20-hour STEM workshops delivered straight to your school.',
+    'Mācību saturam atbilstošas robotikas demonstrācijas un 20 stundu STEM darbnīcas tieši jūsu skolā.',
+  ),
+  'Lgr22 Aligned': L('Curriculum aligned', 'Atbilst mācību saturam'),
 };
 
 const isBi = (v: unknown): v is Bi =>
