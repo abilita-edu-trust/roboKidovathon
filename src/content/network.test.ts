@@ -9,7 +9,8 @@ const { CITY_SITES } = await import('../components/city/citySites');
 const { ibkSite } = await import('../data/cities/ibk');
 const { defaultSections, SECTION_DEFS, KNOWN_SECTION_TYPES } = await import('./registry');
 const { resolveDocument } = await import('./document');
-const { NETWORK_EVENTS, eventsFor, networkHref, networkSiteOf } = await import('./network');
+const { NETWORK_EVENTS, eventsFor, linkShown, networkHref, networkSiteOf } = await import('./network');
+const { publicHighlights } = await import('./sections/network');
 
 type Env = Parameters<typeof defaultSections>[0];
 const noop = () => {};
@@ -154,10 +155,58 @@ describe('the vfi and Riga network: home pages', () => {
       }
   });
 
-  it('shows Riga only its own partners', () => {
-    const partners = data('riga', 'partners') as { logos: { name: string }[] };
-    expect(partners.logos.map((l) => l.name)).toEqual(['INIAC', 'SkillSkolan', 'Blix']);
-    expect((data('vfi', 'partners') as { logos: unknown[] }).logos.length).toBe(5);
+  it('shows Riga only its confirmed partners, with SkillSkolan as education and technology partner on both sites', () => {
+    const partners = data('riga', 'partners') as { logos: { name: string; role: Bi }[] };
+    expect(partners.logos.map((l) => l.name)).toEqual(['INIAC', 'SkillSkolan']);
+    const vfi = (data('vfi', 'partners') as { logos: { name: string; role: Bi }[] }).logos;
+    expect(vfi.length).toBe(5);
+    for (const logos of [partners.logos, vfi]) {
+      expect(logos.find((l) => l.name === 'SkillSkolan')?.role.en).toBe('Education & Technology Partner');
+    }
+    expect(vfi.find((l) => l.name === 'Blix')?.role.en).toBe('Robotics-Kit Partner');
+    // No text on either site calls anyone but SkillSkolan the technology partner.
+    for (const site of ['vfi', 'riga']) {
+      for (const s of sections(site)) {
+        for (const [path, t] of texts(s.data)) {
+          if (/technology (and kit )?partner/i.test(t.en)) expect(t.en, `${site} ${s.id}${path}`).toMatch(/SkillSkolan|Education & Technology/);
+        }
+      }
+    }
+    expect(CITY_SITES.riga.site.footer.description.en).toMatch(/SkillSkolan as education and technology partner/);
+    expect(CITY_SITES.riga.site.footer.description.en).not.toMatch(/Blix/);
+    expect(VFI_SITE.footer.description.en).toMatch(/SkillSkolan as education and technology partner/);
+  });
+
+  it('shows a season highlight only once it is approved and has a photo or video, on vfi and Riga alike', () => {
+    const base = { title: { en: 'Final', sv: '' }, caption: { en: '', sv: '' }, image: '/site/final.jpg', video: '' };
+    expect(publicHighlights([{ ...base, approved: false }])).toEqual([]);
+    expect(publicHighlights([{ ...base } as never])).toEqual([]);
+    expect(publicHighlights([{ ...base, image: '', approved: true }])).toEqual([]);
+    expect(publicHighlights([{ ...base, approved: true }])).toHaveLength(1);
+    const blank = (data('vfi', 'season-2026') as { gallery: { approved: boolean }[] }).gallery;
+    expect(blank.every((h) => h.approved === false)).toBe(true);
+  });
+
+  it('links to results only once they are published, and to Riga forms only while Riga has them open', () => {
+    const winners = NETWORK_EVENTS.flatMap((e) => e.links).find((l) => l.path === '/#winners')!;
+    const open = () => false;
+    expect(linkShown(winners, open, new Set())).toBe(false);
+    expect(linkShown(winners, open, new Set(['sweden/vasteras']))).toBe(true);
+    const workshop = { label: winners.label, site: 'riga' as const, path: '/riga/register?tab=workshop' };
+    expect(linkShown(workshop, open, new Set())).toBe(true);
+    expect(linkShown(workshop, (tab) => tab === 'workshop', new Set())).toBe(false);
+  });
+
+  it('works for a new region the same way: its own form, and the Swedish journey labelled as Sweden', async () => {
+    // A new region's site adds its routes, as Riga's did (src/lib/routes.ts).
+    const { ROUTE_PATHS } = await import('../lib/routes');
+    ROUTE_PATHS['tallinn-register'] = '/tallinn/register';
+    const tallinn = { ...CITY_SITES.riga.site, nav: { ...CITY_SITES.riga.site.nav, homeRoute: 'tallinn', registerRoute: 'tallinn-register' } };
+    const opp = SECTION_DEFS.opportunities.defaults({ ...envFor('riga'), siteKey: 'tallinn', config: tallinn, city: undefined });
+    for (const h of hrefs(opp)) expect(h).toMatch(/^\/tallinn\/register\?tab=[\w-]+$/);
+    const season = SECTION_DEFS['season-2026'].defaults({ ...envFor('riga'), siteKey: 'tallinn', config: tallinn, city: undefined }) as { title: Bi };
+    expect(season.title.en).toMatch(/in Sweden/);
+    delete ROUTE_PATHS['tallinn-register'];
   });
 
   it('sends every Riga registration to Riga’s own register page, and every vfi one to vfi’s', () => {

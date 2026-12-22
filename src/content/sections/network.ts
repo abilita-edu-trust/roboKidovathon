@@ -3,11 +3,12 @@
 // (one list for both sites); their headings and texts are edited per site in the Site CMS. The photos and videos
 // of the 2026 season are edited once, in vfi's "season-2026" section, and shown on both sites.
 import type { SiteConfig } from '../../context/SiteContext';
+import { pathForRoute } from '../../lib/routes';
 import { tri, networkSiteOf, type NetworkSite } from '../network';
 import type { Bi } from '../core';
 import type { ReadMoreData } from './simple';
 
-/** A photo or video from the 2026 season, approved for public use. Items without a photo or video are not shown. */
+/** A photo or video from the 2026 season. Shown only when approved and it has a photo or video. */
 export interface SeasonHighlight {
   title: Bi;
   caption: Bi;
@@ -15,16 +16,22 @@ export interface SeasonHighlight {
   image: string;
   /** Video link (YouTube or Vimeo); not uploaded. */
   video: string;
+  /** Approved for publication: consent checked for everyone shown, no pupils' names. Off by default. */
+  approved: boolean;
 }
+
+/** The highlights the public sees: approved, with a photo or video. */
+export const publicHighlights = (list: SeasonHighlight[]): SeasonHighlight[] =>
+  list.filter((h) => h && h.approved === true && (h.image || h.video));
 
 export interface SeasonData {
   eyebrow: Bi;
   title: Bi;
   intro: Bi;
-  highlightsTitle: Bi;
-  highlightsEmpty: Bi;
+  galleryTitle: Bi;
+  galleryEmpty: Bi;
   /** Edited on vfi only; Riga shows vfi's list. */
-  highlights: SeasonHighlight[];
+  gallery: SeasonHighlight[];
   watchVideo: Bi;
 }
 
@@ -41,10 +48,11 @@ export interface Riga2027Data {
   visit: Bi;
 }
 
-const BLANK_HIGHLIGHT: SeasonHighlight = { title: tri('', '', ''), caption: tri('', '', ''), image: '', video: '' };
+const BLANK_HIGHLIGHT: SeasonHighlight = { title: tri('', '', ''), caption: tri('', '', ''), image: '', video: '', approved: false };
 
 export const seasonDefaults = (c: SiteConfig): SeasonData => {
-  const riga = networkSiteOf(c.nav.homeRoute) === 'riga';
+  // Every site but vfi (Riga, and any later region) labels these as events that took place in Sweden.
+  const riga = networkSiteOf(c.nav.homeRoute) !== 'vfi';
   return {
     eyebrow: riga
       ? tri('OUR SWEDISH JOURNEY · 2026', 'VÅR RESA I SVERIGE · 2026', 'MŪSU CEĻŠ ZVIEDRIJĀ · 2026')
@@ -63,13 +71,13 @@ export const seasonDefaults = (c: SiteConfig): SeasonData => {
           'Tre finaler i två svenska städer: RoboKidovation i Eskilstuna och Västerås, och Future InnoHacks stora final på Mälardalens universitet.',
           'Trīs fināli divās Zviedrijas pilsētās: RoboKidovation Eskilstunā un Vesterosā un Future InnoHack lielais fināls Mälardalenas universitātē.',
         ),
-    highlightsTitle: tri('Highlights', 'Höjdpunkter', 'Spilgtākie mirkļi'),
-    highlightsEmpty: tri(
+    galleryTitle: tri('Highlights', 'Höjdpunkter', 'Spilgtākie mirkļi'),
+    galleryEmpty: tri(
       'Approved photos and videos from the 2026 events will appear here.',
       'Godkända bilder och filmer från evenemangen 2026 visas här.',
       'Šeit būs redzami apstiprināti 2026. gada pasākumu foto un video.',
     ),
-    highlights: [BLANK_HIGHLIGHT],
+    gallery: [BLANK_HIGHLIGHT],
     watchVideo: tri('Watch the video', 'Se filmen', 'Skatīties video'),
   };
 };
@@ -123,10 +131,11 @@ export const riga2027Defaults = (c: SiteConfig): Riga2027Data => {
   };
 };
 
-/** Schools, universities, sponsors and industry: each card opens the site's own form. */
+/** Schools, universities, sponsors and industry: each card opens the site's own form (its register route), so
+ *  enquiries are recorded for that site's city. */
 export const opportunitiesDefaults = (c: SiteConfig): ReadMoreData => {
   const site: NetworkSite = networkSiteOf(c.nav.homeRoute) ?? 'vfi';
-  const reg = (tab: string) => (site === 'riga' ? `/riga/register?tab=${tab}` : `/register?tab=${tab}`);
+  const reg = (tab: string) => `${pathForRoute(c.nav.registerRoute)}?tab=${tab}`;
   return {
     eyebrow: site === 'riga'
       ? tri('GET INVOLVED · RIGA 2027', 'VAR MED · RIGA 2027', 'IESAISTIES · RĪGA 2027')

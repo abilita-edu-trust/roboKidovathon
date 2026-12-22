@@ -279,15 +279,15 @@
      "en": "Three finals in two Swedish cities: RoboKidovation in Eskilstuna and Västerås, and the Future InnoHack Grand Finale at Mälardalen University.",
      "sv": "Tre finaler i två svenska städer: RoboKidovation i Eskilstuna och Västerås, och Future InnoHacks stora final på Mälardalens universitet."
     },
-    "highlightsTitle": {
+    "galleryTitle": {
      "en": "Highlights",
      "sv": "Höjdpunkter"
     },
-    "highlightsEmpty": {
+    "galleryEmpty": {
      "en": "Approved photos and videos from the 2026 events will appear here.",
      "sv": "Godkända bilder och filmer från evenemangen 2026 visas här."
     },
-    "highlights": [
+    "gallery": [
      {
       "title": {
        "en": "",
@@ -298,7 +298,8 @@
        "sv": ""
       },
       "image": "",
-      "video": ""
+      "video": "",
+      "approved": false
      }
     ],
     "watchVideo": {
@@ -474,7 +475,7 @@
       "name": "SkillSkolan",
       "logo": "/skillskolan logo.png",
       "role": {
-       "en": "Education Delivery Partner",
+       "en": "Education & Technology Partner",
        "sv": ""
       },
       "href": "https://iniac.se"
@@ -483,7 +484,7 @@
       "name": "Blix",
       "logo": "/blix a thon logo.png",
       "role": {
-       "en": "Technology & Kit Partner",
+       "en": "Robotics-Kit Partner",
        "sv": ""
       },
       "href": "https://iniac.se"
@@ -3690,8 +3691,8 @@
      "sv": ""
     },
     "description": {
-     "en": "Hands-on STEM programme and robotics competition for schools, associations and independent teams. Hosted by Indisk BarnKlubb (IBK) Västerås, INIAC and SkillSkolan, with Blix as technology and kit partner.",
-     "sv": ""
+     "en": "Hands-on STEM programme and robotics competition for schools, associations and independent teams. Hosted by Indisk BarnKlubb (IBK) Västerås and INIAC, with SkillSkolan as education and technology partner and Blix as robotics-kit partner.",
+     "sv": "Ett praktiskt STEM-program och en robotiktävling för skolor, föreningar och fristående lag. Arrangeras av Indisk BarnKlubb (IBK) Västerås och INIAC, med SkillSkolan som utbildnings- och teknikpartner och Blix som partner för robotbyggsatser."
     },
     "location": {
      "en": "VÄSTERÅS, SWEDEN",

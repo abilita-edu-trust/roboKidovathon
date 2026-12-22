@@ -6,6 +6,10 @@ import type { Bi } from '../../content/core';
 
 const L = (en: string, lv: string): Bi => ({ en, sv: en, lv });
 
+/** Riga's confirmed partners: INIAC organises; SkillSkolan is the education and technology partner. Add a partner
+ *  here (or in the Site CMS) only once it is confirmed for Riga. */
+export const RIGA_PARTNERS = ['INIAC', 'SkillSkolan'];
+
 const TBA = L('Dates to be announced', 'Datumi tiks paziņoti');
 const TO_BE_ANNOUNCED = L('To be announced', 'Tiks paziņots');
 const ISR_DATE = L('6 February 2027 · planned', '2027. gada 6. februāris · plānots');
@@ -216,8 +220,8 @@ export function localiseForRiga(type: string, data: unknown): unknown {
   if (!d || typeof d !== 'object') return d;
   switch (type) {
     case 'partners':
-      // Riga's own partners only (INIAC, SkillSkolan, Blix): never the Västerås ones.
-      return { ...d, logos: ((d.logos as { name: string }[]) ?? []).filter((l) => !/Västerås/.test(l.name)) };
+      // Only Riga's confirmed partners: never the Västerås ones, nor any not yet confirmed for Riga.
+      return { ...d, logos: ((d.logos as { name: string }[]) ?? []).filter((l) => RIGA_PARTNERS.includes(l.name)) };
     case 'journey':
       return {
         ...d,

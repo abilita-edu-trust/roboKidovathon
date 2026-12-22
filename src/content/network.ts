@@ -21,6 +21,19 @@ export interface NetworkLink {
   site: NetworkSite;
   /** The path on that site, e.g. /ideas or /riga/register?tab=workshop. */
   path: string;
+  /** Shown only once this city's hackathon results are published (approved) in the Admin Panel. */
+  results?: { countrySlug: string; citySlug: string };
+}
+
+export const resultsKey = (w: { countrySlug: string; citySlug: string }) => `${w.countrySlug}/${w.citySlug}`;
+
+/**
+ * Whether a link is shown: links to Riga's forms follow Riga's form settings (`formClosed`, by ?tab=…), and links
+ * to results only once those results are published (`published`: resultsKey of each published city).
+ */
+export function linkShown(l: NetworkLink, formClosed: (tab: string | null) => boolean, published: ReadonlySet<string>): boolean {
+  if (l.results && !published.has(resultsKey(l.results))) return false;
+  return l.site !== 'riga' || !formClosed(/[?&]tab=([a-z-]+)/.exec(l.path)?.[1] ?? null);
 }
 
 export interface NetworkEvent {
@@ -117,7 +130,7 @@ export const NETWORK_EVENTS: NetworkEvent[] = [
       'Future InnoHack lielais fināls – Kid InnoHack un Young InnoHack.',
     ),
     links: [
-      { label: tri('See the winners', 'Se vinnarna', 'Skatīt uzvarētājus'), site: 'vfi', path: '/#winners' },
+      { label: tri('See the winners', 'Se vinnarna', 'Skatīt uzvarētājus'), site: 'vfi', path: '/#winners', results: { countrySlug: 'sweden', citySlug: 'vasteras' } },
       { label: tri('See the ideas and final votes', 'Se idéerna och slutrösterna', 'Skatīt idejas un balsojuma rezultātus'), site: 'vfi', path: '/ideas' },
     ],
   },

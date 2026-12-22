@@ -381,6 +381,10 @@ export const VFI_SITE: SiteConfig = {
   },
   footer: {
     ...VFI_SITE_2026.footer,
+    description: {
+      en: 'Hands-on STEM programme and robotics competition for schools, associations and independent teams. Hosted by Indisk BarnKlubb (IBK) Västerås and INIAC, with SkillSkolan as education and technology partner and Blix as robotics-kit partner.',
+      sv: 'Ett praktiskt STEM-program och en robotiktävling för skolor, föreningar och fristående lag. Arrangeras av Indisk BarnKlubb (IBK) Västerås och INIAC, med SkillSkolan som utbildnings- och teknikpartner och Blix som partner för robotbyggsatser.',
+    },
     registerText: {
       en: 'The 2026 season in Sweden is completed. Schools can book a robotics workshop or demo now; universities, sponsors and companies can get in touch about 2027.',
       sv: 'Säsongen 2026 i Sverige är genomförd. Skolor kan boka en robotworkshop eller demo nu; universitet, sponsorer och företag kan höra av sig om 2027.',

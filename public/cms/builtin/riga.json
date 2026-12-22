@@ -318,7 +318,7 @@
       "logo": "/iniac logo.png",
       "role": {
        "en": "Programme & Pedagogy Partner",
-       "lv": ""
+       "lv": "Programmas un pedagoģijas partneris"
       },
       "href": "https://iniac.se"
      },
@@ -326,17 +326,8 @@
       "name": "SkillSkolan",
       "logo": "/skillskolan logo.png",
       "role": {
-       "en": "Education Delivery Partner",
-       "lv": ""
-      },
-      "href": "https://iniac.se"
-     },
-     {
-      "name": "Blix",
-      "logo": "/blix a thon logo.png",
-      "role": {
-       "en": "Technology & Kit Partner",
-       "lv": ""
+       "en": "Education & Technology Partner",
+       "lv": "Izglītības un tehnoloģiju partneris"
       },
       "href": "https://iniac.se"
      }
@@ -2314,15 +2305,15 @@
      "en": "Before Riga, Future Innovators ran in Sweden. These three events took place in Eskilstuna and Västerås, Sweden, with Swedish schools, venues and partners.",
      "lv": "Pirms Rīgas Future Innovators norisinājās Zviedrijā. Šie trīs pasākumi notika Eskilstunā un Vesterosā, Zviedrijā, ar Zviedrijas skolām, norises vietām un partneriem."
     },
-    "highlightsTitle": {
+    "galleryTitle": {
      "en": "Highlights",
      "lv": "Spilgtākie mirkļi"
     },
-    "highlightsEmpty": {
+    "galleryEmpty": {
      "en": "Approved photos and videos from the 2026 events will appear here.",
      "lv": "Šeit būs redzami apstiprināti 2026. gada pasākumu foto un video."
     },
-    "highlights": [
+    "gallery": [
      {
       "title": {
        "en": "",
@@ -2333,7 +2324,8 @@
        "lv": ""
       },
       "image": "",
-      "video": ""
+      "video": "",
+      "approved": false
      }
     ],
     "watchVideo": {
@@ -3053,8 +3045,8 @@
      "lv": ""
     },
     "description": {
-     "en": "Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Hosted by INIAC and SkillSkolan, with Blix as technology and kit partner.",
-     "lv": "Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC un SkillSkolan, tehnoloģiju un komplektu partneris – Blix."
+     "en": "Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Organised by INIAC, with SkillSkolan as education and technology partner.",
+     "lv": "Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC, izglītības un tehnoloģiju partneris – SkillSkolan."
     },
     "location": {
      "en": "RIGA, LATVIA",

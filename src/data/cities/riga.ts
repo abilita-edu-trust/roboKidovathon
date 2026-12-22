@@ -108,8 +108,8 @@ export const rigaSite: SiteConfig = {
   footer: {
     title: 'RIGA FUTURE INNOVATORS 2027',
     description: enLv(
-      'Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Hosted by INIAC and SkillSkolan, with Blix as technology and kit partner.',
-      'Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC un SkillSkolan, tehnoloģiju un komplektu partneris – Blix.'
+      'Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Organised by INIAC, with SkillSkolan as education and technology partner.',
+      'Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC, izglītības un tehnoloģiju partneris – SkillSkolan.'
     ),
     location: 'RIGA, LATVIA',
     audience: 'GRADES 1–9 & GYMNASIUM',

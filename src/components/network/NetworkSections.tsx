@@ -1,16 +1,17 @@
 // The network's home sections and event card, shared by vfi.iniac.se and riga.iniac.se (see content/network.ts).
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { ArrowRight, CalendarDays, ImageIcon, MapPin, PlayCircle } from 'lucide-react';
 import { useT } from '../../content/useT';
 import { useSite } from '../../context/SiteContext';
 import { useSiteContent } from '../../lib/siteContent';
 import { isFormClosed, useCityStatus } from '../../lib/cityStatus';
+import { fetchHackathonResults } from '../../lib/hackathonResults';
 import { rigaSite } from '../../data/cities/riga';
 import {
-  eventsFor, networkHref, networkSiteOf, PROGRAMME_NAMES, STATUS_LABELS, SWEDEN_LABEL,
+  eventsFor, linkShown, NETWORK_EVENTS, networkHref, networkSiteOf, PROGRAMME_NAMES, resultsKey, STATUS_LABELS, SWEDEN_LABEL,
   type EventStatus, type NetworkEvent, type NetworkLink,
 } from '../../content/network';
-import type { Riga2027Data, SeasonData, SeasonHighlight } from '../../content/sections/network';
+import { publicHighlights, type Riga2027Data, type SeasonData, type SeasonHighlight } from '../../content/sections/network';
 
 const STATUS_STYLE: Record<EventStatus, string> = {
   completed: 'bg-slate-200 text-[#0A1930]',
@@ -28,13 +29,32 @@ export const StatusPill: React.FC<{ status: EventStatus }> = ({ status }) => {
   );
 };
 
-/** The form a link opens (?tab=…), to hide links to forms the city has closed. */
-const tabOf = (path: string): string | null => /[?&]tab=([a-z-]+)/.exec(path)?.[1] ?? null;
+/** The cities whose results the events link to; each is asked once per page load. */
+const RESULT_CITIES = [...new Map(NETWORK_EVENTS.flatMap((e) => e.links).filter((l) => l.results).map((l) => [resultsKey(l.results!), l.results!])).values()];
+let publishedResults: Promise<Set<string>> | null = null;
+const loadPublishedResults = () =>
+  (publishedResults ??= Promise.all(
+    RESULT_CITIES.map((w) => fetchHackathonResults(w.countrySlug, w.citySlug).then((r) => (r ? resultsKey(w) : null)).catch(() => null)),
+  ).then((keys) => new Set(keys.filter((k): k is string => !!k))));
 
-/** Registration and contact links of Riga's events follow Riga's own form settings. */
+/** The cities whose hackathon results are published (empty until known). */
+function usePublishedResults(): ReadonlySet<string> {
+  const [published, setPublished] = useState<ReadonlySet<string>>(new Set());
+  useEffect(() => {
+    let alive = true;
+    loadPublishedResults().then((s) => alive && setPublished(s));
+    return () => {
+      alive = false;
+    };
+  }, []);
+  return published;
+}
+
+/** Riga's registration and contact links follow Riga's own form settings; result links wait for published results. */
 export function useOpenLinks(): (l: NetworkLink) => boolean {
   const riga = useCityStatus(rigaSite.location ?? null);
-  return (l) => l.site !== 'riga' || !isFormClosed(riga, tabOf(l.path));
+  const published = usePublishedResults();
+  return (l) => linkShown(l, (tab) => isFormClosed(riga, tab), published);
 }
 
 export const NetworkEventCard: React.FC<{ e: NetworkEvent; go: (href: string) => void; markSweden?: boolean }> = ({ e, go, markSweden }) => {
@@ -76,13 +96,12 @@ export const NetworkEventCard: React.FC<{ e: NetworkEvent; go: (href: string) =>
   );
 };
 
-/** The season's photos and videos: vfi's own list, or vfi's published list on the other network sites. */
+/** The season's photos and videos: vfi's own list, or on the other network sites vfi's list while vfi shows it. */
 function useHighlights(ownSite: string, own: SeasonHighlight[]): SeasonHighlight[] {
   const vfi = useSiteContent('vfi');
-  const list = ownSite === 'vfi'
-    ? own
-    : ((vfi.sections.find((s) => s.type === 'season-2026') as { data?: { highlights?: SeasonHighlight[] } } | undefined)?.data?.highlights ?? []);
-  return list.filter((h) => h && (h.image || h.video));
+  if (ownSite === 'vfi') return publicHighlights(own);
+  const shared = vfi.sections.find((s) => s.type === 'season-2026') as { visible?: boolean; data?: { gallery?: SeasonHighlight[] } } | undefined;
+  return shared && shared.visible !== false ? publicHighlights(shared.data?.gallery ?? []) : [];
 }
 
 const Highlight: React.FC<{ h: SeasonHighlight; watch: string }> = ({ h, watch }) => {
@@ -110,8 +129,9 @@ const Highlight: React.FC<{ h: SeasonHighlight; watch: string }> = ({ h, watch }
 /** The 2026 season in Sweden: the three completed finals, their results and the approved highlights. */
 export const SeasonSection: React.FC<{ data: SeasonData; siteKey: string; go: (href: string) => void }> = ({ data, siteKey, go }) => {
   const { t } = useT();
-  const onRiga = siteKey === 'riga';
-  const highlights = useHighlights(siteKey, data.highlights ?? []);
+  // Outside vfi (Riga, and any later region) the Swedish events are marked as having taken place in Sweden.
+  const abroad = siteKey !== 'vfi';
+  const highlights = useHighlights(siteKey, data.gallery ?? []);
   return (
     <section id="season-2026" className="w-full bg-[#F2F8FD] text-[#0A1930] py-10 sm:py-14 px-4 sm:px-6 lg:px-10 scroll-mt-20" data-section="season-2026">
       <div className="max-w-[1400px] mx-auto space-y-8">
@@ -122,19 +142,19 @@ export const SeasonSection: React.FC<{ data: SeasonData; siteKey: string; go: (h
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           {eventsFor({ region: 'sweden', when: 'completed' }).map((e) => (
-            <NetworkEventCard key={e.id} e={e} go={go} markSweden={onRiga} />
+            <NetworkEventCard key={e.id} e={e} go={go} markSweden={abroad} />
           ))}
         </div>
         <div className="space-y-4">
           <h3 className="font-headline font-black text-2xl uppercase tracking-tight flex items-center gap-2">
-            <ImageIcon className="w-6 h-6 text-[#006AA7]" /> {t(data.highlightsTitle)}
+            <ImageIcon className="w-6 h-6 text-[#006AA7]" /> {t(data.galleryTitle)}
           </h3>
           {highlights.length ? (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {highlights.map((h, i) => <Highlight key={i} h={h} watch={t(data.watchVideo)} />)}
             </div>
           ) : (
-            <p className="border-2 border-dashed border-slate-300 bg-white p-6 text-sm text-slate-600">{t(data.highlightsEmpty)}</p>
+            <p className="border-2 border-dashed border-slate-300 bg-white p-6 text-sm text-slate-600">{t(data.galleryEmpty)}</p>
           )}
         </div>
       </div>

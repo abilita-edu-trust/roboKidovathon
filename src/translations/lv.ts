@@ -430,6 +430,8 @@ export const lvTranslations: Record<string, string> = {
   "Robotics training": "Robotikas apmācība",
   "Arena": "Arēna",
   "School-level event (planned)": "Skolu līmeņa pasākums (plānots)",
+  "Programme & Pedagogy Partner": "Programmas un pedagoģijas partneris",
+  "Education & Technology Partner": "Izglītības un tehnoloģiju partneris",
   "6 February 2027 · ISR": "2027. gada 6. februāris · ISR",
   "University Grand Finale": "Universitātes lielais fināls",
   "Under discussion": "Tiek apspriests",
