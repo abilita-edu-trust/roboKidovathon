@@ -14,7 +14,7 @@ const { CITY_SITES } = await import('../../components/city/citySites');
 const { journeyDefaults } = await import('./journey');
 
 const vfi = journeyDefaults(VFI_SITE)!;
-// Riga keeps the earlier Young Future InnoHack box; vfi and IBK have Future InnoHack with its tracks.
+// vfi, IBK and Riga have Future InnoHack with its tracks (Riga as layout only, with its own dates: network.test.ts).
 const riga = journeyDefaults(CITY_SITES.riga.site)!;
 const allAudiences = (j: typeof vfi) => j.programmes.flatMap((p) => [...p.audiences, ...(p.tracks ?? []).flatMap((t) => t.audiences)]);
 const texts = (a: ProgrammeAudience) =>
@@ -40,10 +40,10 @@ describe('audience journeys (vfi)', () => {
     expect(tracks[1].challenges).toEqual([{ visible: false, company: '', logo: '', title: { en: '', sv: '' }, problem: { en: '', sv: '' } }]);
   });
 
-  it('keeps the earlier box on Riga', () => {
-    expect(riga.programmes.map((p) => [p.id, p.title.en, p.tracks])).toEqual([
-      ['robokidovation', 'RoboKidovation', undefined],
-      ['innohack', 'Young Future InnoHack', undefined],
+  it('gives Riga the same three programmes: RoboKidovation, and Future InnoHack with Kid and Young InnoHack', () => {
+    expect(riga.programmes.map((p) => [p.id, p.title.en, (p.tracks ?? []).map((t) => t.id)])).toEqual([
+      ['robokidovation', 'RoboKidovation', []],
+      ['innohack', 'Future InnoHack', ['kid', 'young']],
     ]);
   });
 
@@ -95,11 +95,11 @@ describe('InnoHack tracks (Site CMS content)', () => {
   });
   const innohack: ProgrammeJourney = { ...riga.programmes[1], title: bi('InnoHack'), tracks: [track('kid'), track('young')] };
 
-  it('has tracks in the built-in content of vfi and IBK only', () => {
+  it('has tracks in the built-in content of vfi, IBK and Riga only', () => {
     expect(vfi.programmes.map((p) => !!p.tracks)).toEqual([false, true]);
     for (const city of Object.values(CITY_SITES)) {
       const withTracks = (journeyDefaults(city.site)?.programmes ?? []).some((p) => p.tracks);
-      expect(withTracks, city.route).toBe(city.route === 'ibk');
+      expect(withTracks, city.route).toBe(city.route === 'ibk' || city.route === 'riga');
     }
   });
 
@@ -110,7 +110,9 @@ describe('InnoHack tracks (Site CMS content)', () => {
   });
 
   it('shows saved content without tracks (Riga, and vfi and IBK until the content update) exactly as before', () => {
-    const saved = JSON.parse(JSON.stringify({ ...riga, programmes: riga.programmes }));
+    // Content saved before the tracks existed: the programmes without them.
+    const untracked = riga.programmes.map(({ tracks: _tracks, ...p }) => p);
+    const saved = JSON.parse(JSON.stringify({ ...riga, programmes: untracked }));
     const merged = mergeData(vfi, saved);
     for (const p of merged.programmes) {
       expect(p.tracks).toBeUndefined();

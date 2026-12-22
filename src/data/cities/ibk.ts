@@ -2,7 +2,7 @@
 // programme (RoboKidovation and the Young Inno Hack), with IBK's board, contact details and stories in its own
 // Site CMS content ("ibk"). Registrations and ideas are Västerås ones, as on vfi; the pages only vfi has
 // (events, competition rules, curriculum, ...) open on vfi.iniac.se.
-import { VFI_SITE, type Bilingual, type SiteConfig } from '../../context/SiteContext';
+import { VFI_SITE_2026, type Bilingual, type SiteConfig } from '../../context/SiteContext';
 import { pathForRoute } from '../../lib/routes';
 
 const same = (text: string): Bilingual => ({ en: text, sv: text });
@@ -17,12 +17,12 @@ const fromVfi = (id: string): string => {
 };
 
 export const ibkSite: SiteConfig = {
-  ...VFI_SITE,
+  ...VFI_SITE_2026,
   organiser: 'Indisk Barnklubb (IBK) Västerås / INIAC',
   ideasPath: pathForRoute('ibk-ideas'),
 
   nav: {
-    ...VFI_SITE.nav,
+    ...VFI_SITE_2026.nav,
     brand: 'INDISK BARNKLUBB (IBK)',
     homeRoute: 'ibk',
     registerRoute: 'ibk-register',
@@ -39,19 +39,19 @@ export const ibkSite: SiteConfig = {
   },
 
   hero: {
-    ...VFI_SITE.hero,
-    events: VFI_SITE.hero.events?.map((e) => ({ ...e, target: 'ibk-register' })),
-    primary: { ...VFI_SITE.hero.primary, target: 'ibk#choose-experience' },
-    secondary: { ...VFI_SITE.hero.secondary, target: 'ibk#choose-experience' },
+    ...VFI_SITE_2026.hero,
+    events: VFI_SITE_2026.hero.events?.map((e) => ({ ...e, target: 'ibk-register' })),
+    primary: { ...VFI_SITE_2026.hero.primary, target: 'ibk#choose-experience' },
+    secondary: { ...VFI_SITE_2026.hero.secondary, target: 'ibk#choose-experience' },
   },
 
   footer: {
-    ...VFI_SITE.footer,
+    ...VFI_SITE_2026.footer,
     title: 'INDISK BARNKLUBB (IBK) VÄSTERÅS',
-    programmeLinks: VFI_SITE.footer.programmeLinks.map((l) => ({ ...l, id: fromVfi(l.id) })),
-    orgLinks: VFI_SITE.footer.orgLinks.map((l) => ({ ...l, id: fromVfi(l.id) })),
+    programmeLinks: VFI_SITE_2026.footer.programmeLinks.map((l) => ({ ...l, id: fromVfi(l.id) })),
+    orgLinks: VFI_SITE_2026.footer.orgLinks.map((l) => ({ ...l, id: fromVfi(l.id) })),
     email: 'Vasteras@indiskbarnklubb.se',
-    register: VFI_SITE.footer.register && { ...VFI_SITE.footer.register, target: 'ibk-register' },
+    register: VFI_SITE_2026.footer.register && { ...VFI_SITE_2026.footer.register, target: 'ibk-register' },
     copyright: '© 2026 INDISK BARNKLUBB (IBK) VÄSTERÅS · VÄSTERÅS FUTURE INNOVATORS',
   },
 };

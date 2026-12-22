@@ -59,16 +59,16 @@
      }
     ],
     "registerLabel": {
-     "en": "REGISTER SCHOOL, ASSOCIATION OR TEAM",
-     "sv": "REGISTRERA SKOLA, FÖRENING ELLER LAG"
+     "en": "BOOK A WORKSHOP OR DEMO",
+     "sv": "BOKA WORKSHOP ELLER DEMO"
     },
     "registerShort": {
-     "en": "REGISTER",
-     "sv": "REGISTRERA"
+     "en": "BOOK",
+     "sv": "BOKA"
     },
     "season": {
-     "en": "Västerås, Sweden · Autumn 2026 Season",
-     "sv": "Västerås, Sverige · Höstterminen 2026"
+     "en": "Sweden · 2026 season completed · Riga 2027 next",
+     "sv": "Sverige · säsongen 2026 genomförd · Riga 2027 härnäst"
     }
    }
   },
@@ -78,8 +78,8 @@
    "visible": true,
    "data": {
     "badge": {
-     "en": "VÄSTERÅS, SWEDEN · DECEMBER 2026",
-     "sv": "VÄSTERÅS, SVERIGE · DECEMBER 2026"
+     "en": "FUTURE INNOVATORS · SWEDEN 2026 · SEASON COMPLETED",
+     "sv": "FUTURE INNOVATORS · SVERIGE 2026 · SÄSONGEN GENOMFÖRD"
     },
     "lines": [
      {
@@ -92,62 +92,100 @@
      }
     ],
     "intro": {
-     "en": "Two events. One mission. Inspiring the next generation of builders, creators and innovators.",
-     "sv": "Två evenemang. Ett uppdrag. Vi inspirerar nästa generation byggare, skapare och innovatörer."
+     "en": "Three finals in Sweden in 2026: robotics in Eskilstuna and Västerås, and the Future InnoHack Grand Finale. Next: Riga, Latvia, in 2027.",
+     "sv": "Tre finaler i Sverige 2026: robotik i Eskilstuna och Västerås, och Future InnoHacks stora final. Nästa: Riga i Lettland, 2027."
     },
     "events": [
      {
       "date": {
-       "en": "5 DECEMBER",
+       "en": "2 DECEMBER 2026",
        "sv": ""
       },
       "title": {
-       "en": "RoboKidovation",
+       "en": "RoboKidovation · Eskilstuna",
        "sv": ""
       },
       "kind": {
-       "en": "Robotics Competition",
-       "sv": "Robottävling"
+       "en": "COMPLETED · IES ESKILSTUNA",
+       "sv": "GENOMFÖRT · IES ESKILSTUNA"
       },
       "audience": {
-       "en": "Preschool–Grade 9",
-       "sv": "Förskola–årskurs 9"
+       "en": "See all events",
+       "sv": "Se alla evenemang"
       },
-      "href": "/register?tab=competition"
+      "href": "/events"
      },
      {
       "date": {
-       "en": "5–12 DECEMBER",
+       "en": "5 DECEMBER 2026",
        "sv": ""
       },
       "title": {
-       "en": "Future InnoHack",
+       "en": "RoboKidovation · Västerås",
        "sv": ""
       },
       "kind": {
-       "en": "Turn ideas into solutions. Kid and Young tracks.",
-       "sv": "Gör idéer till lösningar. Kid- och Young-spår."
+       "en": "COMPLETED · MISV",
+       "sv": "GENOMFÖRT · MISV"
       },
       "audience": {
-       "en": "Grades 3–9 · Gymnasium · University · Professionals",
-       "sv": "Årskurs 3–9 · gymnasium · universitet · yrkesverksamma"
+       "en": "See the ideas and final votes",
+       "sv": "Se idéerna och slutrösterna"
       },
-      "href": "/register?tab=hackathon"
+      "href": "/ideas"
+     },
+     {
+      "date": {
+       "en": "12 DECEMBER 2026",
+       "sv": ""
+      },
+      "title": {
+       "en": "Future InnoHack Grand Finale",
+       "sv": "Future InnoHack, stora finalen"
+      },
+      "kind": {
+       "en": "COMPLETED · MÄLARDALEN UNIVERSITY",
+       "sv": "GENOMFÖRT · MÄLARDALENS UNIVERSITET"
+      },
+      "audience": {
+       "en": "See the 2026 season",
+       "sv": "Se säsongen 2026"
+      },
+      "href": "/#season-2026"
+     },
+     {
+      "date": {
+       "en": "6 FEBRUARY 2027",
+       "sv": "6 FEBRUARI 2027"
+      },
+      "title": {
+       "en": "Riga Future Innovators",
+       "sv": ""
+      },
+      "kind": {
+       "en": "PLANNED · INTERNATIONAL SCHOOL OF RIGA",
+       "sv": "PLANERAT · INTERNATIONAL SCHOOL OF RIGA"
+      },
+      "audience": {
+       "en": "Riga, Latvia",
+       "sv": "Riga, Lettland"
+      },
+      "href": "/riga"
      }
     ],
     "primary": {
      "label": {
-      "en": "Explore Events & Register",
-      "sv": "Utforska evenemang och registrera dig"
+      "en": "See the 2026 season",
+      "sv": "Se säsongen 2026"
      },
-     "href": "/events"
+     "href": "/#season-2026"
     },
     "secondary": {
      "label": {
-      "en": "EXPLORE EVENTS",
+      "en": "RIGA 2027",
       "sv": ""
      },
-     "href": "/events"
+     "href": "/#riga-2027"
     },
     "facts": [
      {
@@ -157,16 +195,6 @@
       },
       "value": {
        "en": "PRESCHOOL–9",
-       "sv": ""
-      }
-     },
-     {
-      "label": {
-       "en": "PRIZE POOL",
-       "sv": ""
-      },
-      "value": {
-       "en": "SEK 3,000",
        "sv": ""
       }
      },
@@ -202,21 +230,21 @@
      },
      {
       "label": {
-       "en": "ROBOKIDOVATION FINAL",
+       "en": "2026 FINALS · SWEDEN",
        "sv": ""
       },
       "value": {
-       "en": "5 DECEMBER 2026",
+       "en": "2, 5 & 12 DECEMBER",
        "sv": ""
       }
      },
      {
       "label": {
-       "en": "FUTURE INNOHACK FINAL",
+       "en": "NEXT · RIGA (PLANNED)",
        "sv": ""
       },
       "value": {
-       "en": "12 DECEMBER 2026",
+       "en": "6 FEBRUARY 2027",
        "sv": ""
       }
      }
@@ -232,6 +260,190 @@
      },
      "href": ""
     }
+   }
+  },
+  {
+   "id": "season-2026",
+   "type": "season-2026",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "COMPLETED · SWEDEN 2026",
+     "sv": "GENOMFÖRT · SVERIGE 2026"
+    },
+    "title": {
+     "en": "The 2026 season",
+     "sv": "Säsongen 2026"
+    },
+    "intro": {
+     "en": "Three finals in two Swedish cities: RoboKidovation in Eskilstuna and Västerås, and the Future InnoHack Grand Finale at Mälardalen University.",
+     "sv": "Tre finaler i två svenska städer: RoboKidovation i Eskilstuna och Västerås, och Future InnoHacks stora final på Mälardalens universitet."
+    },
+    "highlightsTitle": {
+     "en": "Highlights",
+     "sv": "Höjdpunkter"
+    },
+    "highlightsEmpty": {
+     "en": "Approved photos and videos from the 2026 events will appear here.",
+     "sv": "Godkända bilder och filmer från evenemangen 2026 visas här."
+    },
+    "highlights": [
+     {
+      "title": {
+       "en": "",
+       "sv": ""
+      },
+      "caption": {
+       "en": "",
+       "sv": ""
+      },
+      "image": "",
+      "video": ""
+     }
+    ],
+    "watchVideo": {
+     "en": "Watch the video",
+     "sv": "Se filmen"
+    }
+   }
+  },
+  {
+   "id": "riga-2027",
+   "type": "riga-2027",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "NEXT · RIGA, LATVIA 2027",
+     "sv": "NÄSTA · RIGA, LETTLAND 2027"
+    },
+    "title": {
+     "en": "Riga Future Innovators 2027",
+     "sv": "Riga Future Innovators 2027"
+    },
+    "intro": {
+     "en": "The same three programmes, now for schools in Riga: a school-level RoboKidovation event at the International School of Riga, school workshops, and a University Grand Finale under discussion.",
+     "sv": "Samma tre program, nu för skolor i Riga: ett RoboKidovation-evenemang på skolnivå på International School of Riga, skolworkshoppar och en stor final på universitet som diskuteras."
+    },
+    "programmesTitle": {
+     "en": "Three programmes",
+     "sv": "Tre program"
+    },
+    "programmes": [
+     {
+      "id": "robo",
+      "status": {
+       "en": "Planned · 6 February 2027",
+       "sv": "Planerat · 6 februari 2027"
+      },
+      "text": {
+       "en": "Robotics for school teams: workshops, then a school-level competition at the International School of Riga.",
+       "sv": "Robotik för skollag: workshoppar, sedan en tävling på skolnivå på International School of Riga."
+      }
+     },
+     {
+      "id": "kid",
+      "status": {
+       "en": "Dates to be announced",
+       "sv": "Datum meddelas senare"
+      },
+      "text": {
+       "en": "Children develop their own idea for a problem they care about.",
+       "sv": "Barn utvecklar en egen idé om ett problem de bryr sig om."
+      }
+     },
+     {
+      "id": "young",
+      "status": {
+       "en": "University Grand Finale under discussion",
+       "sv": "Stor final på universitet diskuteras"
+      },
+      "text": {
+       "en": "Students and young innovators solve real challenges with mentors.",
+       "sv": "Elever och unga innovatörer löser verkliga utmaningar med mentorer."
+      }
+     }
+    ],
+    "registerSchool": {
+     "en": "Register your school",
+     "sv": "Anmäl din skola"
+    },
+    "bookWorkshop": {
+     "en": "Book a school workshop",
+     "sv": "Boka en skolworkshop"
+    },
+    "partner": {
+     "en": "Partner, sponsor or mentor",
+     "sv": "Partner, sponsor eller mentor"
+    },
+    "visit": {
+     "en": "Visit Riga Future Innovators",
+     "sv": "Besök Riga Future Innovators"
+    }
+   }
+  },
+  {
+   "id": "opportunities",
+   "type": "opportunities",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "GET INVOLVED · 2027",
+     "sv": "VAR MED · 2027"
+    },
+    "title": {
+     "en": "Opportunities",
+     "sv": "Möjligheter"
+    },
+    "links": [
+     {
+      "icon": "School",
+      "title": {
+       "en": "Schools",
+       "sv": "Skolor"
+      },
+      "text": {
+       "en": "Book a robotics workshop or demo, then bring your teams to RoboKidovation.",
+       "sv": "Boka en robotworkshop eller demo och ta sedan med era lag till RoboKidovation."
+      },
+      "href": "/register?tab=workshop"
+     },
+     {
+      "icon": "GraduationCap",
+      "title": {
+       "en": "Universities",
+       "sv": "Universitet"
+      },
+      "text": {
+       "en": "Host a final, bring student mentors or a research challenge.",
+       "sv": "Var värd för en final, bidra med studentmentorer eller en forskningsutmaning."
+      },
+      "href": "/register?tab=partner"
+     },
+     {
+      "icon": "Handshake",
+      "title": {
+       "en": "Sponsors",
+       "sv": "Sponsorer"
+      },
+      "text": {
+       "en": "Support robotics kits for schools, prizes or an event day.",
+       "sv": "Stöd robotkit till skolor, priser eller en evenemangsdag."
+      },
+      "href": "/register?tab=partner"
+     },
+     {
+      "icon": "Lightbulb",
+      "title": {
+       "en": "Industry and mentors",
+       "sv": "Näringsliv och mentorer"
+      },
+      "text": {
+       "en": "Bring a real challenge for the InnoHack teams, or mentor them.",
+       "sv": "Bidra med en verklig utmaning till InnoHack-lagen, eller var mentor."
+      },
+      "href": "/register?tab=mentor"
+     }
+    ]
    }
   },
   {
@@ -3587,13 +3799,13 @@
      "sv": ""
     },
     "registerText": {
-     "en": "Registration is open for schools, associations and independent teams. Finals: RoboKidovation on 5 December 2026 (qualifiers 12–25 November) and Future InnoHack on 12 December 2026.",
-     "sv": ""
+     "en": "The 2026 season in Sweden is completed. Schools can book a robotics workshop or demo now; universities, sponsors and companies can get in touch about 2027.",
+     "sv": "Säsongen 2026 i Sverige är genomförd. Skolor kan boka en robotworkshop eller demo nu; universitet, sponsorer och företag kan höra av sig om 2027."
     },
     "register": {
      "label": {
-      "en": "REGISTER SCHOOL, ASSOCIATION OR TEAM",
-      "sv": ""
+      "en": "BOOK A WORKSHOP OR DEMO",
+      "sv": "BOKA WORKSHOP ELLER DEMO"
      },
      "href": "/register"
     },

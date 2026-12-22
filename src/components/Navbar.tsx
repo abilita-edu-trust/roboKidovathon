@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ArrowRight, Globe } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { RegionSwitch } from './network/RegionSwitch';
 import { isExternalHref, pathForRoute } from '../lib/routes';
 import { useSite, pickLang } from '../context/SiteContext';
 
@@ -169,6 +170,8 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           {/* Action Button & Language Toggle (Right) */}
           <div className="hidden sm:flex items-center gap-2.5">
+            {/* Future Innovators regions (vfi and Riga only) */}
+            <RegionSwitch dark={isDarkHeader} />
             {/* Second language / English Language Switcher Pill */}
             <div
               className={`flex items-center p-0.5 transition-all duration-300 ${
@@ -265,6 +268,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="lg:hidden overflow-hidden bg-white border-b border-slate-200 shadow-2xl max-h-[calc(100vh-80px)] overflow-y-auto text-[#0A1930]"
             >
               <div className="px-6 py-6 space-y-4">
+                <RegionSwitch className="w-fit" />
                 <div className="flex flex-col gap-1">
                   {navLinks.map((item, idx) => {
                     const isActive = activeTab === item.id;

@@ -425,6 +425,14 @@ export const lvTranslations: Record<string, string> = {
   "Gymnasiet (RoboKido GYM / Hackathon Medium · Ages 16–18)": "Ģimnāzija / vidusskola (RoboKido GYM / hakatona vidējais līmenis · 16–18 gadi)",
   "University students (Hackathon Advanced)": "Studenti (hakatona augstākais līmenis)",
   "Mixed ages / Blandade åldrar": "Jaukts vecums",
+  // The Riga hero's key facts (riga.iniac.se, 2027).
+  "Grades": "Klases",
+  "Robotics training": "Robotikas apmācība",
+  "Arena": "Arēna",
+  "School-level event (planned)": "Skolu līmeņa pasākums (plānots)",
+  "6 February 2027 · ISR": "2027. gada 6. februāris · ISR",
+  "University Grand Finale": "Universitātes lielais fināls",
+  "Under discussion": "Tiek apspriests",
 };
 
 export const lvPatterns: [english: string, latvian: string][] = [

@@ -15,7 +15,7 @@ export interface MeetUsData {
 }
 
 /** Future InnoHack sites (vfi, IBK) name their hackathon sessions after it; others keep "Young Inno Hack". */
-export const meetUsDefaults = (env?: { config?: { journey?: { futureInnohack?: boolean } } }): MeetUsData => ({
+export const meetUsDefaults = (env?: { config?: { journey?: { futureInnohack?: boolean; innohackTracks?: boolean } } }): MeetUsData => ({
   eyebrow: bi('Workshops & demos near you'),
   title: bi('Meet Us At'),
   studentsLabel: bi('Students Registered'),
@@ -26,7 +26,7 @@ export const meetUsDefaults = (env?: { config?: { journey?: { futureInnohack?: b
   kinds: {
     demo: bi('Demo'),
     workshop: bi('Workshop'),
-    hackathon: bi(env?.config?.journey?.futureInnohack ? 'Future InnoHack' : 'Young Inno Hack'),
+    hackathon: bi(env?.config?.journey?.futureInnohack || env?.config?.journey?.innohackTracks ? 'Future InnoHack' : 'Young Inno Hack'),
     association: bi('Association'),
   },
 });

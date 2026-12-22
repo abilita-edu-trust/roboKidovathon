@@ -2518,6 +2518,11 @@ export const svTranslations: Record<string, string> = {
   "REGISTER FOR FUTURE INNOHACK": "ANMÄL DIG TILL FUTURE INNOHACK",
   "The Robo-Sprint City Final is held at Mälardalen International School (MISV) on 5 December 2026. The Future InnoHack final presentations (Kid InnoHack and Young InnoHack) are on 12 December 2026 at Mälardalen University, Västerås.": "Robo-Sprint-stadsfinalen hålls på Mälardalen International School (MISV) den 5 december 2026. Slutpresentationerna i Future InnoHack (Kid InnoHack och Young InnoHack) är den 12 december 2026 på Mälardalens universitet i Västerås.",
   "A clear timeline of the autumn season in Västerås: qualifiers in participating schools and associations on 12–25 November, then the Robo-Sprint City Final at Mälardalen International School (MISV) on 5 December 2026 and the Future InnoHack final presentations at Mälardalen University, Västerås on 12 December 2026.": "En tydlig tidslinje för höstsäsongen i Västerås: kval på deltagande skolor och föreningar den 12–25 november, sedan Robo-Sprint-stadsfinalen på Mälardalen International School (MISV) den 5 december 2026 och slutpresentationerna i Future InnoHack på Mälardalens universitet i Västerås den 12 december 2026.",
+  // vfi's hero key facts after the 2026 season.
+  '2026 finals · Sweden': 'Finaler 2026 · Sverige',
+  '2, 5 & 12 December': '2, 5 och 12 december',
+  'Next · Riga (planned)': 'Nästa · Riga (planerat)',
+  '6 February 2027': '6 februari 2027',
 };
 
 /** Swedish for texts with a name in them; {0} stands for the part that changes. */

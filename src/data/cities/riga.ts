@@ -1,9 +1,11 @@
-// Riga Future Innovators (riga.iniac.se): the VFI site for Riga, with RoboKidovation and the
-// Young Inno Hack, ideas & voting, in English and Latvian. The RoboKidovation final is on 6 February 2027
-// at the International School of Riga (ISR); the Young Inno Hack on 12–13 February 2027 is tentative
-// (dates to be confirmed). No fees or payment details yet.
+// Riga Future Innovators (riga.iniac.se): the VFI site for Riga, in English and Latvian, with the same three
+// programmes (RoboKidovation, Kid InnoHack, Young InnoHack). Planned: a school-level RoboKidovation event on
+// 6 February 2027 at the International School of Riga (ISR). A University Grand Finale is under discussion (no
+// date or venue). Riga's partners, venues and registration are its own; the Swedish 2026 events appear only in
+// the "Swedish journey" section, labelled as having taken place in Sweden. No fees or payment details yet.
 import type { SiteConfig } from '../../context/SiteContext';
 import { pathForRoute } from '../../lib/routes';
+import { localiseForRiga } from './rigaLocalise';
 
 const NAME = 'Riga Future Innovators';
 
@@ -32,62 +34,76 @@ export const rigaSite: SiteConfig = {
     links: [
       { id: 'riga', label: enLv('Home', 'Sākums') },
       { id: 'riga#journey-robokidovation', label: same('RoboKidovation') },
-      { id: 'riga#journey-innohack', label: same('Young InnoHack') },
-      { id: 'riga#choose-experience', label: enLv('Events', 'Pasākumi') },
-      { id: 'riga-register', label: enLv('Register', 'Reģistrācija') },
+      { id: 'riga#journey-innohack', label: same('InnoHack') },
+      { id: 'riga-events', label: enLv('Events', 'Pasākumi') },
+      { id: 'riga#season-2026', label: enLv('Sweden 2026', 'Zviedrija 2026') },
       { id: 'riga#contact-us', label: enLv('Contact', 'Kontakti') },
     ],
-    registerLabel: enLv('REGISTER SCHOOL, ASSOCIATION OR TEAM', 'REĢISTRĒT SKOLU, BIEDRĪBU VAI KOMANDU'),
+    registerLabel: enLv('REGISTER YOUR SCHOOL', 'REĢISTRĒT SKOLU'),
     registerShort: enLv('REGISTER', 'REĢISTRĒTIES'),
-    season: enLv('Riga, Latvia · 2026–27 Season', 'Rīga, Latvija · 2026.–2027. gada sezona'),
+    season: enLv('Riga, Latvia · 2027 programme', 'Rīga, Latvija · 2027. gada programma'),
   },
 
   hero: {
-    badge: enLv('RIGA, LATVIA · FEBRUARY 2027', 'RĪGA, LATVIJA · 2027. GADA FEBRUĀRIS'),
+    badge: enLv('RIGA, LATVIA · 2027', 'RĪGA, LATVIJA · 2027'),
     lines: [enLv('Young Future', 'Jaunie nākotnes'), enLv('Innovators.', 'inovatori.')],
     intro: enLv(
-      'Two events. One mission. Inspiring the next generation of builders, creators and innovators.',
-      'Divi pasākumi. Viena misija. Iedvesmojam nākamo konstruktoru, radītāju un inovatoru paaudzi.'
+      'Three programmes for schools in Riga: robotics, ideas and innovation. Built on Future Innovators, which held three finals in Sweden in 2026.',
+      'Trīs programmas Rīgas skolām: robotika, idejas un inovācijas. Balstītas uz Future Innovators, kas 2026. gadā Zviedrijā aizvadīja trīs finālus.'
     ),
     events: [
       {
-        date: enLv('6 FEBRUARY', '6. FEBRUĀRIS'),
+        date: enLv('6 FEBRUARY 2027 · PLANNED', '2027. GADA 6. FEBRUĀRIS · PLĀNOTS'),
         title: same('RoboKidovation'),
-        kind: enLv('Robotics Competition', 'Robotikas sacensības'),
+        kind: enLv('School-level event · International School of Riga', 'Skolu līmeņa pasākums · Rīgas Starptautiskā skola'),
         audience: enLv('Grades 3–9', '3.–9. klase'),
         target: 'riga-register',
         tab: 'competition',
       },
       {
-        date: enLv('12–13 FEBRUARY\nDATES TO BE CONFIRMED', '12.–13. FEBRUĀRIS\nDATUMI TIKS PRECIZĒTI'),
-        title: same('Young Future InnoHack'),
-        kind: enLv('Innovation Hackathon', 'Inovāciju hakatons'),
-        audience: enLv('Students and young innovators', 'Skolēni un jaunie inovatori'),
+        date: enLv('BOOK NOW', 'PIESAKIES TAGAD'),
+        title: enLv('School workshops', 'Skolu darbnīcas'),
+        kind: enLv('Robotics workshops and demos at your school', 'Robotikas darbnīcas un demonstrācijas jūsu skolā'),
+        audience: enLv('Riga schools', 'Rīgas skolas'),
         target: 'riga-register',
-        tab: 'hackathon',
+        tab: 'workshop',
+      },
+      {
+        date: enLv('UNDER DISCUSSION', 'TIEK APSPRIESTS'),
+        title: enLv('University Grand Finale', 'Universitātes lielais fināls'),
+        kind: enLv('Kid InnoHack and Young InnoHack', 'Kid InnoHack un Young InnoHack'),
+        audience: enLv('Date and venue to be confirmed', 'Datums un vieta tiks precizēti'),
+        target: 'riga#riga-2027',
       },
     ],
-    primary: { label: enLv('Explore Both Programmes', 'Iepazīsti abas programmas'), target: 'riga#choose-experience' },
-    secondary: { label: enLv('EXPLORE EVENTS', 'IEPAZĪT PASĀKUMUS'), target: 'riga#choose-experience' },
+    primary: { label: enLv('Register your school', 'Reģistrēt savu skolu'), target: 'riga-register' },
+    secondary: { label: enLv('OUR SWEDISH JOURNEY 2026', 'MŪSU CEĻŠ ZVIEDRIJĀ 2026'), target: 'riga#season-2026' },
     facts: [
       { label: 'GRADES', value: '1–9 + GYM' },
       { label: 'ROBOTICS TRAINING', value: '20H STEM' },
       { label: 'ARENA', value: '244 × 122 CM' },
-      { label: 'FINAL DATE', value: '6 FEBRUARY 2027' },
+      { label: 'SCHOOL-LEVEL EVENT (PLANNED)', value: '6 FEBRUARY 2027 · ISR' },
+      { label: 'UNIVERSITY GRAND FINALE', value: 'UNDER DISCUSSION' },
     ],
   },
 
   // No banner until there is Riga artwork (the Västerås one has the city in the image).
   banner: '',
   journey: {
-    finals: 'on 6 February 2027 in Riga',
+    finals: 'on 6 February 2027 at the International School of Riga (planned)',
     audienceJourneys: true,
+    // The same three programmes as vfi (RoboKidovation, Kid InnoHack and Young InnoHack), as layout only: Riga's
+    // ideas, forms and challenges stay its own, not tied to the Västerås 2026 Future InnoHack.
+    innohackTracks: true,
     dates: [
       { label: 'Your path', value: 'Try → Learn → Practise → Represent your school' },
-      { label: 'RoboKidovation', value: '6 February 2027 (International School of Riga)' },
-      { label: 'Young Inno Hack', value: '12–13 February 2027 (dates and venue to be confirmed)' },
+      { label: 'RoboKidovation', value: '6 February 2027, school-level event (planned, International School of Riga)' },
+      { label: 'Kid InnoHack', value: 'Dates to be announced' },
+      { label: 'Young InnoHack', value: 'University Grand Finale under discussion' },
     ],
   },
+  // Riga's own dates and venues in the shared programme sections (never Västerås's).
+  localise: localiseForRiga,
 
   footer: {
     title: 'RIGA FUTURE INNOVATORS 2027',
@@ -101,7 +117,9 @@ export const rigaSite: SiteConfig = {
     programmeLinks: [
       { id: 'riga', label: enLv('Home', 'Sākums') },
       { id: 'riga#journey-robokidovation', label: same('RoboKidovation') },
-      { id: 'riga#journey-innohack', label: same('Young InnoHack') },
+      { id: 'riga#journey-innohack', label: same('Kid & Young InnoHack') },
+      { id: 'riga-events', label: enLv('Events', 'Pasākumi') },
+      { id: 'riga#season-2026', label: enLv('Sweden 2026', 'Zviedrija 2026') },
       { id: 'riga#teams-final-day', label: enLv('Categories & final day', 'Kategorijas un fināla diena') },
       { id: 'riga-ideas', label: enLv('Ideas & Vote', 'Idejas un balsošana') },
       { id: 'riga-register', label: enLv('Register', 'Reģistrācija') },
@@ -111,10 +129,10 @@ export const rigaSite: SiteConfig = {
     email: 'contact@iniac.se',
     orgLines: ['INIAC', 'Riga, Latvia'],
     registerText: enLv(
-      'Registration is open for schools, associations and independent teams ahead of the 6 February 2027 Final.',
-      'Reģistrācija ir atvērta skolām, biedrībām un neatkarīgām komandām – fināls notiks 2027. gada 6. februārī.'
+      'Schools in Riga can register now. Planned: a school-level RoboKidovation event on 6 February 2027 at the International School of Riga.',
+      'Rīgas skolas var reģistrēties jau tagad. Plānots: RoboKidovation skolu līmeņa pasākums 2027. gada 6. februārī Rīgas Starptautiskajā skolā.'
     ),
-    register: { label: enLv('REGISTER SCHOOL, ASSOCIATION OR TEAM', 'REĢISTRĒT SKOLU, BIEDRĪBU VAI KOMANDU'), target: 'riga-register' },
+    register: { label: enLv('REGISTER YOUR SCHOOL', 'REĢISTRĒT SKOLU'), target: 'riga-register' },
     copyright: '© 2026 RIGA FUTURE INNOVATORS · INIAC',
     // City admins sign in on the iniac.se dashboard.
     adminHref: 'https://iniac.se/auth',
@@ -137,16 +155,16 @@ export const rigaSite: SiteConfig = {
         id: 'robo',
         title: same('RoboKidovation'),
         subtitle: enLv('School robotics · Grades 1–9 & GYM', 'Skolu robotika · 1.–9. klase un ģimnāzija'),
-        date: enLv('6 February 2027', '2027. gada 6. februāris'),
-        venue: same('International School of Riga (ISR)'),
+        date: enLv('6 February 2027 · planned', '2027. gada 6. februāris · plānots'),
+        venue: enLv('International School of Riga (ISR)', 'Rīgas Starptautiskā skola (ISR)'),
         image: '/register/robokidovation.jpg',
       },
       {
         id: 'hack',
         title: same('Young Inno Hack'),
         subtitle: enLv('Ideas and squads · Grade 7 to university', 'Idejas un komandas · no 7. klases līdz augstskolai'),
-        date: enLv('12–13 February 2027 · dates to be confirmed', '2027. gada 12.–13. februāris · datumi tiks precizēti'),
-        venue: enLv('Riga · venue to be confirmed', 'Rīga · norises vieta tiks precizēta'),
+        date: enLv('University Grand Finale under discussion', 'Universitātes lielais fināls tiek apspriests'),
+        venue: enLv('Riga · date and venue to be confirmed', 'Rīga · datums un norises vieta tiks precizēti'),
         image: '/register/hackathon.jpg',
       },
       {

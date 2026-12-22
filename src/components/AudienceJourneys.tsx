@@ -416,7 +416,7 @@ const SessionCard: React.FC<{ s: TrackSession; index: number }> = ({ s, index })
           <span className="capitalize">{t(s.weekday)}</span> {t(s.date)}
         </p>
         <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-700">
-          <span className="inline-flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#006AA7]" aria-hidden="true" />{t(s.time)}</span>
+          {t(s.time) && <span className="inline-flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#006AA7]" aria-hidden="true" />{t(s.time)}</span>}
           <span className="inline-flex items-center gap-1.5">
             <Mode className="w-4 h-4 text-[#006AA7]" aria-hidden="true" />
             <span className="sr-only">{s.online ? L('Online', 'Digitalt') : L('In person', 'På plats')}: </span>
