@@ -11,7 +11,7 @@ import {
   eventsFor, linkShown, NETWORK_EVENTS, networkHref, networkSiteOf, PROGRAMME_NAMES, resultsKey, STATUS_LABELS, SWEDEN_LABEL,
   type EventStatus, type NetworkEvent, type NetworkLink,
 } from '../../content/network';
-import { publicHighlights, type Riga2027Data, type SeasonData, type SeasonHighlight } from '../../content/sections/network';
+import { sharedHighlights, type Riga2027Data, type SeasonData, type SeasonHighlight } from '../../content/sections/network';
 
 const STATUS_STYLE: Record<EventStatus, string> = {
   completed: 'bg-slate-200 text-[#0A1930]',
@@ -99,9 +99,7 @@ export const NetworkEventCard: React.FC<{ e: NetworkEvent; go: (href: string) =>
 /** The season's photos and videos: vfi's own list, or on the other network sites vfi's list while vfi shows it. */
 function useHighlights(ownSite: string, own: SeasonHighlight[]): SeasonHighlight[] {
   const vfi = useSiteContent('vfi');
-  if (ownSite === 'vfi') return publicHighlights(own);
-  const shared = vfi.sections.find((s) => s.type === 'season-2026') as { visible?: boolean; data?: { gallery?: SeasonHighlight[] } } | undefined;
-  return shared && shared.visible !== false ? publicHighlights(shared.data?.gallery ?? []) : [];
+  return sharedHighlights(ownSite, own, vfi.sections);
 }
 
 const Highlight: React.FC<{ h: SeasonHighlight; watch: string }> = ({ h, watch }) => {

@@ -24,6 +24,22 @@ export interface SeasonHighlight {
 export const publicHighlights = (list: SeasonHighlight[]): SeasonHighlight[] =>
   list.filter((h) => h && h.approved === true && (h.image || h.video));
 
+/**
+ * The highlights a site shows. They are kept once, in vfi's season section in the Site CMS: vfi shows its own, and
+ * every other site (Riga, any later region) shows vfi's while vfi shows that section; its own list is not used.
+ * Only approved items with a photo or video.
+ */
+export function sharedHighlights(
+  siteKey: string,
+  own: SeasonHighlight[],
+  vfiSections: readonly { type?: string; visible?: boolean; data?: unknown }[],
+): SeasonHighlight[] {
+  if (siteKey === 'vfi') return publicHighlights(own);
+  const shared = vfiSections.find((s) => s.type === 'season-2026');
+  const gallery = (shared?.data as { gallery?: unknown } | undefined)?.gallery;
+  return shared && shared.visible !== false && Array.isArray(gallery) ? publicHighlights(gallery as SeasonHighlight[]) : [];
+}
+
 export interface SeasonData {
   eyebrow: Bi;
   title: Bi;

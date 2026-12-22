@@ -10,7 +10,7 @@ const { ibkSite } = await import('../data/cities/ibk');
 const { defaultSections, SECTION_DEFS, KNOWN_SECTION_TYPES } = await import('./registry');
 const { resolveDocument } = await import('./document');
 const { NETWORK_EVENTS, eventsFor, linkShown, networkHref, networkSiteOf } = await import('./network');
-const { publicHighlights } = await import('./sections/network');
+const { publicHighlights, sharedHighlights } = await import('./sections/network');
 
 type Env = Parameters<typeof defaultSections>[0];
 const noop = () => {};
@@ -186,6 +186,24 @@ describe('the vfi and Riga network: home pages', () => {
     expect(publicHighlights([{ ...base, approved: true }])).toHaveLength(1);
     const blank = (data('vfi', 'season-2026') as { gallery: { approved: boolean }[] }).gallery;
     expect(blank.every((h) => h.approved === false)).toBe(true);
+  });
+
+  it('keeps the highlights once, on vfi: Riga and later regions show vfi\'s approved ones while vfi shows its section', () => {
+    const item = (title: string, approved: boolean) =>
+      ({ title: { en: title, sv: title }, caption: { en: '', sv: '' }, image: `/site/${title}.jpg`, video: '', approved });
+    const vfiGallery = [item('approved', true), item('waiting-for-consent', false)];
+    const vfiSaved = [{ type: 'hero', data: {} }, { type: 'season-2026', visible: true, data: { gallery: vfiGallery } }];
+    const rigaOwn = [item('riga-own', true)];
+    const titles = (l: { title: { en: string } }[]) => l.map((h) => h.title.en);
+    expect(titles(sharedHighlights('vfi', vfiGallery, []))).toEqual(['approved']);
+    // Riga ignores its own list and shows exactly what vfi shows; so does a new region.
+    for (const site of ['riga', 'tallinn']) expect(titles(sharedHighlights(site, rigaOwn, vfiSaved))).toEqual(['approved']);
+    // vfi's section hidden, missing or without a list: nothing on Riga either.
+    expect(sharedHighlights('riga', rigaOwn, [{ ...vfiSaved[1], visible: false }])).toEqual([]);
+    expect(sharedHighlights('riga', rigaOwn, [vfiSaved[0]])).toEqual([]);
+    expect(sharedHighlights('riga', rigaOwn, [{ type: 'season-2026', data: {} }])).toEqual([]);
+    // The built-in Riga season section carries no media of its own.
+    expect((data('riga', 'season-2026') as { gallery: { image: string; video: string }[] }).gallery.every((h) => !h.image && !h.video)).toBe(true);
   });
 
   it('links to results only once they are published, and to Riga forms only while Riga has them open', () => {
