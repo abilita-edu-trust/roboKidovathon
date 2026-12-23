@@ -1,0 +1,108 @@
+{
+  "shots": [
+    {
+      "file": "01-riga-missing-builtins.png",
+      "what": "Riga: the new built-in sections the saved content lacks, each with Add. The website already shows them."
+    },
+    {
+      "file": "02-riga-added-riga-2027.png",
+      "what": "Added \"Riga 2027\": selected for editing, an Undo banner, and the unsaved-changes bar with the change log."
+    },
+    {
+      "file": "03-riga-reset-dialog.png",
+      "what": "Reset the hero: what stays (visibility, own media and wording when ticked) and each part with its number of changes."
+    },
+    {
+      "file": "04-riga-reset-preview.png",
+      "what": "Before and after, field by field (Now / After), for the parts that will be reset; the promo part is kept."
+    },
+    {
+      "file": "05-riga-reset-confirm.png",
+      "what": "Explicit confirmation before the reset button is enabled."
+    },
+    {
+      "file": "06-riga-reset-undo.png",
+      "what": "After the reset: the Undo banner names the section and what changed; the save bar lists it in the change log."
+    },
+    {
+      "file": "07-riga-after-undo.png",
+      "what": "Undo: the hero is back as it was before the reset (only the added Riga 2027 section is still unsaved)."
+    },
+    {
+      "file": "08-riga-restore-version.png",
+      "what": "Earlier version: pick a saved version, preview this one section before and after, confirm, then \"Put this section back\"."
+    },
+    {
+      "file": "09-riga-reserved-events.png",
+      "what": "A page named \"Events\" gets the address \"events-page\"; typing \"events\" is refused, and Save stays off."
+    },
+    {
+      "file": "10-riga-saved-history.png",
+      "what": "Saved (to the stub): a new version with its change log in the history; every earlier version stays available."
+    },
+    {
+      "file": "11-vfi-missing-builtins.png",
+      "what": "vfi: the same three new sections can be added; each site is edited on its own."
+    },
+    {
+      "file": "12-ibk-unchanged.png",
+      "what": "IBK (same city): its own saved content and built-in sections, unaffected by the vfi and Riga update."
+    }
+  ],
+  "observed": {
+    "missing": "Built-in sections not in the saved content\n\nThe website already shows these with its built-in content. Add one to edit, hide or move it; adding it doesn't change the website.\n\nRiga 2027 (planned events and programmes)\nAdd\n2026 season in Sweden (events and photos)\nAdd\nOpportunities (schools, universities, sponsors, mentors)\nAdd",
+    "bar": "Unsaved changes\n\nAdded Riga 2027 (planned events and programmes)\n\nDiscard\nSave and publish",
+    "parts": "Parts of this section (7 of 7 will be reset)\nReset all\nKeep all\nBadge · 2 changes · show\nReset\nIntro · 2 changes · show\nReset\nEvent cards · 24 changes · show\nReset\nMain button · 3 changes · show\nReset\nFact boxes · 8 changes · show\nReset\nSecond button · 3 changes · show\nReset\nRound badge in the hero (top right, e.g. the Winter Fest logo) · 5 changes · show\nReset",
+    "confirmText": "I have checked the changes above and want to replace the ticked parts of this section with the built-in content.",
+    "undoBanner": "Hero (top banner): reset to built-in content (6 of 7 parts). Not published until you save.\nUndo",
+    "afterUndoBar": "Unsaved changes\n\nAdded Riga 2027 (planned events and programmes)\n\nDiscard\nSave and publish",
+    "optionTexts": [
+      "v5 · 22 Dec 2026, 12:24 · Dates in one format",
+      "v4 · 22 Dec 2026, 12:24 · Riga in English and Latvian; no unconfirmed Västerås dates",
+      "v3 · 22 Dec 2026, 12:24 · Riga dates: RoboKidovation final on 6 February 2027 at ISR, Young Inno…",
+      "v2 · 22 Dec 2026, 12:24 · Dates: RoboKidovation final on 5 December, Young Inno Hack on 11–12 De…",
+      "v1 · 22 Dec 2026, 12:24 · Starting content copied from vfi for Riga"
+    ],
+    "autoPath": "events-page",
+    "problem": "Unsaved changes\n\nEvents: its address can use only a–z, 0–9 and dashes, and can't be \"register\", \"ideas\", \"events\", \"guardian\", \"privacy\"\n\nDiscard\nSave and publish",
+    "siteButtons": [
+      "Indisk Barnklubb (IBK) Västerås",
+      "Västerås Future Innovators"
+    ],
+    "vfiMissing": "Built-in sections not in the saved content\n\nThe website already shows these with its built-in content. Add one to edit, hide or move it; adding it doesn't change the website.\n\n2026 season in Sweden (events and photos)\nAdd\nRiga 2027 (planned events and programmes)\nAdd\nOpportunities (schools, universities, sponsors, mentors)\nAdd",
+    "ibkMissing": ""
+  },
+  "log": [
+    "stub: GET /rest/v1/chapters?select=*&order=id.asc",
+    "stub: GET /rest/v1/chapter_components?select=chapter_id%2Ccomponent_code%2Cquantity",
+    "stub: GET /rest/v1/kit_components_visible?select=*&order=box.asc%2Cgroup_name.asc%2Csort_order.asc",
+    "stub: GET /rest/v1/edify_program_highlights_visible?select=*&order=sort_order.asc",
+    "stub: GET /rest/v1/real_grade_session_titles_visible?select=grade%2Csession_number%2Ctitle%2Cconcept",
+    "stub: GET /rest/v1/chapter_configs_visible?select=*&order=grade.asc%2Cchapter_number.asc",
+    "stub: GET /rest/v1/registrations?select=id%2Cpublic_id%2Cregistration_type%2Cform_type%2Cteam_name%2Cschool_name",
+    "stub: GET /rest/v1/idea_submissions?select=id%2Cpublic_id%2Cidea_title%2Cstudent_name%2Ccountry_slug%2Ccity_slug%2C",
+    "stub: GET /rest/v1/volunteer_registrations?select=id%2Cpublic_id%2Cfull_name%2Ccountry_slug%2Ccity_slug%2Ccity_name%2Ccrea",
+    "stub: GET /rest/v1/fut_inno_partner_requests?select=id%2Cpublic_id%2Corganisation%2Ccountry_slug%2Ccity_slug%2Ccreated_at%2C",
+    "stub: GET /rest/v1/fut_inno_activity?select=*%2Ccity%3Afut_inno_cities%28name%2Cslug%2Ccountry%3Afut_inno_countries%",
+    "stub: POST /rest/v1/rpc/skillskolan_ticket_badge",
+    "dialog: Name of the new page, e.g. \"About IBK\"",
+    "saved riga version 7: Added Riga 2027 (planned events and programmes)",
+    "stub: GET /rest/v1/registrations?select=id%2Cpublic_id%2Cregistration_type%2Cform_type%2Cteam_name%2Cschool_name",
+    "stub: GET /rest/v1/idea_submissions?select=id%2Cpublic_id%2Cidea_title%2Cstudent_name%2Ccountry_slug%2Ccity_slug%2C",
+    "stub: GET /rest/v1/volunteer_registrations?select=id%2Cpublic_id%2Cfull_name%2Ccountry_slug%2Ccity_slug%2Ccity_name%2Ccrea",
+    "stub: GET /rest/v1/fut_inno_partner_requests?select=id%2Cpublic_id%2Corganisation%2Ccountry_slug%2Ccity_slug%2Ccreated_at%2C",
+    "stub: GET /rest/v1/fut_inno_activity?select=*%2Ccity%3Afut_inno_cities%28name%2Cslug%2Ccountry%3Afut_inno_countries%",
+    "stub: GET /rest/v1/chapters?select=*&order=id.asc",
+    "stub: GET /rest/v1/chapter_components?select=chapter_id%2Ccomponent_code%2Cquantity",
+    "stub: GET /rest/v1/kit_components_visible?select=*&order=box.asc%2Cgroup_name.asc%2Csort_order.asc",
+    "stub: GET /rest/v1/edify_program_highlights_visible?select=*&order=sort_order.asc",
+    "stub: GET /rest/v1/real_grade_session_titles_visible?select=grade%2Csession_number%2Ctitle%2Cconcept",
+    "stub: GET /rest/v1/chapter_configs_visible?select=*&order=grade.asc%2Cchapter_number.asc",
+    "stub: GET /rest/v1/registrations?select=id%2Cpublic_id%2Cregistration_type%2Cform_type%2Cteam_name%2Cschool_name",
+    "stub: GET /rest/v1/idea_submissions?select=id%2Cpublic_id%2Cidea_title%2Cstudent_name%2Ccountry_slug%2Ccity_slug%2C",
+    "stub: GET /rest/v1/volunteer_registrations?select=id%2Cpublic_id%2Cfull_name%2Ccountry_slug%2Ccity_slug%2Ccity_name%2Ccrea",
+    "stub: GET /rest/v1/fut_inno_partner_requests?select=id%2Cpublic_id%2Corganisation%2Ccountry_slug%2Ccity_slug%2Ccreated_at%2C",
+    "stub: GET /rest/v1/fut_inno_activity?select=*%2Ccity%3Afut_inno_cities%28name%2Cslug%2Ccountry%3Afut_inno_countries%",
+    "stub: POST /rest/v1/rpc/skillskolan_ticket_badge"
+  ]
+}

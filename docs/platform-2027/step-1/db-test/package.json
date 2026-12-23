@@ -1,0 +1,8 @@
+{
+  "name": "fut-inno-step1-db-test",
+  "private": true,
+  "type": "module",
+  "description": "Step 1 migration, season SQL and rollback on a local PGlite copy of the SkillSkolan migration history",
+  "scripts": { "test": "node test_step1.mjs ../../../../../SkillSkolan-platform-review" },
+  "dependencies": { "@electric-sql/pglite": "0.6.3" }
+}

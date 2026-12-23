@@ -1,0 +1,58 @@
+applied 153 migrations (stopped before 20261221100000_fut_inno_close_completed_season.sql)
+PASS seed: an idea from vasteras is accepted before the migration
+PASS seed: an idea from riga is accepted before the migration
+PASS migration applies
+PASS the three functions are patched
+PASS applying the migration again changes nothing
+PASS after migration only: competition in Västerås still accepted
+PASS after migration only: build-play in Västerås still accepted
+PASS after migration only: hackathon in Västerås still accepted
+PASS after migration only: workshop in Västerås still accepted
+PASS after migration only: an idea is still accepted
+PASS after migration only: a vote is still accepted
+PASS city status reads open ({"closed_forms":[],"idea_voting_open":true,"registrations_open":true})
+PASS season SQL changes no registration, idea or vote ({"registrations":4,"ideas":3,"votes":1,"vote_totals":1})
+PASS season SQL closes exactly Eskilstuna, Västerås and Växjö ([{"slug":"eskilstuna","idea_voting_open":false,"registration_closed_forms":["competition","build-play","idea"]},{"slug":"vasteras","idea_voting_open":false,"registration_closed_forms":["competition","build-play","hackathon","winter-splash","idea"]},{"slug":"vaxjo","idea_voting_open":false,"registration_closed_forms":["competition","build-play","hackathon","idea"]}])
+PASS season SQL turns off the Kid, Young and Winter Splash switches ({"k":false,"y":false,"w":false})
+PASS refused: competition in Västerås (This registration has closed / hint closed)
+PASS refused: build-play in Västerås (This registration has closed / hint closed)
+PASS refused: hackathon in Västerås (This registration has closed / hint closed)
+PASS refused: competition with no city (IBK, files under Västerås) (This registration has closed / hint closed)
+PASS refused: competition in Eskilstuna (This registration has closed / hint closed)
+PASS refused: build-play in Eskilstuna (This registration has closed / hint closed)
+PASS refused: hackathon in Växjö (This registration has closed / hint closed)
+PASS refused: competition in Växjö (This registration has closed / hint closed)
+PASS the refusal carries HINT closed (closed)
+PASS refused: a new idea in Västerås (Idea submissions have closed / hint closed)
+PASS refused: a new idea in Växjö (Idea submissions have closed / hint closed)
+PASS refused: a vote on a Västerås idea (Voting has closed for this idea. / hint closed)
+PASS refused: Kid InnoHack registration (Kid InnoHack registration is not open yet. / hint closed)
+PASS refused: Young InnoHack registration (fut_inno_young_is_open is false)
+PASS refused: Winter Splash (public) (Winter Splash 2026: registration opens soon. / hint closed)
+PASS refused: Winter Splash (the organisers' test address) (This registration has closed / hint closed)
+PASS accepted: workshop in Västerås
+PASS accepted: demo in Västerås
+PASS accepted: community in Västerås
+PASS accepted: association in Västerås
+PASS accepted: workshop in Eskilstuna
+PASS accepted: competition in Riga
+PASS accepted: hackathon in Riga
+PASS accepted: workshop in Riga
+PASS accepted: a new idea in Riga
+PASS accepted: a vote on a Riga idea
+PASS public ideas: both still listed, Västerås closed, Riga open ([["vasteras",false,1],["riga",true,1]])
+PASS public ideas: final votes kept (1)
+PASS city status: Västerås closed ({"closed_forms":["competition","build-play","hackathon","winter-splash","idea"],"idea_voting_open":false,"registrations_open":true})
+PASS city status: Riga open ({"closed_forms":[],"idea_voting_open":true,"registrations_open":true})
+PASS city status: an unknown city gives nothing
+PASS rollback restores public.submit_fut_inno_registration(jsonb) exactly (definition and permissions)
+PASS rollback restores public.submit_kid_idea(jsonb) exactly (definition and permissions)
+PASS rollback restores public.vote_for_idea(uuid,text) exactly (definition and permissions)
+PASS rollback restores public.fut_inno_public_ideas() exactly (definition and permissions)
+PASS rollback removes the status function and both settings
+PASS rollback changes no registration, idea or vote
+PASS accepted: after rollback: competition in Västerås
+PASS accepted: after rollback: a vote on the Västerås idea
+PASS migration applies again after the rollback
+
+all passed
