@@ -33,7 +33,7 @@ No other website redesign was started.
 | D2 | **vfi and Riga Site CMS content** | none: done by hand in the Admin Panel ([cms-update/](cms-update/)) | none | D1 and C2 live | The saved content gets the 2027 texts |
 | S | **Security: `cross-spawn`** (independent) | SkillSkolan · `security/cross-spawn-audit` · **draft PR iniac#109** | `eaa62798` | origin/main `b4c1f75e` | One lockfile entry; no behaviour change on Linux or macOS |
 
-Docs (this folder, `vfi-riga/`, `step-1/`): roboKidovathon · `fi-2027/release-docs`, a docs-only PR to `main`. Merging it redeploys the same site, because roboKidovathon deploys on every push to `main`.
+Docs (this folder, `vfi-riga/`, `step-1/`): roboKidovathon · `fi-2027/release-docs` · **draft PR #40**, docs only, to `main`. Merging it redeploys the same site, because roboKidovathon deploys on every push to `main`.
 
 ### Dependencies
 
