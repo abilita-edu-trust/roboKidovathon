@@ -31,7 +31,7 @@ describe('audience journeys (vfi)', () => {
     const tracks = vfi.programmes[1].tracks!;
     expect(tracks.map((t) => [t.id, t.label.en, t.dateLabel.en, t.registrationOpen])).toEqual([
       ['kid', 'Kid InnoHack', '5–12 December 2026', false],
-      ['young', 'Young InnoHack', '10–12 December 2026', true],
+      ['young', 'Young InnoHack', '10–12 December 2026', false],
     ]);
     expect(tracks.map((t) => t.audiences.map((a) => a.id))).toEqual([['kids'], ['gymnasium', 'university', 'professionals']]);
     expect(tracks[0].schedule.map((r) => r.date.en)).toEqual(['By 3 December 2026', '5 December 2026, 11:00–12:00', '7 December 2026, 17:30–18:30', '9 December 2026, 17:30–18:30', '11 December 2026, 17:30–18:30', '12 December 2026, from the morning']);

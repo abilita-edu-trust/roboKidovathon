@@ -22,8 +22,10 @@ import {
   fetchApprovedIdeas,
   matchesTrack,
   voteForIdea,
-  hasVotedLocally
+  hasVotedLocally,
+  canVote
 } from '../lib/ideasService';
+import { useIdeasOpen } from '../lib/cityStatus';
 
 // The three filter tabs, the same as on the home page's voting section.
 const TRACK_TABS: { id: IdeaTrackFilter; label: string }[] = [
@@ -102,6 +104,11 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
       .slice(0, 10);
   }, [ideas]);
 
+  // Once no idea can be voted for (the city's vote has closed), the page shows the ideas with their final votes;
+  // the idea buttons go once ideas can no longer be sent in.
+  const votingOpen = ideas.length === 0 || ideas.some(canVote);
+  const ideasOpen = useIdeasOpen(site);
+
   // Filtered Ideas
   const filteredIdeas = useMemo(() => {
     return ideas.filter((item) => {
@@ -163,12 +170,14 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
             <span>Back to Home</span>
           </button>
 
-          <button
-            onClick={onNavigateSubmit}
-            className="py-2.5 px-5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-headline font-black uppercase tracking-wider flex items-center gap-2 shadow-sm transition-all"
-          >
-            <span>+ Submit Your Idea</span>
-          </button>
+          {ideasOpen && (
+            <button
+              onClick={onNavigateSubmit}
+              className="py-2.5 px-5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-headline font-black uppercase tracking-wider flex items-center gap-2 shadow-sm transition-all"
+            >
+              <span>+ Submit Your Idea</span>
+            </button>
+          )}
         </div>
 
         {/* Page Title & Mission */}
@@ -178,10 +187,12 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
             <span>{site.location ? `${site.hackLabel} ${site.cityName}`.toUpperCase() : 'VÄSTERÅS FUTURE INNOVATORS'} // PUBLIC VOTING ARENA</span>
           </div>
           <h1 className="font-headline font-black text-3xl sm:text-5xl uppercase tracking-tight text-[#0A1930]">
-            View Ideas and Vote for the Best Idea
+            {votingOpen ? 'View Ideas and Vote for the Best Idea' : 'Ideas of Young Minds'}
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
-            {site.location && site.location.countrySlug !== 'sweden'
+            {!votingOpen
+              ? 'Public voting has closed. These are the published ideas with their final votes.'
+              : site.location && site.location.countrySlug !== 'sweden'
               ? `Explore innovative ideas created by students in ${site.cityName}. Read the problem each idea solves and vote for the top innovations!`
               : <>
                   Explore innovative ideas from Kid InnoHack and Young InnoHack participants.
@@ -251,7 +262,7 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                 <div className="mt-3 pt-2 border-t border-slate-200 flex items-center justify-between text-xs font-mono-code text-slate-500">
                   <span>{trackName(item)}</span>
                   <span className="text-[#006AA7] font-semibold group-hover:underline">
-                    View & Vote →
+                    {canVote(item) ? 'View & Vote →' : 'View idea →'}
                   </span>
                 </div>
               </div>
@@ -335,7 +346,7 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
               Approved Submissions ({filteredIdeas.length})
             </h3>
             <span className="text-xs font-mono-code text-slate-500">
-              Click any card to open idea details & cast your vote
+              {votingOpen ? 'Click any card to open idea details & cast your vote' : 'Click any card to read the idea'}
             </span>
           </div>
 
@@ -353,12 +364,14 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
               <p className="text-xs text-slate-500 mt-1">
                 Try resetting your filters or submit a new idea for your school.
               </p>
-              <button
-                onClick={onNavigateSubmit}
-                className="mt-4 py-2 px-4 bg-emerald-600 text-white text-xs font-headline font-bold uppercase tracking-wider"
-              >
-                Submit New Idea
-              </button>
+              {ideasOpen && (
+                <button
+                  onClick={onNavigateSubmit}
+                  className="mt-4 py-2 px-4 bg-emerald-600 text-white text-xs font-headline font-bold uppercase tracking-wider"
+                >
+                  Submit New Idea
+                </button>
+              )}
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -558,6 +571,7 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                 {/* Action Row: THE ONLY BUTTON "Vote for the Idea" & Share Campaign */}
                 <div className="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center gap-3">
                   {/* Single Main Vote Button (User requirement: "There should be only one button: 'Vote for the Idea'") */}
+                  {canVote(selectedIdea) ? (
                   <button
                     type="button"
                     disabled={isVoting || hasVotedLocally(selectedIdea.id)}
@@ -575,6 +589,12 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                         : `Vote for the Idea (${selectedIdea.votes_count || 0})`}
                     </span>
                   </button>
+                  ) : (
+                    <span className="flex-1 w-full py-4 px-6 bg-slate-100 text-slate-700 font-headline font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2">
+                      <Heart className="w-4 h-4" aria-hidden />
+                      {`Voting closed · ${selectedIdea.votes_count || 0} votes`}
+                    </span>
+                  )}
 
                   {/* Copy URL / Campaign Button (User requirement: "They can also copy the URL and directly make a campaign for that, like 'Vote for my idea'") */}
                   <button
@@ -588,7 +608,7 @@ export const IdeasVotingPage: React.FC<IdeasVotingPageProps> = ({
                     ) : (
                       <Copy className="w-4 h-4 text-slate-500" />
                     )}
-                    <span>{copiedLink ? 'Link Copied!' : 'Copy Campaign URL (Vote For My Idea)'}</span>
+                    <span>{copiedLink ? 'Link Copied!' : canVote(selectedIdea) ? 'Copy Campaign URL (Vote For My Idea)' : 'Copy link to this idea'}</span>
                   </button>
                 </div>
               </motion.div>

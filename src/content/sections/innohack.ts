@@ -161,7 +161,7 @@ export function innohackTracks(register: (tab: string) => string): ProgrammeTrac
       image: '',
       imageAlt: bi('Children presenting their idea', 'Barn som presenterar sin idé'),
       registrationOpen: false,
-      closedMessage: bi('Registration opens soon', 'Anmälan öppnar snart'),
+      closedMessage: bi('Registration has closed', 'Anmälan är stängd'),
       audiences: [
         audience({
           id: 'kids',
@@ -230,8 +230,9 @@ export function innohackTracks(register: (tab: string) => string): ProgrammeTrac
       ],
       image: '',
       imageAlt: bi('Students and professionals working on a challenge', 'Studenter och yrkesverksamma som arbetar med en utmaning'),
-      registrationOpen: true,
-      closedMessage: bi('Registration opens soon', 'Anmälan öppnar snart'),
+      // Closed since the 12 December 2026 final (also by its database switch); the Site CMS switch reopens it.
+      registrationOpen: false,
+      closedMessage: bi('Registration has closed', 'Anmälan är stängd'),
       audiences: [
         audience({
           id: 'gymnasium',

@@ -42,11 +42,13 @@ import {
   youngChallenges,
   type IntakeProgramTab,
   type RegisterPath,
+  type ActivityId,
   type StepKind,
   type TeamChoice,
 } from './flow';
 import { FORMS } from './forms';
-import { UserFacingError, type FormCtx, type SubmitResult, type SummaryRow, type Values } from './ui';
+import { UserFacingError, lockedLocation, type FormCtx, type SubmitResult, type SummaryRow, type Values } from './ui';
+import { formTypeOf, ideasOpenFor, isFormClosed, useCityStatus } from '../../lib/cityStatus';
 import { ANY_THEME, lookupTeamCode, normaliseCode, useYoungState, youngRegistrationClosed } from '../../content/youngChallenges';
 import { ChallengesClosed, ChoicesStep, TeamStep, choicesError, teamStepError, themeChoiceName } from './YoungSteps';
 import { AccentContext, ACCENTS, ChoiceGroup, type Accent, type ChoiceItem } from './ChoiceCards';
@@ -96,6 +98,9 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
   const trackOf = (id?: string) => trackCards.find((tr) => tr.id === id);
   // Kid InnoHack stays closed until the Site CMS opens it (the database refuses Kid ideas until then too).
   const kidOpen = trackOf('kid')?.registrationOpen === true;
+  // Forms the city has closed once their event has passed (e.g. the competition after its final). The database
+  // refuses them too; the wizard shows them as closed instead of letting someone fill them in.
+  const cityStatus = useCityStatus(lockedLocation(site));
   const accepts = (tab: IntakeProgramTab) =>
     (TRACK_TABS.includes(tab) ? tracked : true) &&
     (tab === 'build-play' ? !!site.intake.buildAndPlay : true) &&
@@ -227,6 +232,16 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
   const accent = accentOf(path.programme);
   // Kid InnoHack while it is closed: every step after the track explains that instead of asking.
   const kidBlocked = path.track === 'kid' && !kidOpen;
+  // A form the city has closed: the form step explains that instead of asking.
+  const formClosed = isFormClosed(cityStatus, formTypeOf(formId, path));
+  const ideaFormClosed = formClosed && formId === 'idea';
+  /** A pathway whose form the city has closed: greyed with the reason on vfi and IBK, left out elsewhere. The idea
+   *  pathway's form is only known once a theme is picked, so it follows the site's idea rule (ideasOpenFor) directly. */
+  const activityClosed = (a: ActivityId) => {
+    if (a === 'idea') return !ideasOpenFor(site, cityStatus);
+    const p = { ...path, activity: a };
+    return isFormClosed(cityStatus, formTypeOf(formFor(p), p));
+  };
   // Public ideas (Kid and Young InnoHack's separate idea activity) close on 7 December 2026; the rest stays as it is.
   const youngIdeaClosed = path.programme === 'hack' && !!path.track && path.activity === 'idea' && ideasClosed();
   const shownTrack = trackOf(path.track);
@@ -782,7 +797,8 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
     }
 
     if (kind === 'activity') {
-      const cards = activityChoices(path.programme, accepts, path);
+      const allCards = activityChoices(path.programme, accepts, path);
+      const cards = v2 ? allCards : allCards.filter((c) => !activityClosed(c.id));
       if (!v2)
         return (
           <div>
@@ -811,7 +827,13 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
             columns={cards.length === 3 ? 3 : 2}
             value={path.activity}
             onChoose={(id) => chooseActivity(id as RegisterPath['activity'])}
-            items={cards.map((c) => ({ id: c.id, title: T(c.title), desc: T(c.desc), icon: registerIcon(c.icon) }))}
+            items={cards.map((c) => ({
+              id: c.id,
+              title: T(c.title),
+              desc: T(c.desc),
+              icon: registerIcon(c.icon),
+              closed: activityClosed(c.id) ? (c.id === 'idea' ? L('Ideas closed', 'Idéer stängda') : L('Registration closed', 'Anmälan är stängd')) : undefined,
+            }))}
           />
           {path.programme === 'hack' && path.activity && themeChoices(path).length > 0 && (
             <div className="mt-8">
@@ -862,6 +884,28 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
 
     if (kind === 'form') {
       if (!def || !ctx) return null;
+      if (formClosed) {
+        return (
+          <div className="p-5 bg-[#FFFBEA] border-2 border-[#FFCD00] space-y-3">
+            <p className="flex items-center gap-2 font-headline font-black text-sm uppercase tracking-tight text-[#0A1930]">
+              <Lock className="w-4 h-4 text-[#006AA7]" aria-hidden="true" />
+              {ideaFormClosed ? L('Idea submissions have closed', 'Idéinlämningen är stängd') : L('Registration closed', 'Anmälan är stängd')}
+            </p>
+            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              {ideaFormClosed
+                ? L('This form no longer takes ideas. Every idea already sent is kept.', 'Formuläret tar inte längre emot idéer. Alla idéer som redan skickats finns kvar.')
+                : L(
+                    'This form no longer takes registrations. Every registration already made is kept.',
+                    'Formuläret tar inte längre emot anmälningar. Alla anmälningar som redan gjorts finns kvar.',
+                  )}
+            </p>
+            <button type="button" onClick={() => goToKind(steps.includes('activity') ? 'activity' : 'role')} className={outlineBtn}>
+              <ArrowLeft className="w-3.5 h-3.5" />
+              <span>{L('Choose another pathway', 'Välj en annan väg')}</span>
+            </button>
+          </div>
+        );
+      }
       if (youngIdeaClosed) {
         return (
           <div className="p-5 bg-[#FFFBEA] border-2 border-[#FFCD00] space-y-3">
@@ -870,9 +914,12 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
               {L('Idea submissions closed on 7 December 2026', 'Idéinlämningen stängde den 7 december 2026')}
             </p>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              {path.track === 'kid'
-                ? L('You can still register for Kid InnoHack until 3 December 2026.', 'Du kan fortfarande anmäla dig till Kid InnoHack till och med 3 december 2026.')
-                : L('You can still register for the Young InnoHack hackathon.', 'Du kan fortfarande anmäla dig till hackathonet Young InnoHack.')}
+              {/* Point to the track's registration only while it is still open (both closed when the season ended). */}
+              {path.track === 'kid' && kidOpen
+                ? L('You can still register for Kid InnoHack.', 'Du kan fortfarande anmäla dig till Kid InnoHack.')
+                : path.track === 'young' && young.registrationOpen
+                  ? L('You can still register for the Young InnoHack hackathon.', 'Du kan fortfarande anmäla dig till hackathonet Young InnoHack.')
+                  : L('Every idea already sent is kept, and the published ones are on the ideas page.', 'Alla idéer som redan skickats finns kvar, och de publicerade finns på idésidan.')}
             </p>
             <button type="button" onClick={() => goToKind('activity')} className={outlineBtn}>
               <ArrowLeft className="w-3.5 h-3.5" />
@@ -1212,7 +1259,7 @@ export const RegisterWizard: React.FC<RegisterWizardProps> = ({
                   type={kind === 'form' ? 'submit' : 'button'}
                   form={kind === 'form' ? formDomId : undefined}
                   onClick={kind === 'form' ? undefined : next}
-                  disabled={busy || (choiceStep && !isAnswered(kind, path)) || (kidBlocked && kind !== 'programme' && kind !== 'track') || (youngIdeaClosed && kind === 'form') || (youngClosed && kind !== 'programme' && kind !== 'track' && kind !== 'activity')}
+                  disabled={busy || (choiceStep && !isAnswered(kind, path)) || (kidBlocked && kind !== 'programme' && kind !== 'track') || (youngIdeaClosed && kind === 'form') || (formClosed && kind === 'form') || (youngClosed && kind !== 'programme' && kind !== 'track' && kind !== 'activity')}
                   className={`inline-flex items-center gap-2 py-3 px-5 text-white text-xs font-headline font-black uppercase tracking-wider transition-colors disabled:opacity-50 disabled:cursor-not-allowed ${
                     green ? 'bg-emerald-600 hover:bg-emerald-700' : 'bg-[#006AA7] hover:bg-[#013A63]'
                   }`}
