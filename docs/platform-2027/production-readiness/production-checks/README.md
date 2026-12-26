@@ -1,6 +1,8 @@
-# Read-only production checks (to run once Supabase service is restored)
+# Read-only production checks
 
-Prepared 23 December 2026, while the project still answers **HTTP 402**. **Nothing here has been run on production.**
+Prepared 23 December 2026, while the project still answered **HTTP 402**.
+
+**Run on production on 26 December 2026**, once service was back: steps 1, 3 and 4 (`verify-live.mjs current`). Results: [RESULTS-2026-12-26.md](RESULTS-2026-12-26.md). Step 2 (SQL Editor) waits for the Supabase owner.
 
 These checks only read. They change no data, settings, content or subscription. They confirm four things before any release step:
 - the saved Site CMS content;
@@ -15,6 +17,7 @@ Run them in this order, once service is back:
 | 1 | `rest-checks.mjs`: service, sites, registration settings, saved content export, public lists, built-in files | Anyone, with the public anon key | A terminal (Node 18+) | No. GET requests only. PostgREST runs each GET in a read-only transaction. |
 | 2 | `readonly-checks.sql` Q1–Q6: schema compatibility, B1 anchors, settings, InnoHack switches, saved content, migration history | The Supabase owner, or we with approval | Supabase → SQL Editor, one query at a time | No. Plain `SELECT`s. |
 | 3 | `../cms-update/apply.ts` and `verify.ts` on the export from step 1 | Us | A terminal, local worktrees | No. Local files only. |
+| 4 | `verify-live.mjs`: the live sites on desktop and mobile, before and after each release step | Us | A terminal with Google Chrome | No. It opens public pages and clicks buttons; it never submits a form. |
 
 Then report the results. **Merging, `supabase db push`, the season SQL and any Site CMS save each wait for their own approval.**
 
@@ -72,6 +75,22 @@ cd <roboKidovathon, fi-2027/vfi-riga>               && npx vite-node <this folde
 - If the production versions are still vfi 13 and Riga 6, the output is identical to `../cms-update/out/`. This was tested with the export from the local copy.
 - If someone has saved since, the new `vfi.md` and `riga.md` replace the prepared ones and are reviewed again before anyone saves.
 - `apply.ts` stops with "Not decided" for a part that `actions.json` doesn't cover.
+
+## 4. Desktop and mobile check of the live sites
+
+```sh
+node verify-live.mjs <current|release|final> <out-dir outside the repo> [path to a puppeteer-core package.json]
+```
+
+| Stage | When | Checks |
+|---|---|---|
+| `current` | Before the release | vfi (EN, SV) and Riga (EN, LV) at 1280 px and 390 px: loads without script errors, no sideways scrolling, languages offered, vfi footer email; IBK, esk and vxo load. The rest is recorded as INFO. |
+| `release` | After #39 is deployed | Also: the events pages, `/cms/builtin` JSON, section order, every enquiry button's form tab, mentor forms |
+| `final` | After D2 | Also: Riga's content facts in English and Latvian, no Swedish words in Latvian mode, vfi's "season completed" hero |
+
+- It writes the screenshots and `verify-live.json` to `<out-dir>`, and exits with 1 when a check fails.
+- `VERIFY_VFI`, `VERIFY_RIGA` and `VERIFY_OTHERS=0` point it at a local server, for a rehearsal only.
+- Rehearsed with `final` against the release code (#39) on a local server with no database: 45/48. The 3 that can't pass locally are the `/cms/builtin` headers (the local server ignores `.htaccess`) and the saved footer email.
 
 ## Tested on a local copy, not on production
 

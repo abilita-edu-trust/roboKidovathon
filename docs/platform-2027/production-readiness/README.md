@@ -1,11 +1,22 @@
 # vfi and Riga 2027: production readiness (local, for approval)
 
-Prepared 22 December 2026; updated 23 December 2026. **Nothing here is live.**
+Prepared 22 December 2026; updated 23 and 26 December 2026. **Nothing here is live.**
 - The branches are pushed and open as **draft PRs** for review. Nothing is merged or deployed.
 - No production SQL has been run.
 - No production Site CMS content has been changed.
 
-**The release checklist** (every PR, dependencies, tests, pending content and organiser confirmations) is [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md).
+**The go-live checklist** is [GO-LIVE-CHECKLIST.md](GO-LIVE-CHECKLIST.md). It covers:
+- the merge order;
+- CI after retargeting;
+- database checks;
+- backups and rollback;
+- the CMS update;
+- the Latvian review;
+- media and results;
+- desktop and mobile verification;
+- what is mandatory and what is optional.
+
+**Production checks, 26 December 2026** (Supabase back, read-only): [production-checks/RESULTS-2026-12-26.md](production-checks/RESULTS-2026-12-26.md).
 
 Every result below comes from local worktrees, and the database is a local copy rebuilt from the SkillSkolan migrations.
 
@@ -131,6 +142,12 @@ The dates and "by INIAC" in the screenshots come from the rebuilt database, not 
 
 `apply.ts` runs the Admin Panel's own code on a copy of the saved content. `verify.ts` renders the result with the website's own code and checks it.
 
+**Production content, 26 December 2026.** Both sites had been saved since this package was prepared: vfi is now at version 45 and Riga at 10. The update was rerun on the production export, and **[out-production/vfi.md](cms-update/out-production/vfi.md) and [out-production/riga.md](cms-update/out-production/riga.md) replace the `out/` instructions**:
+- vfi: 59 field changes. Riga: 715.
+- `verify.ts`: 17/17.
+- Two vfi parts are left to the organisers, the menu links and the hero fact boxes, and so is a new Riga partner logo ([results](production-checks/RESULTS-2026-12-26.md) §3).
+- The table below describes the prepared run.
+
 | Site | Steps | Fields changed | What is kept on purpose |
 |---|---|---|---|
 | vfi (saved version 13) | Add season, Riga 2027 and opportunities. Reset parts of the header, hero, partner logos and footer. | 67 | **Hero:** the first fact box and the Winter Fest badge (organiser's choice). **Menu:** the Contact link `/ibk#contact`. **Footer:** audience, two programme links, organiser links, `contact@robokidovation.se` and the compliance line. **Programme sections:** all of them, exactly as saved. |
@@ -251,25 +268,32 @@ The reviewer fills in *Reviewed Latvian*. The *Where edited* column says where e
 | Final previews | **34/34** | none | none | none |
 | Enquiry RPC replay | **7/7** stored under the right city | none | none | none |
 
-## 10. Release checklist
+## 10. Go-live checklist
 
-The checklist is in one place: [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md). It covers:
-- PRs and their order;
-- tests;
-- pending content updates;
-- organiser confirmations;
-- approvals;
-- what is not in this release, including the known follow-ups and the security findings.
+The checklist is in one place: [GO-LIVE-CHECKLIST.md](GO-LIVE-CHECKLIST.md).
 
-The read-only checks to run once Supabase service is back are in [production-checks/](production-checks/).
+**Part A, mandatory for launch:**
+- merge order and dependencies;
+- CI after each stacked PR is retargeted;
+- production database checks;
+- backups and rollback;
+- the vfi and Riga Site CMS update;
+- the Latvian review;
+- media and results;
+- desktop and mobile verification;
+- go/no-go.
+
+**Part B, optional:** security upgrades, content when ready, known follow-ups.
+
+The read-only production checks are in [production-checks/](production-checks/), with the 26 December results.
 
 ## 11. Files
 
 | Path | Contents |
 |---|---|
-| `RELEASE-CHECKLIST.md` | The single release checklist |
-| `production-checks/` | Read-only production checks for when service is back: `rest-checks.mjs` (anon key, GET only), `readonly-checks.sql` (SQL Editor), `test-on-replay.mjs` and its result |
-| `cms-update/` | `actions.json`; `apply.ts`, `verify.ts` and `latvian-sheet.ts`; `out/` with the instructions, changes, updated content, checks and the Latvian sheet |
+| `GO-LIVE-CHECKLIST.md` | The single go-live checklist |
+| `production-checks/` | Read-only production checks: `rest-checks.mjs` (anon key, GET only), `readonly-checks.sql` (SQL Editor), `verify-live.mjs` (desktop and mobile check of the live sites), `test-on-replay.mjs` and its result. The 26 December results: `RESULTS-2026-12-26.md`, `rest-checks.2026-12-26.json`, `verify-live.current.2026-12-26.json`. |
+| `cms-update/` | `actions.json`; `apply.ts`, `verify.ts` and `latvian-sheet.ts`; `out/` with the instructions, changes, updated content, checks and the Latvian sheet (prepared from the local copy); `out-production/` with `vfi.md`, `riga.md` and `verify.json` from the production content of 26 December, **which the D2 update follows** |
 | `cms-demo/` | `demo.mjs`, 12 screenshots and `demo.json` (what each step showed) |
 | `previews/` | `preview.mjs`, screenshots and `checks.json` |
 | `tools/` | Rebuild the saved content (`cms_docs.mjs`), the Admin reference rows (`admin_rows.mjs`) and the enquiry RPC replay (`enquiry_rpc.mjs` with its payloads). They use `../step-1/db-test/chain.mjs`; run `npm install` in `../step-1/db-test` first. |

@@ -145,7 +145,7 @@ These go in SkillSkolan `src/lib/siteCms.ts` and the Site CMS editor. There is n
 
 ## 6. Facts to confirm before going live
 
-The current list, with the later additions, is in [../production-readiness/RELEASE-CHECKLIST.md](../production-readiness/RELEASE-CHECKLIST.md) §5.
+The current list, with the later additions, is in [../production-readiness/GO-LIVE-CHECKLIST.md](../production-readiness/GO-LIVE-CHECKLIST.md) A2.
 
 | # | Fact | Shown as |
 |---|---|---|

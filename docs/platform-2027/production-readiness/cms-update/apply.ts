@@ -22,7 +22,9 @@ const plan = JSON.parse(readFileSync(join(here, 'actions.json'), 'utf8')) as {
   options: { keepMedia: boolean; keepWording: boolean };
   sites: Record<string, Step[]>;
 };
-const cell = (v: string) => (v.length > 110 ? `${v.slice(0, 110)}…` : v).replace(/\|/g, '\\|').replace(/\n/g, ' ↵ ') || '*(empty)*';
+// A Markdown table cell: backslashes first, then the column separator, so neither can break the table.
+const cell = (v: string) =>
+  (v.length > 110 ? `${v.slice(0, 110)}…` : v).replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\n/g, ' ↵ ') || '*(empty)*';
 let problems = 0;
 
 for (const [site, steps] of Object.entries(plan.sites)) {
