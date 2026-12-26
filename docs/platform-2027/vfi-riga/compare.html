@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vfi and Riga: current vs updated</title>
+<meta name="claude:search" content="A side-by-side review of two school programme websites before and after an update, with full-page screenshots of the current and updated home and events pages on desktop and phone. Tabs switch between pages, a table lists automated interaction checks, and a section lists go-live steps and facts to confirm. A before-and-after comparison or design review board.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1520);--ink:light-dark(#0a1930,#e8edf5);--soft:light-dark(#4a5568,#a9b4c4);--line:light-dark(#d9e1ec,#283447);--band:light-dark(#0a1930,#0a1930);--blue:light-dark(#006aa7,#5fb4ea);--yel:#ffcd00;--ok:light-dark(#0b7a3b,#5fd08f);--bad:light-dark(#b42318,#ff8a80);--card:light-dark(#f4f7fb,#161f2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--band);color:#fff;padding:36px 0 28px}
+header h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0 0 10px;font-weight:800}
+header p{margin:0;max-width:760px;color:#d3dbe8}
+.figs{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:22px}
+.figs div{display:flex;flex-direction:column}
+.figs b{font-size:34px;line-height:1.1;color:var(--yel);font-weight:800}
+.figs span{font-size:14px;color:#c4cede}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+nav.tabs a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:6px}
+nav.tabs a[aria-current=page]{background:var(--band);color:#fff}
+nav.tabs a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+main{padding:28px 0 60px}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 8px}
+h3{font-size:19px;margin:22px 0 8px}
+.lead{color:var(--soft);max-width:820px;margin:0 0 18px}
+.lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;margin:0 0 22px}
+.lists section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px}
+.lists h4{margin:0 0 6px;font-size:16px}
+.lists ul{margin:0;padding-left:20px}.lists li{margin:3px 0}
+.add h4{color:var(--blue)}
+.toggle{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}
+.toggle button{font:inherit;font-weight:600;min-height:44px;padding:8px 16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;cursor:pointer}
+.toggle button[aria-pressed=true]{border-color:var(--band);background:var(--band);color:#fff}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.pair.m{grid-template-columns:repeat(2,minmax(0,390px));justify-content:center}
+.pair figure{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
+.pair figcaption{display:flex;justify-content:space-between;gap:8px;padding:10px 14px;font-weight:700;border-bottom:1px solid var(--line)}
+.pair figcaption small{font-weight:400;color:var(--soft)}
+.pair .new figcaption{background:var(--yel);color:#0a1930}.pair .new figcaption small{color:#0a1930}
+.pair img{display:block;width:100%;height:auto}
+.note{font-size:14px;color:var(--soft);margin:10px 0 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-size:14px;color:var(--soft);font-weight:600}
+td.r{font-weight:800;white-space:nowrap}td.r.ok{color:var(--ok)}td.r.no{color:var(--bad)}
+td small{color:var(--soft);display:block;overflow-wrap:anywhere}
+ol.steps{padding-left:22px}ol.steps li{margin:6px 0}
+.scroll{overflow-x:auto}
+@media(max-width:700px){.pair,.pair.m{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header><div class="wrap">
+<h1>vfi and Riga, ready for 2027 outreach</h1>
+<p>Local preview of the real app (branch fi-2027/vfi-riga), with the current version on the left and the updated one on the right. Nothing is pushed, merged or deployed. No SQL has been written or run, and no production Site CMS content has changed.</p>
+<div class="figs">
+<div><b>169</b><span>unit tests passed</span></div>
+<div><b>43 / 43</b><span>interaction checks passed</span></div>
+<div><b>3 + 3</b><span>completed Swedish finals and Riga 2027 events, shared by both sites</span></div>
+<div><b>0</b><span>production changes</span></div>
+</div>
+</div></header>
+<nav class="tabs" aria-label="Pages"><div class="wrap" id="tabs"></div></nav>
+<main><div class="wrap" id="view"></div></main>
+<script>
+{
+const CHECKS = [{"a": "Regional navigation", "w": "vfi header has Sweden (current) and Riga", "ok": true, "d": "[[\"sweden\",\"/\",\"page\"],[\"latvia\",\"/riga\",null]]"}, {"a": "Regional navigation", "w": "clicking Riga opens the Riga site", "ok": true, "d": "http://127.0.0.1:5302/riga"}, {"a": "Regional navigation", "w": "Riga header marks Riga as current", "ok": true, "d": "[[\"sweden\",null],[\"latvia\",\"page\"]]"}, {"a": "Regional navigation", "w": "clicking Sweden returns to vfi", "ok": true, "d": "http://127.0.0.1:5302/"}, {"a": "Regional navigation", "w": "/ibk: no region switch (IBK and Eskilstuna keep their own header)", "ok": true, "d": ""}, {"a": "Regional navigation", "w": "/esk: no region switch (IBK and Eskilstuna keep their own header)", "ok": true, "d": ""}, {"a": "Regional navigation", "w": "mobile menu has the region switch", "ok": true, "d": "[\"sweden\",\"latvia\"]"}, {"a": "Regional navigation", "w": "production links go to the other domain", "ok": true, "d": "covered by networkHref tests (network.test.ts)"}, {"a": "Event filters", "w": "vfi: all events", "ok": true, "d": "6 cards"}, {"a": "Event filters", "w": "vfi: upcoming shows only planned, under discussion and open", "ok": true, "d": "planned, discussion, open"}, {"a": "Event filters", "w": "vfi: completed shows the three Swedish finals", "ok": true, "d": "completed, completed, completed"}, {"a": "Event filters", "w": "vfi: region filters", "ok": true, "d": "Latvia 3, Sweden 3"}, {"a": "Registration routing", "w": "vfi: completed events show results, no registration buttons", "ok": true, "d": "See the Eskilstuna ideas | See the ideas and final votes | See the winners | See the ideas and final votes"}, {"a": "Event filters", "w": "Riga: all events", "ok": true, "d": "6 cards"}, {"a": "Event filters", "w": "Riga: upcoming shows only planned, under discussion and open", "ok": true, "d": "planned, discussion, open"}, {"a": "Event filters", "w": "Riga: completed shows the three Swedish finals", "ok": true, "d": "completed, completed, completed"}, {"a": "Event filters", "w": "Riga: region filters", "ok": true, "d": "Latvia 3, Sweden 3"}, {"a": "Registration routing", "w": "Riga: completed events show results, no registration buttons", "ok": true, "d": "See the Eskilstuna ideas | See the ideas and final votes | See the winners | See the ideas and final votes"}, {"a": "Swedish labelling", "w": "Riga events page labels every Swedish event \"Took place in Sweden\"", "ok": true, "d": "[true,true,true]"}, {"a": "Programme links", "w": "vfi: section anchors exist (season-2026, riga-2027, opportunities, journey-robokidovation, journey-innohack, choose-experience, teams-final-day)", "ok": true, "d": "all present"}, {"a": "Programme links", "w": "vfi: Find your path has Kid InnoHack and Young InnoHack", "ok": true, "d": "Kid InnoHackGrades 3–9 | Young InnoHackGymnasium, University and Professionals"}, {"a": "Programme links", "w": "Riga: section anchors exist (riga-2027, season-2026, opportunities, journey-robokidovation, journey-innohack, choose-experience, teams-final-day)", "ok": true, "d": "all present"}, {"a": "Programme links", "w": "Riga: Find your path has Kid InnoHack and Young InnoHack", "ok": true, "d": "Kid InnoHackGrades 3–9 | Young InnoHackGymnasium, University and Professionals"}, {"a": "Registration routing", "w": "Riga: Riga 2027 and opportunities buttons go to /riga/register?tab=…", "ok": true, "d": "Register your school → /riga/register?tab=competition | Talk to us as a university → /riga/register?tab=partner | Book a workshop or demo → /riga/register?tab=workshop | Register your school → /riga/register?tab=competit"}, {"a": "Registration routing", "w": "Riga: no button opens the vfi (Västerås) register page", "ok": true, "d": ""}, {"a": "Registration routing", "w": "vfi: the Riga 2027 section sends schools to Riga’s register page, not Västerås’s", "ok": true, "d": "Register your school → / | Talk to us as a university → /riga/register?tab=partner | Book a workshop or demo → /riga/register?tab=workshop | Register your school → /riga/register?tab=competition | Book a school workshop "}, {"a": "Registration routing", "w": "Riga register page opens (workshop tab), for Riga", "ok": true, "d": "ROBOT CURSOR: OFF RIGA FUTURE INNOVATORS 2027 Home RoboKidovation InnoHack Events Sweden 2026 Contact 🇸🇪 Sweden 🇱🇻 Riga LV EN REGISTER ← BACK TO OVERVIEW ⭐ "}, {"a": "Language switching", "w": "vfi: SV shows the new sections in Swedish", "ok": true, "d": ""}, {"a": "Language switching", "w": "vfi: only EN and SV offered", "ok": true, "d": ""}, {"a": "Language switching", "w": "vfi: back to English", "ok": true, "d": ""}, {"a": "Language switching", "w": "Riga: LV shows the new sections in Latvian", "ok": true, "d": ""}, {"a": "Language switching", "w": "Riga: no Swedish text in Latvian mode", "ok": true, "d": ""}, {"a": "Language switching", "w": "Riga: only EN and LV offered", "ok": true, "d": ""}, {"a": "Swedish labelling", "w": "Riga: Swedish venues appear only in the Swedish journey section", "ok": true, "d": "7 mentions, all inside #season-2026"}, {"a": "Shared media", "w": "Riga shows the highlights entered once on vfi (preview placeholders)", "ok": true, "d": "see riga-home-updated screenshots; highlights are read from the vfi Site CMS"}, {"a": "Mobile and desktop layout", "w": "vfi-home-updated-desktop.jpg: no sideways scrolling", "ok": true, "d": "overflow 0px"}, {"a": "Mobile and desktop layout", "w": "vfi-home-updated-mobile.jpg: no sideways scrolling", "ok": true, "d": "overflow 0px"}, {"a": "Mobile and desktop layout", "w": "vfi-events-updated-desktop.jpg: no sideways scrolling", "ok": true, "d": "overflow 0px"}, {"a": "Mobile and desktop layout", "w": "vfi-events-updated-mobile.jpg: no sideways scrolling", "ok": true, "d": "overflow 0px"}, {"a": "Mobile and desktop layout", "w": "riga-home-updated-desktop.jpg: no sideways scrolling", "ok": true, "d": "overflow 0px"}, {"a": "Mobile and desktop layout", "w": "riga-home-updated-mobile.jpg: no sideways scrolling", "ok": true, "d": "overflow 0px"}, {"a": "Mobile and desktop layout", "w": "riga-events-updated-desktop.jpg: no sideways scrolling", "ok": true, "d": "overflow 0px"}, {"a": "Mobile and desktop layout", "w": "riga-events-updated-mobile.jpg: no sideways scrolling", "ok": true, "d": "overflow 0px"}];
+const H = {"vfi-home-current-desktop.jpg": 9005, "vfi-home-current-mobile.jpg": 16222, "vfi-events-current-desktop.jpg": 4355, "vfi-events-current-mobile.jpg": 7411, "riga-home-current-desktop.jpg": 9379, "riga-home-current-mobile.jpg": 16492, "riga-events-current-desktop.jpg": 1454, "riga-events-current-mobile.jpg": 2562, "vfi-home-updated-desktop.jpg": 11471, "vfi-home-updated-mobile.jpg": 21779, "vfi-events-updated-desktop.jpg": 3199, "vfi-events-updated-mobile.jpg": 6801, "riga-home-updated-desktop.jpg": 12856, "riga-home-updated-mobile.jpg": 23620, "riga-events-updated-desktop.jpg": 2373, "riga-events-updated-mobile.jpg": 5179};
+const PAGES = [
+ {id:'vfi-home', tab:'VFI home', title:'vfi.iniac.se: home', lead:'VFI stays the reference site. Every earlier section is kept in its earlier order, and three new sections come straight after the hero.',
+  kept:['Hero with event cards and key facts (new text: the season is completed)','Partners, Meet us, and Find your path (RoboKidovation; Future InnoHack with Kid and Young InnoHack)','Programme boxes, winners, categories, teams and final day, and fees','Ideas and vote, jury, speakers, volunteer, Read the full details, and footer','English and Swedish'],
+  added:['The 2026 season: IES Eskilstuna (2 Dec), MISV Västerås (5 Dec) and the MDU Grand Finale (12 Dec), with results links and a Highlights gallery entered once in the Site CMS','Riga Future Innovators 2027: ISR, 6 February 2027 (planned); University Grand Finale (under discussion); school workshops (open). Buttons go to Riga\'s own register page.','Opportunities for schools, universities, sponsors, and industry and mentors','A Sweden / Riga region switch in the header and mobile menu','Menu button: "Book a workshop or demo"']},
+ {id:'vfi-events', tab:'VFI events', title:'vfi.iniac.se/events', lead:'The events page now shows past, current and upcoming events, with filters for when and where. Completed events show results instead of registration buttons.',
+  kept:['Västerås 2026 programme timeline','Participation fees (free)','Contact and footer'],
+  added:['Filters: All / Upcoming and open / Completed, and All / Sweden / Riga','Riga 2027 events first, each with its own registration link','The three completed Swedish finals, with results links and no registration buttons']},
+ {id:'riga-home', tab:'Riga home', title:'riga.iniac.se: home', lead:'Riga follows the same structure and programmes, with its own dates, venues, partners and registration. Swedish events appear only in the Swedish journey section, and every one is labelled as having taken place in Sweden.',
+  kept:['Register page, ideas and vote, Meet us, teams and final day, jury, speakers, volunteer and contact','English and Latvian','Riga\'s own city status: its forms and ideas are not closed by the Västerås deadlines'],
+  added:['Riga Future Innovators 2027 right after the hero','The same three programmes: RoboKidovation (6 Feb 2027, planned, ISR), Kid InnoHack (dates to be announced) and Young InnoHack (University Grand Finale under discussion)','Our Swedish journey 2026: the same events and highlights as vfi, read from vfi rather than copied, with "Took place in Sweden" on every card','Opportunities: schools, universities, sponsors, and industry and mentors','Riga\'s own partners only (INIAC, SkillSkolan, Blix). The IBK and ABF Västerås logos are removed.','Menu: Events, Sweden 2026, Contact, and the Register your school button']},
+ {id:'riga-events', tab:'Riga events', title:'riga.iniac.se/riga/events', lead:'The current version has no events page on Riga (it shows "Page not found"). The updated one has the same events page as vfi, with every Swedish event labelled.',
+  kept:['Riga header, contact and footer'],
+  added:['A new events page with the same filters and events as vfi','"🇸🇪 Took place in Sweden" on each completed Swedish event','Riga\'s own partners in the footer']},
+];
+const VIEWS = [...PAGES.map(p=>({id:p.id,tab:p.tab})),{id:'checks',tab:'Checks'},{id:'live',tab:'Going live'}];
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let mode = 'desktop';
+try { mode = localStorage.getItem('vr-mode') || 'desktop'; } catch (e) {}
+const tabs = document.getElementById('tabs'), view = document.getElementById('view');
+const fig = (p, v, label, cls) => {
+  const f = `${p.id}-${v}-${mode}.jpg`;
+  return `<figure class="${cls}"><figcaption>${label}<small>${mode} · ${(H[f]||0).toLocaleString('en')} px tall</small></figcaption><img src="previews/${f}" alt="${esc(p.title)}, ${label.toLowerCase()} version, ${mode}" loading="lazy"></figure>`;
+};
+const pageView = p => `<h2>${esc(p.title)}</h2><p class="lead">${esc(p.lead)}</p>
+ <div class="lists"><section><h4>Retained</h4><ul>${p.kept.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></section>
+ <section class="add"><h4>Added or changed</h4><ul>${p.added.map(k=>`<li>${esc(k)}</li>`).join('')}</ul></section></div>
+ <div class="toggle" role="group" aria-label="Screen size">${['desktop','mobile'].map(m=>`<button type="button" data-mode="${m}" aria-pressed="${m===mode}">${m==='desktop'?'Desktop · 1280 px':'Mobile · 390 px'}</button>`).join('')}</div>
+ <div class="pair ${mode==='mobile'?'m':''}">${fig(p,'current','Current','')}${fig(p,'updated','Updated','new')}</div>
+ <p class="note">The full page is shown, from header to footer. The updated screenshots include two PLACEHOLDER highlights, there only to show that highlights entered once on vfi also appear on Riga. No real media has been added.</p>`;
+const checksView = () => {
+  const areas = [...new Set(CHECKS.map(c=>c.a))];
+  return `<h2>${CHECKS.filter(c=>c.ok).length} of ${CHECKS.length} interaction checks passed</h2>
+  <p class="lead">These ran in Chrome on the updated app against a stub database: regional navigation, event filters, programme links, registration routing, language switching, Swedish labelling, and layout at 1280 and 390 px. Unit tests: 169 passed. The type check and production build also pass.</p>
+  ${areas.map(a=>`<h3>${esc(a)}</h3><table class="stack"><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody>${CHECKS.filter(c=>c.a===a).map(c=>`<tr><td>${esc(c.w)}${c.d?`<small>${esc(c.d)}</small>`:''}</td><td class="r ${c.ok?'ok':'no'}">${c.ok?'Pass':'Fail'}</td></tr>`).join('')}</tbody></table>`).join('')}`;
+};
+const liveView = () => `<h2>Going live needs separate approval</h2>
+ <p class="lead">The Supabase 402 recovery and the season closure (step 1) remain separate release requirements. This branch builds on step 1.</p>
+ <h3>What happens on deploy</h3>
+ <ol class="steps"><li>The three new sections appear without any CMS step. They are placed where the preview shows them: on vfi right after the hero, and on Riga with Riga 2027 after the hero.</li>
+ <li>Sections already saved in the Site CMS keep their saved text until they are edited: the hero, header and footer on both sites, and Find your path, the programme cards and teams on Riga. Riga\'s saved content still has Västerås dates ("5 December 2026", "MISV") and the earlier "12–13 February" plan.</li>
+ <li>Approved photos and video links go in once, in the vfi Site CMS (The 2026 season → Highlights). Riga shows them too.</li></ol>
+ <h3>Minimum Site CMS changes in the INIAC Admin Panel (identified, not made)</h3>
+ <ol class="steps"><li>Add names for the three new section types.</li><li>Add a built-in section that a saved document doesn't have yet. Today the new sections show but can't be edited or hidden.</li><li>Reset one section to its built-in content. This is the practical way to move Riga\'s programme sections to the Riga text; every save stays in the version history.</li><li>Reserve the page path "events".</li></ol>
+ <p class="note">No new CMS, no new table and no content SQL.</p>
+ <h3>Facts to confirm</h3>
+ <div class="scroll"><table class="stack"><thead><tr><th>Fact</th><th>Shown as</th></tr></thead><tbody>
+ ${[['RoboKidovation school-level event, International School of Riga, 6 February 2027','Planned'],['University Grand Finale in Riga (no university, date or venue named)','Under discussion'],['Kid InnoHack in Riga uses the Swedish format (kickoff, three online checkpoints, final, teams of four)','Dates to be announced'],['Riga partners: INIAC, SkillSkolan, Blix','Partner strip'],['Winners for 12 December are published in the Admin Panel','"See the winners" link'],['The new Latvian texts, reviewed by a native speaker','Riga in Latvian']].map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}
+ </tbody></table></div>
+ <p class="note">Full notes: docs/platform-2027/vfi-riga/README.md (roboKidovathon-platform, branch platform-2027-review).</p>`;
+const render = () => {
+  const id = (location.hash||'').slice(1);
+  const cur = VIEWS.find(v=>v.id===id) ? id : 'vfi-home';
+  tabs.innerHTML = VIEWS.map(v=>`<a href="#${v.id}" ${v.id===cur?'aria-current="page"':''}>${esc(v.tab)}</a>`).join('');
+  const p = PAGES.find(x=>x.id===cur);
+  view.innerHTML = p ? pageView(p) : cur==='checks' ? checksView() : liveView();
+};
+view.addEventListener('click', e => {
+  const b = e.target.closest('button[data-mode]'); if (!b) return;
+  mode = b.dataset.mode; try { localStorage.setItem('vr-mode', mode); } catch (er) {}
+  render();
+});
+addEventListener('hashchange', () => { render(); scrollTo(0, 0); });
+render();
+}
+</script>
+</body>
+</html>

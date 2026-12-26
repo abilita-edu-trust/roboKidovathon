@@ -1,0 +1,135 @@
+# test-on-replay.mjs, 2026-12-23 (local PGlite copy rebuilt from the migrations; never production)
+# main: SkillSkolan b4c1f75e · B1: fut-inno/close-completed-season 12b585d7 · websites: roboKidovathon fi-2027/vfi-riga 5d98abc
+
+PASS 402: rest-checks stops with exit code 2 (exit 2)
+PASS before: SQL Q1 runs read-only (20 rows)
+PASS before: SQL Q2 runs read-only (13 rows)
+PASS before: SQL Q3 runs read-only (1 rows)
+PASS before: SQL Q4 runs read-only (5 rows)
+PASS before: SQL Q5 runs read-only (0 rows)
+PASS before: SQL Q6 runs read-only (0 rows)
+       ok  Tables · Columns the release reads and writes: all present
+       ok  Site CMS (C2, D2) · public.fut_inno_save_site_content(text,json,integer,text): exists
+       ok  Site CMS (C2, D2) · public.fut_inno_restore_site_content(text,integer,integer): exists
+       ok  Enquiries (D1) · public.submit_fut_inno_registration(jsonb): exists; visitors (anon) may call it
+       ok  Enquiries (D1) · public.submit_fut_inno_partner(jsonb): exists; visitors (anon) may call it
+       ok  Enquiries (D1) · public.submit_vfi_volunteer(jsonb): exists; visitors (anon) may call it
+       ok  Season closure (B1) · public.submit_kid_idea(jsonb): exists; visitors (anon) may call it
+       ok  Season closure (B1) · public.vote_for_idea(uuid,text): exists; visitors (anon) may call it
+       ok  Season closure (B1) · public.fut_inno_public_ideas(): exists; visitors (anon) may call it
+       ok  Season closure (B1) · public.fut_inno_idea_is_public(public.idea_submissions): exists
+       ok  Results (D1) · public.fut_inno_hackathon_results(text,text): exists; visitors (anon) may call it
+       ok  Season closure (B1) · Migration anchor in submit_fut_inno_registration: anchor found
+       ok  Season closure (B1) · Migration anchor in submit_kid_idea: anchor found
+       ok  Season closure (B1) · Migration anchor in vote_for_idea: anchor found
+       ok  Season closure (B1) · Season-closure migration applied?: not applied (the sites treat this as open)
+       ok  Season closure (B1) · Pre-apply: every city with a site has launched (registrations_open): all true
+       ok  Site CMS (C2, D2) · vfi and Riga site addresses (the Site CMS reads /cms/builtin there): riga https://riga.iniac.se, vfi https://vfi.iniac.se
+       ok  Site CMS (C2, D2) · Saved content for vfi and Riga: riga v6, vfi v13
+       ok  Site CMS (C2, D2) · Editors can read earlier versions (to put one section back): fut_inno_site_versions_editor_read
+       ok  Privacy · What the public idea list returns: TABLE(id uuid, public_id text, track text, title text, problem text, solution text, image_url text, school_name text, country_slug text, city_slug text, votes_count integer, published_at timestamp with time zone)
+PASS before: every Q1 check ok
+PASS before: B1 reported as not applied
+PASS before: all three B1 anchors found
+PASS before: Q5 and Q6 empty (production = main)
+PASS before: Q2 lists the cities, closure columns null
+       PASS [Service] Database API: 200
+       PASS [Site CMS (C2, D2)] vfi address (the Site CMS reads /cms/builtin there): https://vfi.iniac.se
+       PASS [Site CMS (C2, D2)] riga address (the Site CMS reads /cms/builtin there): https://riga.iniac.se
+       PASS [Season closure (B1)] esk registers on sweden/eskilstuna: registrations_open (pre-apply check for B1): true
+       PASS [Season closure (B1)] ibk registers on sweden/vasteras: registrations_open (pre-apply check for B1): true
+       PASS [Season closure (B1)] riga registers on latvia/riga: registrations_open (pre-apply check for B1): true
+       PASS [Season closure (B1)] vfi registers on sweden/vasteras: registrations_open (pre-apply check for B1): true
+       PASS [Season closure (B1)] vxo registers on sweden/vaxjo: registrations_open (pre-apply check for B1): true
+       INFO [Other sites] ibk: Indisk Barnklubb (IBK) Västerås, https://indiskbarnklubb.se
+       INFO [Other sites] esk: Eskilstuna Future Innovators, https://esk.iniac.se
+       INFO [Other sites] vxo: YNG RoboHack Växjö, https://vxo.iniac.se
+       INFO [Registration settings] sweden/vasteras: active true, registrations_open true, programmes null
+       INFO [Registration settings] latvia/riga: active true, registrations_open true, programmes null
+       INFO [Season closure (B1)] Migration: not applied (expected until #107 is approved; the sites treat this as open)
+       PASS [Site CMS (C2, D2)] vfi saved content exported: version 13, 15 sections, saved 2026-12-23T08:02:14.805+00:00
+       INFO [Site CMS (C2, D2)] vfi D2 update: not applied yet
+       PASS [Site CMS (C2, D2)] riga saved content exported: version 6, 15 sections, saved 2026-12-23T08:02:13.925+00:00
+       INFO [Site CMS (C2, D2)] riga D2 update: not applied yet
+       INFO [Other sites] ibk saved content (compare after the release: must be unchanged): version 9, saved 2026-12-23T08:02:14.805+00:00
+       INFO [Other sites] esk saved content (compare after the release: must be unchanged): version 3, saved 2026-12-23T08:02:13.138+00:00
+       INFO [Other sites] vxo saved content (compare after the release: must be unchanged): version 3, saved 2026-12-23T08:02:13.138+00:00
+       PASS [Privacy] Public ideas: fields: 0 ideas; (none published)
+       PASS [Results (D1)] vasteras published results: none published (the winners link stays hidden)
+       PASS [Results (D1)] riga published results: none published (the winners link stays hidden)
+       INFO [Site CMS (C1)] https://vfi.iniac.se/cms/builtin/vfi.json: not published yet (HTTP 200, HTML): expected until #38 is merged and deployed
+       INFO [Site CMS (C1)] https://riga.iniac.se/cms/builtin/riga.json: not published yet (HTTP 200, HTML): expected until #38 is merged and deployed
+PASS before: rest-checks exit code 0 (exit 0)
+PASS before: B1 not applied; C1 not published
+PASS before: vfi.saved.json is the saved row (version 13)
+PASS before: riga.saved.json is the saved row (version 6)
+PASS after: SQL Q1 runs read-only (20 rows)
+PASS after: SQL Q2 runs read-only (13 rows)
+PASS after: SQL Q3 runs read-only (1 rows)
+PASS after: SQL Q4 runs read-only (5 rows)
+PASS after: SQL Q5 runs read-only (0 rows)
+PASS after: SQL Q6 runs read-only (1 rows)
+       ok  Tables · Columns the release reads and writes: all present
+       ok  Site CMS (C2, D2) · public.fut_inno_save_site_content(text,json,integer,text): exists
+       ok  Site CMS (C2, D2) · public.fut_inno_restore_site_content(text,integer,integer): exists
+       ok  Enquiries (D1) · public.submit_fut_inno_registration(jsonb): exists; visitors (anon) may call it
+       ok  Enquiries (D1) · public.submit_fut_inno_partner(jsonb): exists; visitors (anon) may call it
+       ok  Enquiries (D1) · public.submit_vfi_volunteer(jsonb): exists; visitors (anon) may call it
+       ok  Season closure (B1) · public.submit_kid_idea(jsonb): exists; visitors (anon) may call it
+       ok  Season closure (B1) · public.vote_for_idea(uuid,text): exists; visitors (anon) may call it
+       ok  Season closure (B1) · public.fut_inno_public_ideas(): exists; visitors (anon) may call it
+       ok  Season closure (B1) · public.fut_inno_idea_is_public(public.idea_submissions): exists
+       ok  Results (D1) · public.fut_inno_hackathon_results(text,text): exists; visitors (anon) may call it
+       ok  Season closure (B1) · Migration anchor in submit_fut_inno_registration: already patched
+       ok  Season closure (B1) · Migration anchor in submit_kid_idea: already patched
+       ok  Season closure (B1) · Migration anchor in vote_for_idea: already patched
+       ok  Season closure (B1) · Season-closure migration applied?: applied
+       ok  Season closure (B1) · Pre-apply: every city with a site has launched (registrations_open): all true
+       ok  Site CMS (C2, D2) · vfi and Riga site addresses (the Site CMS reads /cms/builtin there): riga https://riga.iniac.se, vfi https://vfi.iniac.se
+       ok  Site CMS (C2, D2) · Saved content for vfi and Riga: riga v6, vfi v13
+       ok  Site CMS (C2, D2) · Editors can read earlier versions (to put one section back): fut_inno_site_versions_editor_read
+       ok  Privacy · What the public idea list returns: TABLE(id uuid, public_id text, track text, title text, problem text, solution text, image_url text, school_name text, country_slug text, city_slug text, votes_count integer, published_at timestamp with time zone, voting_open boolean)
+PASS after: every Q1 check ok
+PASS after: B1 reported as applied
+PASS after: all three B1 anchors already patched
+PASS after: Q6 lists the B1 migration (not on main yet)
+PASS after: Q2 shows the closure settings
+       PASS [Service] Database API: 200
+       PASS [Site CMS (C2, D2)] vfi address (the Site CMS reads /cms/builtin there): https://vfi.iniac.se
+       PASS [Site CMS (C2, D2)] riga address (the Site CMS reads /cms/builtin there): https://riga.iniac.se
+       PASS [Season closure (B1)] esk registers on sweden/eskilstuna: registrations_open (pre-apply check for B1): true
+       PASS [Season closure (B1)] ibk registers on sweden/vasteras: registrations_open (pre-apply check for B1): true
+       PASS [Season closure (B1)] riga registers on latvia/riga: registrations_open (pre-apply check for B1): true
+       PASS [Season closure (B1)] vfi registers on sweden/vasteras: registrations_open (pre-apply check for B1): true
+       PASS [Season closure (B1)] vxo registers on sweden/vaxjo: registrations_open (pre-apply check for B1): true
+       INFO [Other sites] ibk: Indisk Barnklubb (IBK) Västerås, https://indiskbarnklubb.se
+       INFO [Other sites] esk: Eskilstuna Future Innovators, https://esk.iniac.se
+       INFO [Other sites] vxo: YNG RoboHack Växjö, https://vxo.iniac.se
+       INFO [Registration settings] sweden/vasteras: active true, registrations_open true, programmes null
+       INFO [Registration settings] latvia/riga: active true, registrations_open true, programmes null
+       INFO [Season closure (B1)] Migration: applied
+       INFO [Season closure (B1)] riga settings: idea_voting_open true, closed forms []
+       INFO [Season closure (B1)] vasteras settings: idea_voting_open true, closed forms []
+       INFO [Season closure (B1)] fut_inno_city_status(sweden, vasteras): {"closed_forms":[],"idea_voting_open":true,"registrations_open":true}
+       PASS [Site CMS (C2, D2)] vfi saved content exported: version 13, 15 sections, saved 2026-12-23T08:02:20.088+00:00
+       INFO [Site CMS (C2, D2)] vfi D2 update: not applied yet
+       PASS [Site CMS (C2, D2)] riga saved content exported: version 6, 15 sections, saved 2026-12-23T08:02:19.208+00:00
+       INFO [Site CMS (C2, D2)] riga D2 update: not applied yet
+       INFO [Other sites] ibk saved content (compare after the release: must be unchanged): version 9, saved 2026-12-23T08:02:20.088+00:00
+       INFO [Other sites] esk saved content (compare after the release: must be unchanged): version 3, saved 2026-12-23T08:02:18.421+00:00
+       INFO [Other sites] vxo saved content (compare after the release: must be unchanged): version 3, saved 2026-12-23T08:02:18.421+00:00
+       PASS [Privacy] Public ideas: fields: 0 ideas; (none published)
+       PASS [Results (D1)] vasteras published results: none published (the winners link stays hidden)
+       PASS [Results (D1)] riga published results: none published (the winners link stays hidden)
+       PASS [Site CMS (C1)] https://vfi.iniac.se/cms/builtin/vfi.json: 18 built-in sections; readable from the Admin Panel
+       PASS [Site CMS (C1)] https://riga.iniac.se/cms/builtin/riga.json: 16 built-in sections; readable from the Admin Panel
+PASS after: rest-checks exit code 0 (exit 0)
+PASS after: B1 applied; C1 published for both sites
+
+ALL PASS
+
+# Export → cms-update/apply.ts → cms-update/verify.ts (the 'before' export)
+vfi: 67 field changes; log: Header (menu): reset to built-in content (3 of 4 par
+riga: 710 field changes; log: Header (menu): reset to built-in content; Hero (to
+vfi.updated.json, vfi.changes.json, riga.updated.json, riga.changes.json: identical to cms-update/out
+17/17 checks passed

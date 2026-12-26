@@ -1,0 +1,491 @@
+[
+ {
+  "step": "header",
+  "changes": [
+   {
+    "path": "registerLabel.en",
+    "field": "Register button · EN",
+    "before": "Register",
+    "after": "BOOK A WORKSHOP OR DEMO",
+    "media": false
+   },
+   {
+    "path": "registerLabel.sv",
+    "field": "Register button · SV",
+    "before": "Anmäl dig",
+    "after": "BOKA WORKSHOP ELLER DEMO",
+    "media": false
+   },
+   {
+    "path": "registerShort.en",
+    "field": "Register button (short) · EN",
+    "before": "Register",
+    "after": "BOOK",
+    "media": false
+   },
+   {
+    "path": "registerShort.sv",
+    "field": "Register button (short) · SV",
+    "before": "Anmäl dig",
+    "after": "BOKA",
+    "media": false
+   },
+   {
+    "path": "season.en",
+    "field": "Line under the menu (phone) · EN",
+    "before": "Västerås, Sweden · Autumn 2026 Season",
+    "after": "Sweden · 2026 season completed · Riga 2027 next",
+    "media": false
+   },
+   {
+    "path": "season.sv",
+    "field": "Line under the menu (phone) · SV",
+    "before": "Västerås, Sverige · Höstterminen 2026",
+    "after": "Sverige · säsongen 2026 genomförd · Riga 2027 härnäst",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "hero",
+  "changes": [
+   {
+    "path": "badge.en",
+    "field": "Badge · EN",
+    "before": "Västerås, Sweden · December 2026",
+    "after": "FUTURE INNOVATORS · SWEDEN 2026 · SEASON COMPLETED",
+    "media": false
+   },
+   {
+    "path": "badge.sv",
+    "field": "Badge · SV",
+    "before": "Västerås, Sverige · december 2026",
+    "after": "FUTURE INNOVATORS · SVERIGE 2026 · SÄSONGEN GENOMFÖRD",
+    "media": false
+   },
+   {
+    "path": "intro.en",
+    "field": "Intro · EN",
+    "before": "Robotics and an ideas hackathon for young people in Västerås, with finals in December.",
+    "after": "Three finals in Sweden in 2026: robotics in Eskilstuna and Västerås, and the Future InnoHack Grand Finale. Next: Riga, Latvia, in 2027.",
+    "media": false
+   },
+   {
+    "path": "intro.sv",
+    "field": "Intro · SV",
+    "before": "Robotik och ett idéhackathon för unga i Västerås, med finaler i december.",
+    "after": "Tre finaler i Sverige 2026: robotik i Eskilstuna och Västerås, och Future InnoHacks stora final. Nästa: Riga i Lettland, 2027.",
+    "media": false
+   },
+   {
+    "path": "events[0].date.en",
+    "field": "Event cards 1 (RoboKidovation · Eskilstuna) › Date · EN",
+    "before": "5 December",
+    "after": "2 DECEMBER 2026",
+    "media": false
+   },
+   {
+    "path": "events[0].date.sv",
+    "field": "Event cards 1 (RoboKidovation · Eskilstuna) › Date · SV",
+    "before": "5 december",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "events[0].title.en",
+    "field": "Event cards 1 (RoboKidovation · Eskilstuna) › Title · EN",
+    "before": "RoboKidovation",
+    "after": "RoboKidovation · Eskilstuna",
+    "media": false
+   },
+   {
+    "path": "events[0].kind.en",
+    "field": "Event cards 1 (RoboKidovation · Eskilstuna) › Event type · EN",
+    "before": "Robotics Competition",
+    "after": "COMPLETED · IES ESKILSTUNA",
+    "media": false
+   },
+   {
+    "path": "events[0].kind.sv",
+    "field": "Event cards 1 (RoboKidovation · Eskilstuna) › Event type · SV",
+    "before": "Robottävling",
+    "after": "GENOMFÖRT · IES ESKILSTUNA",
+    "media": false
+   },
+   {
+    "path": "events[0].audience.en",
+    "field": "Event cards 1 (RoboKidovation · Eskilstuna) › Audience · EN",
+    "before": "Grades 3–9",
+    "after": "See all events",
+    "media": false
+   },
+   {
+    "path": "events[0].audience.sv",
+    "field": "Event cards 1 (RoboKidovation · Eskilstuna) › Audience · SV",
+    "before": "Årskurs 3–9",
+    "after": "Se alla evenemang",
+    "media": false
+   },
+   {
+    "path": "events[0].href",
+    "field": "Event cards 1 (RoboKidovation · Eskilstuna) › Link",
+    "before": "/register?tab=competition",
+    "after": "/events",
+    "media": false
+   },
+   {
+    "path": "events[1].date.en",
+    "field": "Event cards 2 (RoboKidovation · Västerås) › Date · EN",
+    "before": "11–12 DECEMBER",
+    "after": "5 DECEMBER 2026",
+    "media": false
+   },
+   {
+    "path": "events[1].title.en",
+    "field": "Event cards 2 (RoboKidovation · Västerås) › Title · EN",
+    "before": "Young Future InnoHack",
+    "after": "RoboKidovation · Västerås",
+    "media": false
+   },
+   {
+    "path": "events[1].kind.en",
+    "field": "Event cards 2 (RoboKidovation · Västerås) › Event type · EN",
+    "before": "Innovation Hackathon",
+    "after": "COMPLETED · MISV",
+    "media": false
+   },
+   {
+    "path": "events[1].kind.sv",
+    "field": "Event cards 2 (RoboKidovation · Västerås) › Event type · SV",
+    "before": "Innovationshackathon",
+    "after": "GENOMFÖRT · MISV",
+    "media": false
+   },
+   {
+    "path": "events[1].audience.en",
+    "field": "Event cards 2 (RoboKidovation · Västerås) › Audience · EN",
+    "before": "Students and young innovators",
+    "after": "See the ideas and final votes",
+    "media": false
+   },
+   {
+    "path": "events[1].audience.sv",
+    "field": "Event cards 2 (RoboKidovation · Västerås) › Audience · SV",
+    "before": "Elever och unga innovatörer",
+    "after": "Se idéerna och slutrösterna",
+    "media": false
+   },
+   {
+    "path": "events[1].href",
+    "field": "Event cards 2 (RoboKidovation · Västerås) › Link",
+    "before": "/register?tab=hackathon",
+    "after": "/ideas",
+    "media": false
+   },
+   {
+    "path": "events[2].date.en",
+    "field": "Event cards 3 (Future InnoHack Grand Finale) › Date · EN",
+    "before": "—",
+    "after": "12 DECEMBER 2026",
+    "media": false
+   },
+   {
+    "path": "events[2].date.sv",
+    "field": "Event cards 3 (Future InnoHack Grand Finale) › Date · SV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "events[2].title.en",
+    "field": "Event cards 3 (Future InnoHack Grand Finale) › Title · EN",
+    "before": "—",
+    "after": "Future InnoHack Grand Finale",
+    "media": false
+   },
+   {
+    "path": "events[2].title.sv",
+    "field": "Event cards 3 (Future InnoHack Grand Finale) › Title · SV",
+    "before": "—",
+    "after": "Future InnoHack, stora finalen",
+    "media": false
+   },
+   {
+    "path": "events[2].kind.en",
+    "field": "Event cards 3 (Future InnoHack Grand Finale) › Event type · EN",
+    "before": "—",
+    "after": "COMPLETED · MÄLARDALEN UNIVERSITY",
+    "media": false
+   },
+   {
+    "path": "events[2].kind.sv",
+    "field": "Event cards 3 (Future InnoHack Grand Finale) › Event type · SV",
+    "before": "—",
+    "after": "GENOMFÖRT · MÄLARDALENS UNIVERSITET",
+    "media": false
+   },
+   {
+    "path": "events[2].audience.en",
+    "field": "Event cards 3 (Future InnoHack Grand Finale) › Audience · EN",
+    "before": "—",
+    "after": "See the 2026 season",
+    "media": false
+   },
+   {
+    "path": "events[2].audience.sv",
+    "field": "Event cards 3 (Future InnoHack Grand Finale) › Audience · SV",
+    "before": "—",
+    "after": "Se säsongen 2026",
+    "media": false
+   },
+   {
+    "path": "events[2].href",
+    "field": "Event cards 3 (Future InnoHack Grand Finale) › Link",
+    "before": "—",
+    "after": "/#season-2026",
+    "media": false
+   },
+   {
+    "path": "events[3].date.en",
+    "field": "Event cards 4 (Riga Future Innovators) › Date · EN",
+    "before": "—",
+    "after": "6 FEBRUARY 2027",
+    "media": false
+   },
+   {
+    "path": "events[3].date.sv",
+    "field": "Event cards 4 (Riga Future Innovators) › Date · SV",
+    "before": "—",
+    "after": "6 FEBRUARI 2027",
+    "media": false
+   },
+   {
+    "path": "events[3].title.en",
+    "field": "Event cards 4 (Riga Future Innovators) › Title · EN",
+    "before": "—",
+    "after": "Riga Future Innovators",
+    "media": false
+   },
+   {
+    "path": "events[3].title.sv",
+    "field": "Event cards 4 (Riga Future Innovators) › Title · SV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "events[3].kind.en",
+    "field": "Event cards 4 (Riga Future Innovators) › Event type · EN",
+    "before": "—",
+    "after": "PLANNED · INTERNATIONAL SCHOOL OF RIGA",
+    "media": false
+   },
+   {
+    "path": "events[3].kind.sv",
+    "field": "Event cards 4 (Riga Future Innovators) › Event type · SV",
+    "before": "—",
+    "after": "PLANERAT · INTERNATIONAL SCHOOL OF RIGA",
+    "media": false
+   },
+   {
+    "path": "events[3].audience.en",
+    "field": "Event cards 4 (Riga Future Innovators) › Audience · EN",
+    "before": "—",
+    "after": "Riga, Latvia",
+    "media": false
+   },
+   {
+    "path": "events[3].audience.sv",
+    "field": "Event cards 4 (Riga Future Innovators) › Audience · SV",
+    "before": "—",
+    "after": "Riga, Lettland",
+    "media": false
+   },
+   {
+    "path": "events[3].href",
+    "field": "Event cards 4 (Riga Future Innovators) › Link",
+    "before": "—",
+    "after": "/riga",
+    "media": false
+   },
+   {
+    "path": "primary.label.en",
+    "field": "Main button › Label · EN",
+    "before": "Explore Events & Register",
+    "after": "See the 2026 season",
+    "media": false
+   },
+   {
+    "path": "primary.label.sv",
+    "field": "Main button › Label · SV",
+    "before": "Utforska evenemang och registrera dig",
+    "after": "Se säsongen 2026",
+    "media": false
+   },
+   {
+    "path": "primary.href",
+    "field": "Main button › Link",
+    "before": "/events",
+    "after": "/#season-2026",
+    "media": false
+   },
+   {
+    "path": "facts[1].label.en",
+    "field": "Fact boxes 2 (PROGRAMME) › Label · EN",
+    "before": "PRIZE POOL",
+    "after": "PROGRAMME",
+    "media": false
+   },
+   {
+    "path": "facts[1].value.en",
+    "field": "Fact boxes 2 (PROGRAMME) › Value · EN",
+    "before": "SEK 3,000",
+    "after": "20H STEM",
+    "media": false
+   },
+   {
+    "path": "facts[2].label.en",
+    "field": "Fact boxes 3 (LGR22) › Label · EN",
+    "before": "PROGRAMME",
+    "after": "LGR22",
+    "media": false
+   },
+   {
+    "path": "facts[2].value.en",
+    "field": "Fact boxes 3 (LGR22) › Value · EN",
+    "before": "20H STEM",
+    "after": "CURRICULUM FIT",
+    "media": false
+   },
+   {
+    "path": "facts[3].label.en",
+    "field": "Fact boxes 4 (ARENA) › Label · EN",
+    "before": "LGR22",
+    "after": "ARENA",
+    "media": false
+   },
+   {
+    "path": "facts[3].value.en",
+    "field": "Fact boxes 4 (ARENA) › Value · EN",
+    "before": "CURRICULUM FIT",
+    "after": "244 × 122 CM",
+    "media": false
+   },
+   {
+    "path": "facts[4].label.en",
+    "field": "Fact boxes 5 (2026 FINALS · SWEDEN) › Label · EN",
+    "before": "ARENA",
+    "after": "2026 FINALS · SWEDEN",
+    "media": false
+   },
+   {
+    "path": "facts[4].value.en",
+    "field": "Fact boxes 5 (2026 FINALS · SWEDEN) › Value · EN",
+    "before": "244 × 122 CM",
+    "after": "2, 5 & 12 DECEMBER",
+    "media": false
+   },
+   {
+    "path": "facts[5].label.en",
+    "field": "Fact boxes 6 (NEXT · RIGA (PLANNED)) › Label · EN",
+    "before": "FINAL DATE",
+    "after": "NEXT · RIGA (PLANNED)",
+    "media": false
+   },
+   {
+    "path": "facts[5].value.en",
+    "field": "Fact boxes 6 (NEXT · RIGA (PLANNED)) › Value · EN",
+    "before": "5 DECEMBER 2026",
+    "after": "6 FEBRUARY 2027",
+    "media": false
+   },
+   {
+    "path": "secondary.label.en",
+    "field": "Second button › Label · EN",
+    "before": "—",
+    "after": "RIGA 2027",
+    "media": false
+   },
+   {
+    "path": "secondary.label.sv",
+    "field": "Second button › Label · SV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "secondary.href",
+    "field": "Second button › Link",
+    "before": "—",
+    "after": "/#riga-2027",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "partners",
+  "changes": [
+   {
+    "path": "logos[2].role.en",
+    "field": "Logos 3 (SkillSkolan) › Role · EN",
+    "before": "Education Delivery Partner",
+    "after": "Education & Technology Partner",
+    "media": false
+   },
+   {
+    "path": "logos[3].role.en",
+    "field": "Logos 4 (Blix) › Role · EN",
+    "before": "Technology & Kit Partner",
+    "after": "Robotics-Kit Partner",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "footer",
+  "changes": [
+   {
+    "path": "description.en",
+    "field": "Description · EN",
+    "before": "Robotics and innovation for young people in Västerås. Hosted by Indisk BarnKlubb (IBK) Västerås, INIAC and SkillSkolan, with Blix as technology and kit partner.",
+    "after": "Hands-on STEM programme and robotics competition for schools, associations and independent teams. Hosted by Indisk BarnKlubb (IBK) Västerås and INIAC, with SkillSkolan as education and technology partner and Blix as robotics-kit partner.",
+    "media": false
+   },
+   {
+    "path": "description.sv",
+    "field": "Description · SV",
+    "before": "Robotik och innovation för unga i Västerås. Värdar är Indisk BarnKlubb (IBK) Västerås, INIAC och SkillSkolan, med Blix som teknik- och kitpartner.",
+    "after": "Ett praktiskt STEM-program och en robotiktävling för skolor, föreningar och fristående lag. Arrangeras av Indisk BarnKlubb (IBK) Västerås och INIAC, med SkillSkolan som utbildnings- och teknikpartner och Blix som partner för robotbyggsatser.",
+    "media": false
+   },
+   {
+    "path": "registerText.en",
+    "field": "Register text · EN",
+    "before": "RoboKidovation final: 5 December 2026 (school qualifiers 12–25 November). Future InnoHack final: 12 December 2026.",
+    "after": "The 2026 season in Sweden is completed. Schools can book a robotics workshop or demo now; universities, sponsors and companies can get in touch about 2027.",
+    "media": false
+   },
+   {
+    "path": "registerText.sv",
+    "field": "Register text · SV",
+    "before": "RoboKidovation-final: 5 december 2026 (skolkval 12–25 november). Future InnoHack-final: 12 december 2026.",
+    "after": "Säsongen 2026 i Sverige är genomförd. Skolor kan boka en robotworkshop eller demo nu; universitet, sponsorer och företag kan höra av sig om 2027.",
+    "media": false
+   },
+   {
+    "path": "register.label.en",
+    "field": "Register › Label · EN",
+    "before": "Register",
+    "after": "BOOK A WORKSHOP OR DEMO",
+    "media": false
+   },
+   {
+    "path": "register.label.sv",
+    "field": "Register › Label · SV",
+    "before": "Anmäl dig",
+    "after": "BOKA WORKSHOP ELLER DEMO",
+    "media": false
+   }
+  ]
+ }
+]
