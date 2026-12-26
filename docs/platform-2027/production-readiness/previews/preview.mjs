@@ -68,9 +68,21 @@ const browser = await puppeteer.launch({
 });
 
 // Each page gets its own browser context, so a language chosen on one page (kept in localStorage) doesn't carry over.
-async function open(state, path, viewport = DESKTOP) {
+// quiet: for the button checks only. The voting popup (VotePrompt, after 6 s, once per visit) is marked as already
+// seen, and smooth scrolling is off, so a click lands on the button that was scrolled to and not on whatever passes under
+// the pointer while the page is still scrolling. The screenshots keep both.
+async function open(state, path, viewport = DESKTOP, quiet = false) {
   const context = await browser.createBrowserContext();
   const p = await context.newPage();
+  if (quiet)
+    await p.evaluateOnNewDocument(() => {
+      try { sessionStorage.setItem('vote_prompt_shown', '1'); } catch { /* storage blocked */ }
+      document.addEventListener('DOMContentLoaded', () => {
+        const st = document.createElement('style');
+        st.textContent = '*, html { scroll-behavior: auto !important; }';
+        document.head.appendChild(st);
+      });
+    });
   p.on('close', () => context.close().catch(() => {}));
   await p.setViewport(viewport);
   await p.setRequestInterception(true);
@@ -143,8 +155,17 @@ const outside = async (p, id) => {
 // Riga before and after the Site CMS update (release code)
 for (const state of ['release', 'final']) {
   for (const lang of ['en', 'lv']) {
-    const p = await open(state, '/riga');
-    if (lang === 'lv') { await p.click('button[aria-label="Mainīt valodu uz latviešu"]'); await new Promise((res) => setTimeout(res, 1500)); }
+    const p = await open(state, '/riga', DESKTOP, true);
+    if (lang === 'lv') {
+      // Click LV until the page shows Latvian (a click while the header is still animating can be lost).
+      const LV = 'button[aria-label="Mainīt valodu uz latviešu"]';
+      for (let k = 0; k < 3; k++) {
+        await p.click(LV);
+        const on = await p.waitForFunction((sel) => document.querySelector(sel)?.className.includes('bg-[#006AA7]'), { timeout: 3000 }, LV).then(() => true, () => false);
+        if (on) break;
+      }
+      await new Promise((res) => setTimeout(res, 1500));
+    }
     await reveal(p);
     await new Promise((res) => setTimeout(res, 600));
     const rest = await outside(p, 'season-2026');
@@ -194,16 +215,17 @@ for (const [site, path, selector, prefix] of [
   ['vfi', '/', '#riga-2027 a, #riga-2027 button', '/riga'],
   ['Riga', '/riga', '#opportunities a, #opportunities button, #riga-2027 a, #riga-2027 button', '/riga/register?tab='],
 ]) {
-  const p0 = await open('final', path);
+  const p0 = await open('final', path, DESKTOP, true);
   await reveal(p0);
   const labels = await p0.$$eval(selector, (bs) => bs.map((b) => b.textContent.trim()));
   await p0.close();
   const res = [];
   for (const [i, label] of labels.entries()) {
-    const p = await open('final', path);
+    const p = await open('final', path, DESKTOP, true);
     await reveal(p);
     const els = await p.$$(selector);
     await els[i].evaluate((e) => e.scrollIntoView({ block: 'center' }));
+    await new Promise((res2) => setTimeout(res2, 300));
     await els[i].click();
     await new Promise((res2) => setTimeout(res2, 900));
     const u = new URL(p.url());
@@ -238,6 +260,30 @@ for (const [site, path, want, not] of [
 }
 
 for (const s of shots.filter((x) => x.state === 'final')) check('Layout', `${s.file}: no sideways scrolling`, s.overflow <= 0, `overflow ${s.overflow}px`);
+
+// The desktop header: the menu, region switch, language switch and register button all on screen (none cut off at the
+// right edge), in both languages, from 1280 px (where the full menu starts) to 1920 px.
+for (const [site, path, second] of [['vfi', '/', 'sv'], ['Riga', '/riga', 'lv']]) {
+  for (const lang of ['en', second]) {
+    const cut = [];
+    for (const width of [1280, 1366, 1440, 1536, 1600, 1800, 1920]) {
+      const p = await open('final', path, { width, height: 900 }, true);
+      if (lang !== 'en') {
+        await p.evaluate((l) => localStorage.setItem('app_language', l), lang);
+        await p.reload({ waitUntil: 'networkidle0' });
+        await new Promise((res) => setTimeout(res, 800));
+      }
+      const off = await p.evaluate(() =>
+        [...document.querySelectorAll('header a, header button')]
+          .filter((e) => e.offsetParent !== null && e.getBoundingClientRect().width > 0 && e.getBoundingClientRect().right > window.innerWidth + 0.5)
+          .map((e) => (e.getAttribute('aria-label') || e.textContent).trim().replace(/\s+/g, ' ').slice(0, 30)),
+      );
+      if (off.length) cut.push(`${width}px: ${off.join(' | ')}`);
+      await p.close();
+    }
+    check('Layout', `${site} (${lang}): desktop header fits from 1280 to 1920 px, nothing cut off`, cut.length === 0, cut.join('; ') || 'fits');
+  }
+}
 
 await browser.close();
 writeFileSync(join(out, 'checks.json'), JSON.stringify({ shots, checks }, null, 2));

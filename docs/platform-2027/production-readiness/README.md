@@ -18,6 +18,13 @@ Prepared 22 December 2026; updated 23 and 26 December 2026. **Nothing here is li
 
 **Production checks, 26 December 2026** (Supabase back, read-only): [production-checks/RESULTS-2026-12-26.md](production-checks/RESULTS-2026-12-26.md).
 
+**Controlled release, 26 December 2026.** The organisers' decisions of that day are in the go-live checklist (A2). For the release:
+- [SUPABASE-OWNER-ACTIONS.md](SUPABASE-OWNER-ACTIONS.md): the exact Q1–Q6 queries, with dashboard steps and expected results; the GitHub integration check; the `mcp` function check; backups.
+- [SEASON-CLOSURE-LIST.md](SEASON-CLOSURE-LIST.md): what the season SQL closes and what stays open, per city, for final approval.
+- [cms-update/out-production/](cms-update/out-production/): the revised Site CMS update, which keeps production edits:
+  - every change categorised ([changes-review.md](cms-update/out-production/changes-review.md));
+  - the Latvian review workbook ([latvian-review.xlsx](cms-update/out-production/latvian-review.xlsx)).
+
 Every result below comes from local worktrees, and the database is a local copy rebuilt from the SkillSkolan migrations.
 
 The VFI and Riga direction was accepted on 22 December 2026 ([../vfi-riga/README.md](../vfi-riga/README.md)). This page covers what is needed to release it:
@@ -142,11 +149,17 @@ The dates and "by INIAC" in the screenshots come from the rebuilt database, not 
 
 `apply.ts` runs the Admin Panel's own code on a copy of the saved content. `verify.ts` renders the result with the website's own code and checks it.
 
-**Production content, 26 December 2026.** Both sites had been saved since this package was prepared: vfi is now at version 45 and Riga at 10. The update was rerun on the production export, and **[out-production/vfi.md](cms-update/out-production/vfi.md) and [out-production/riga.md](cms-update/out-production/riga.md) replace the `out/` instructions**:
-- vfi: 59 field changes. Riga: 715.
-- `verify.ts`: 17/17.
-- Two vfi parts are left to the organisers, the menu links and the hero fact boxes, and so is a new Riga partner logo ([results](production-checks/RESULTS-2026-12-26.md) §3).
-- The table below describes the prepared run.
+**Production content, 26 December 2026.** Both sites had been saved since this package was prepared: vfi is now at version 45 and Riga at 10.
+- **First rerun** of the prepared plan on the production export: 59 vfi and 715 Riga field changes.
+  - Riga's 715 were mostly in *Audience Journeys* (542), not in the new sections.
+  - Resetting them would have replaced the editors' Young Future InnoHack programme, including their Latvian.
+- **Revised plan** (organiser decisions of 26 December): `actions.json` now edits single fields where editors changed a part, instead of resetting it.
+  - Each edit names production's current value, and `apply.ts` refuses it if that value has changed ("Not decided").
+  - **vfi: 58 field changes. Riga: 82.** Each site also gets the three added sections.
+  - `verify.ts`: **21/21**.
+- **[out-production/](cms-update/out-production/) replaces the `out/` instructions.** It holds `vfi.md`, `riga.md`, `verify.json`, every change categorised in `changes-review.md`/`.csv`, and the Latvian workbook.
+- `classify.mjs` makes the categories: navigation and configuration, translations, customised content replaced, outdated information corrected, new content.
+- The table below describes the prepared run on the local copy (`out/`).
 
 | Site | Steps | Fields changed | What is kept on purpose |
 |---|---|---|---|
@@ -233,27 +246,32 @@ Riga's links on vfi (the Riga 2027 section and Riga's events) open Riga's forms 
 | release | New code (D1), saved content not yet updated | `*-release-desktop.jpg` |
 | final | New code with the Site CMS update (D2), plus three labelled PLACEHOLDER media items on vfi: two approved, one not | `*-final-desktop.jpg`, `*-final-mobile.jpg` |
 
-**34/34 checks pass** ([previews/checks.json](previews/checks.json)):
+**Rerun on 26 December with the real production content (vfi 45, Riga 10) and the revised update: 38/38 checks pass** ([previews/checks.json](previews/checks.json)). The screenshots in [previews/](previews/) are from that run. It also found the header problem fixed in #39 (f00c4ee): see the go-live checklist, A9. The checks:
 - Riga EN and LV: no Swedish venues, partners, dates, prices or curriculum outside the Swedish journey; no "12–13 February"; 6 February 2027 at ISR; University Grand Finale under discussion; the Swedish journey labelled.
 - Section order on vfi and Riga.
 - Approved placeholders shown on both sites; the unapproved one appears nowhere; no winners link before results.
 - Every enquiry button opens the right region's form; the mentor forms offer only current events.
 - vfi EN/SV and Riga EN/LV only; no Swedish words in Riga's Latvian.
 - No sideways scrolling, desktop or mobile.
+- The desktop header (menu, language switch, register button) fits from 1280 to 1920 px, vfi in English and Swedish, Riga in English and Latvian.
+
+`preview.mjs` closes the voting popup (it opens after 6 seconds) and turns off smooth scrolling for the button checks, so each click lands on the button it means.
 
 In the *release* state (new code, saved content not yet updated), Riga still shows "12–13 February" 7 times and Blix. That is why D2 should follow D1 closely.
 
 ## 8. Latvian for native review
 
-[cms-update/out/latvian-review.csv](cms-update/out/latvian-review.csv) lists every text Riga shows in Latvian after the update: **478** in all.
+**For the release (revised update on production content):** [cms-update/out-production/latvian-review.xlsx](cms-update/out-production/latvian-review.xlsx), also as [CSV](cms-update/out-production/latvian-review.csv). One bilingual workbook, with the English source next to each Latvian text: **447** texts.
 
-| Status | Count |
-|---|---|
-| New drafts in this release | 176 |
-| Existing | 296 |
-| No Latvian (measurements: "244 × 122 CM", "3 h", "15 min" and the like) | 6 |
+| Status | Count | Sheet |
+|---|---|---|
+| New drafts in this release | **68** | *New Latvian* (mandatory review) |
+| No Latvian: six measurements, and four names in the editors' content | **10** | *No Latvian* (mandatory: add Latvian or accept English) |
+| Existing | 369 | *Existing (optional)* |
 
-The reviewer fills in *Reviewed Latvian*. The *Where edited* column says where each correction goes: the Site CMS for saved texts, or `src/translations/lv.ts` for code texts.
+The reviewer picks *OK* or *Change* (or *Keep English* / *Add Latvian*) and fills in the yellow cells. The *Where it is edited* column says where each correction goes: the Site CMS for saved texts, or `src/translations/lv.ts` for code texts. Seven rows are the editors' own Latvian with only a date or the Blix clause changed; they are marked.
+
+**Why the counts are lower than in the first plan** (176 new, 6 missing, 478 in all; [cms-update/out/latvian-review.csv](cms-update/out/latvian-review.csv)): the revised update keeps the editors' Riga content, with its Latvian, instead of replacing it. The 4 extra texts with no Latvian are in that kept content.
 
 ## 9. Test results (22 December 2026)
 
@@ -264,8 +282,9 @@ The reviewer fills in *Reviewed Latvian*. The *Where edited* column says where e
 | roboKidovathon `fi-2027/cms-builtin-sections` (`cfe6c9f`) | **176/176** (21 files) | OK | OK | The build contains `cms/builtin/*.json` and `.htaccess` |
 | SkillSkolan `fut-inno/site-cms-section-tools` (`7c5c9ab0`) | **577 pass**, 14 skipped (70 files) | 12 errors, all already on origin/main in 5 unrelated files | OK | ESLint clean on the changed files |
 | roboKidovathon `fi-2027/vfi-riga` (`5d98abc`) | **200/200** (23 files) | OK | OK | none |
-| Site CMS update package | `verify.ts` **17/17** | none | none | none |
-| Final previews | **34/34** | none | none | none |
+| Site CMS update package | `verify.ts` **17/17** (prepared); **21/21** (revised, on production content, 26 Dec) | none | none | none |
+| Final previews | **34/34** (prepared); **38/38** (production content, revised update, header fix, 26 Dec) | none | none | none |
+| roboKidovathon `fi-2027/vfi-riga` header fix (`f00c4ee`, 26 Dec) | **200/200** | OK | OK | Header fits 1280–1920 px in EN, SV, LV |
 | Enquiry RPC replay | **7/7** stored under the right city | none | none | none |
 
 ## 10. Go-live checklist
@@ -291,9 +310,11 @@ The read-only production checks are in [production-checks/](production-checks/),
 
 | Path | Contents |
 |---|---|
-| `GO-LIVE-CHECKLIST.md` | The single go-live checklist |
+| `GO-LIVE-CHECKLIST.md` | The single go-live checklist, with the release sequence |
+| `SUPABASE-OWNER-ACTIONS.md` | For the Supabase owner: Q1–Q6 with dashboard steps and expected results, the GitHub integration, the `mcp` function, backups, release-day steps |
+| `SEASON-CLOSURE-LIST.md` | What the season SQL closes and keeps open, per city, for approval |
 | `production-checks/` | Read-only production checks: `rest-checks.mjs` (anon key, GET only), `readonly-checks.sql` (SQL Editor), `verify-live.mjs` (desktop and mobile check of the live sites), `test-on-replay.mjs` and its result. The 26 December results: `RESULTS-2026-12-26.md`, `rest-checks.2026-12-26.json`, `verify-live.current.2026-12-26.json`. |
-| `cms-update/` | `actions.json`; `apply.ts`, `verify.ts` and `latvian-sheet.ts`; `out/` with the instructions, changes, updated content, checks and the Latvian sheet (prepared from the local copy); `out-production/` with `vfi.md`, `riga.md` and `verify.json` from the production content of 26 December, **which the D2 update follows** |
+| `cms-update/` | `actions.json`; `apply.ts`, `verify.ts` and `latvian-sheet.ts`; `out/` with the instructions, changes, updated content, checks and the Latvian sheet (prepared from the local copy); `classify.mjs` (categorises every change); `out-production/` from the production content of 26 December, **which the D2 update follows**: `vfi.md`, `riga.md`, `verify.json`, `changes-review.md`/`.csv`, `latvian-review.xlsx`/`.csv` |
 | `cms-demo/` | `demo.mjs`, 12 screenshots and `demo.json` (what each step showed) |
 | `previews/` | `preview.mjs`, screenshots and `checks.json` |
 | `tools/` | Rebuild the saved content (`cms_docs.mjs`), the Admin reference rows (`admin_rows.mjs`) and the enquiry RPC replay (`enquiry_rpc.mjs` with its payloads). They use `../step-1/db-test/chain.mjs`; run `npm install` in `../step-1/db-test` first. |

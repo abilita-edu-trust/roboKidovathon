@@ -12,7 +12,7 @@
         "contact-us"
       ],
       "overflow": 0,
-      "height": 7972
+      "height": 8596
     },
     {
       "file": "riga-home-current-desktop.jpg",
@@ -45,7 +45,7 @@
         "contact-us"
       ],
       "overflow": 0,
-      "height": 10097
+      "height": 10722
     },
     {
       "file": "riga-home-release-desktop.jpg",
@@ -81,7 +81,7 @@
         "contact-us"
       ],
       "overflow": 0,
-      "height": 10394
+      "height": 11018
     },
     {
       "file": "vfi-home-final-mobile.jpg",
@@ -98,7 +98,7 @@
         "contact-us"
       ],
       "overflow": 0,
-      "height": 19028
+      "height": 20959
     },
     {
       "file": "riga-home-final-desktop.jpg",
@@ -117,7 +117,7 @@
         "contact-us"
       ],
       "overflow": 0,
-      "height": 12926
+      "height": 11958
     },
     {
       "file": "riga-home-final-mobile.jpg",
@@ -136,7 +136,7 @@
         "contact-us"
       ],
       "overflow": 0,
-      "height": 23517
+      "height": 21448
     },
     {
       "file": "vfi-events-final-desktop.jpg",
@@ -158,7 +158,7 @@
         "contact-us"
       ],
       "overflow": 0,
-      "height": 6741
+      "height": 6700
     },
     {
       "file": "riga-events-final-desktop.jpg",
@@ -180,7 +180,7 @@
         "contact-us"
       ],
       "overflow": 0,
-      "height": 5073
+      "height": 5031
     }
   ],
   "checks": [
@@ -399,6 +399,30 @@
       "what": "riga-events-final-mobile.jpg: no sideways scrolling",
       "ok": true,
       "detail": "overflow 0px"
+    },
+    {
+      "area": "Layout",
+      "what": "vfi (en): desktop header fits from 1280 to 1920 px, nothing cut off",
+      "ok": true,
+      "detail": "fits"
+    },
+    {
+      "area": "Layout",
+      "what": "vfi (sv): desktop header fits from 1280 to 1920 px, nothing cut off",
+      "ok": true,
+      "detail": "fits"
+    },
+    {
+      "area": "Layout",
+      "what": "Riga (en): desktop header fits from 1280 to 1920 px, nothing cut off",
+      "ok": true,
+      "detail": "fits"
+    },
+    {
+      "area": "Layout",
+      "what": "Riga (lv): desktop header fits from 1280 to 1920 px, nothing cut off",
+      "ok": true,
+      "detail": "fits"
     }
   ]
 }

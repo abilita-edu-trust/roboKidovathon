@@ -17,8 +17,11 @@ import { pathToFileURL } from 'node:url';
 
 const RELEASE_SITES = { vfi: 'https://vfi.iniac.se', riga: 'https://riga.iniac.se' };
 const OTHER_SITES = ['ibk', 'esk', 'vxo']; // must stay exactly as they are: reported, never changed
-// The saved versions the CMS update package (cms-update/out) was prepared from (rebuilt from the migrations).
-const PREPARED_FROM = { vfi: 13, riga: 6 };
+// The production versions the D2 update (cms-update/out-production) was reviewed against, exported 26 December 2026.
+// A different version means an editor saved since: rerun apply.ts on the new export and review before saving.
+const PREPARED_FROM = { vfi: 45, riga: 10 };
+// The other sites' versions on 26 December 2026. The release must not change them.
+const OTHERS_ON_26_DEC = { ibk: 36, esk: 10, vxo: 3 };
 const PUBLIC_IDEA_KEYS = ['id', 'public_id', 'track', 'title', 'problem', 'solution', 'image_url', 'school_name',
   'country_slug', 'city_slug', 'votes_count', 'published_at', 'voting_open'];
 const PRIVATE = /(email|phone|guardian|birth|pupil|student|first_name|last_name|full_name|address)/i;
@@ -133,7 +136,10 @@ export async function run({ base, key, out, fetcher = fetch, log = console.log }
     }
     for (const site of OTHER_SITES) {
       const row = content.body.find((r) => r.site === site);
-      info('Other sites', `${site} saved content (compare after the release: must be unchanged)`, row ? `version ${row.version}, saved ${row.updated_at}` : 'none saved (built-in content)');
+      const was = OTHERS_ON_26_DEC[site];
+      const line = row ? `version ${row.version}, saved ${row.updated_at} (26 December: ${was})` : 'none saved (built-in content)';
+      if (row && row.version === was) pass('Other sites', `${site} saved content unchanged since 26 December`, line);
+      else info('Other sites', `${site} saved content changed since 26 December: check it was not the release`, line);
     }
   }
 

@@ -1,28 +1,343 @@
 {
-  "about": "The vfi and Riga Site CMS updates, made in the INIAC Admin Panel Site CMS after the website release. Each step is one of the editor's own actions: add a missing built-in section, or reset the listed parts of one section to its built-in content (with 'Keep images and videos' and 'Keep your wording' ticked). Every part not listed is kept as it is. apply.ts runs these steps on a copy of the saved content with the Admin Panel's own code, to preview and test them.",
-  "options": { "keepMedia": true, "keepWording": true },
-  "sites": {
-    "vfi": [
-      { "add": "season-2026", "why": "The completed 2026 season in Sweden: the three finals and the approved photos and videos (none approved yet)." },
-      { "add": "riga-2027", "why": "Riga 2027 next: the planned event at ISR on 6 February 2027, school workshops and the University Grand Finale under discussion." },
-      { "add": "opportunities", "why": "Enquiry routes for schools, universities, sponsors, industry and mentors, to vfi's existing forms." },
-      { "reset": "header", "parts": ["registerLabel", "registerShort", "season"], "keep": { "links[5]": "The menu's Contact link goes to IBK's contact section, as an editor set it." }, "why": "Menu button and line: book a workshop or demo now that the 2026 season is completed." },
-      { "reset": "hero", "parts": ["badge", "intro", "events", "primary", "secondary", "facts[1]", "facts[2]", "facts[3]", "facts[4]", "facts[5]"], "keep": { "facts[0]": "The editor's grades fact (1–9 + GYM).", "promo": "The round Winter Fest 2026 badge: an organiser decision, see the notes." }, "why": "The hero says the 2026 season in Sweden is completed and Riga 2027 is next, with the four events." },
-      { "reset": "partners", "parts": ["logos[2]", "logos[3]"], "why": "SkillSkolan as education and technology partner; Blix as robotics-kit partner." },
-      { "reset": "footer", "parts": ["description", "registerText", "register"], "keep": { "audience": "Editor's wording.", "programmeLinks[3]": "Editor's wording.", "programmeLinks[6]": "Editor's wording.", "orgTitle": "Editor's wording.", "orgLinks[1]": "Contact IBK link.", "email": "contact@robokidovation.se, as an editor set it.", "complianceLine": "Editor's wording." }, "why": "Footer text: the season is completed, SkillSkolan's role, and the book-a-workshop button." }
+ "about": "The vfi and Riga Site CMS updates, made in the INIAC Admin Panel Site CMS after the website release. Each step is one of the editor's own actions: add a missing built-in section, or reset the listed parts of one section to its built-in content (with 'Keep images and videos' and 'Keep your wording' ticked). Every part not listed is kept as it is. apply.ts runs these steps on a copy of the saved content with the Admin Panel's own code, to preview and test them.",
+ "options": {
+  "keepMedia": true,
+  "keepWording": true
+ },
+ "sites": {
+  "vfi": [
+   {
+    "add": "season-2026",
+    "why": "The completed 2026 season in Sweden: the three finals and the approved photos and videos (none approved yet)."
+   },
+   {
+    "add": "riga-2027",
+    "why": "Riga 2027 next: the planned event at ISR on 6 February 2027, school workshops and the University Grand Finale under discussion."
+   },
+   {
+    "add": "opportunities",
+    "why": "Enquiry routes for schools, universities, sponsors, industry and mentors, to vfi's existing forms."
+   },
+   {
+    "reset": "header",
+    "parts": [
+     "registerLabel",
+     "registerShort",
+     "season"
     ],
-    "riga": [
-      { "add": "riga-2027", "why": "Riga's own 2027 programme first: ISR on 6 February 2027 (planned), school workshops, and the University Grand Finale under discussion." },
-      { "add": "season-2026", "why": "The Swedish 2026 journey, labelled as having taken place in Sweden." },
-      { "add": "opportunities", "why": "Enquiry routes for Riga schools, universities, sponsors, industry and mentors, to Riga's own forms." },
-      { "reset": "header", "parts": ["brandChip", "links[2]", "links[3]", "links[4]", "registerLabel", "season"], "why": "Riga's menu: Events and Sweden 2026; '2027 programme' instead of the 2026–27 season." },
-      { "reset": "hero", "parts": ["badge", "intro", "events", "primary", "secondary", "facts"], "keep": { "promo": "No badge on Riga." }, "why": "Replaces the '12–13 February 2027, dates to be confirmed' hackathon with the University Grand Finale under discussion; keeps 6 February 2027 at ISR (planned)." },
-      { "reset": "partners", "parts": ["logos"], "why": "Only Riga's confirmed partners: INIAC, and SkillSkolan as education and technology partner." },
-      { "reset": "experience", "parts": ["cards[1]", "venues", "stripRight", "hackFinal"], "keep": { "cards[0]": "Riga's own RoboKidovation timeline: ISR sessions on 20 and 27 January and 3 February 2027, the 6 February 2027 final.", "ctaEyebrow": "Not shown on the website.", "ctaTitle": "Not shown on the website.", "ctaText": "Not shown on the website.", "ctaButton": "Not shown on the website.", "categoriesLabel": "Website default already shown.", "categories": "Website default already shown.", "finalLabel": "Website default already shown.", "roboFinal": "Website default already shown (ISR, 6 February 2027, planned).", "trackPanels": "Website default already shown." }, "why": "Removes the '12–13 February 2027' hackathon and the Young InnoHack venues; the University Grand Finale is under discussion." },
-      { "reset": "meet-us", "parts": ["kinds"], "why": "'Future InnoHack' instead of 'Young Inno Hack'." },
-      { "reset": "journey", "parts": ["programmes[0]", "programmes[1]", "dates", "audiences[0]", "audiences[1]", "audiences[2]"], "keep": { "rulesButton": "Editor's wording." }, "why": "Find your path: the ISR event as planned, Kid InnoHack in the Swedish format with Riga dates to be announced, and the University Grand Finale under discussion instead of '12–13 February 2027'." },
-      { "reset": "teams", "parts": ["eyebrow"], "keep": { "postersTitle": "Editor's wording.", "posters": "Editor's content." }, "why": "The teams heading for 2027." },
-      { "reset": "footer", "parts": ["description", "programmeLinks", "registerText", "register"], "why": "SkillSkolan's role, the Events and Sweden 2026 links, and Riga's register text." }
-    ]
-  }
+    "category": "outdated",
+    "keep": {
+     "links": "Production's menu as editors set it, including Contact to /ibk#contact (Organiser decisions, 26 December 2026, 1). The Riga 2027 link is added in the next step."
+    },
+    "why": "Menu button and line: book a workshop or demo now that the 2026 season in Sweden is completed."
+   },
+   {
+    "edit": "header",
+    "category": "navigation",
+    "insert": [
+     {
+      "list": "links",
+      "after": "Future InnoHack",
+      "field": "Links",
+      "item": {
+       "label": {
+        "en": "Riga 2027",
+        "sv": "Riga 2027"
+       },
+       "href": "/#riga-2027"
+      }
+     }
+    ],
+    "why": "Organiser decisions, 26 December 2026, 1: keep production's menu and add the Riga connection, to the Riga 2027 section on vfi (which links on to riga.iniac.se)."
+   },
+   {
+    "reset": "hero",
+    "parts": [
+     "badge",
+     "intro",
+     "events",
+     "primary",
+     "secondary"
+    ],
+    "category": "outdated",
+    "keep": {
+     "facts": "Production's four fact boxes in English and Swedish (Organiser decisions, 26 December 2026, 2). Riga is shown in the Riga 2027 section instead.",
+     "promo": "The round Winter Fest 2026 badge (organiser decision)."
+    },
+    "why": "The hero described the December 2026 events as still to come. It now says the 2026 season in Sweden is completed, with the three finals, and Riga 2027 next."
+   },
+   {
+    "reset": "footer",
+    "parts": [
+     "registerText",
+     "register"
+    ],
+    "category": "outdated",
+    "keep": {
+     "description": "Production's description (Västerås, hosted by IBK Västerås with INIAC): an editor's text, not about the season.",
+     "audience": "Editor's wording.",
+     "programmeLinks[3]": "Editor's wording.",
+     "programmeLinks[6]": "Editor's wording.",
+     "orgTitle": "Editor's wording.",
+     "orgLinks[1]": "Contact IBK link.",
+     "email": "contact@robokidovation.se, as an editor set it.",
+     "complianceLine": "Editor's wording."
+    },
+    "why": "The footer's register text gave the December 2026 final dates as still to come; the button books a workshop or demo, as in the menu."
+   }
+  ],
+  "riga": [
+   {
+    "add": "riga-2027",
+    "why": "Riga's own 2027 programme first: ISR on 6 February 2027 (planned), school workshops, and the University Grand Finale under discussion."
+   },
+   {
+    "add": "season-2026",
+    "why": "The Swedish 2026 journey, labelled as having taken place in Sweden."
+   },
+   {
+    "add": "opportunities",
+    "why": "Enquiry routes for Riga schools, universities, sponsors, industry and mentors, to Riga's own forms."
+   },
+   {
+    "edit": "header",
+    "category": "navigation",
+    "set": [
+     {
+      "path": "links[3].href",
+      "field": "Links 4 (Events) › Link",
+      "from": "/riga#choose-experience",
+      "to": "/riga/events"
+     }
+    ],
+    "insert": [
+     {
+      "list": "links",
+      "after": "Events",
+      "field": "Links",
+      "item": {
+       "label": {
+        "en": "Sweden 2026",
+        "lv": "Zviedrija 2026"
+       },
+       "href": "/riga#season-2026"
+      }
+     }
+    ],
+    "why": "The menu's Events link opens the new events page, and a Sweden 2026 link shows the Swedish 2026 achievements (Organiser decisions, 26 December 2026, 4). The rest of the menu stays as editors set it, including Young InnoHack and Register."
+   },
+   {
+    "reset": "hero",
+    "parts": [
+     "intro",
+     "events",
+     "primary",
+     "secondary",
+     "facts"
+    ],
+    "category": "outdated",
+    "keep": {
+     "badge": "Production's 'RIGA, LATVIA · FEBRUARY 2027': still true for the planned 6 February event.",
+     "promo": "No badge on Riga."
+    },
+    "why": "The hero promised a hackathon on 12–13 February 2027, which isn't confirmed. It now shows Riga's three 2027 programmes: RoboKidovation at the International School of Riga (planned, 6 February 2027), school workshops, and the University Grand Finale under discussion."
+   },
+   {
+    "edit": "partners",
+    "category": "customised",
+    "remove": [
+     {
+      "list": "logos",
+      "name": "Blix",
+      "field": "Logos"
+     },
+     {
+      "list": "logos",
+      "name": "Indisk Barn Clubb",
+      "field": "Logos"
+     }
+    ],
+    "why": "Organiser decisions, 26 December 2026, 3: Riga's partner strip keeps INIAC and SkillSkolan exactly as saved. Blix (not confirmed for Riga) and Indisk Barn Clubb (involvement not confirmed) are removed."
+   },
+   {
+    "reset": "experience",
+    "parts": [
+     "hackFinal"
+    ],
+    "category": "new",
+    "keep": {
+     "cards[0]": "Riga's own RoboKidovation timeline: ISR sessions on 20 and 27 January and 3 February 2027, the 6 February 2027 final.",
+     "ctaEyebrow": "Not shown on the website.",
+     "ctaTitle": "Not shown on the website.",
+     "ctaText": "Not shown on the website.",
+     "ctaButton": "Not shown on the website.",
+     "categoriesLabel": "Website default already shown.",
+     "categories": "Website default already shown.",
+     "finalLabel": "Website default already shown.",
+     "roboFinal": "Website default already shown (ISR, 6 February 2027, planned).",
+     "trackPanels": "Website default already shown.",
+     "cards[1]": "Production's Young InnoHack card, as editors wrote it; only its 12–13 February date is corrected in the next step.",
+     "venues": "Production's venues, including the ISR photo.",
+     "stripRight": "Corrected in the next step (only the hackathon date)."
+    },
+    "why": "Adds the University Grand Finale, under discussion, where production has no hackathon final."
+   },
+   {
+    "edit": "experience",
+    "category": "outdated",
+    "set": [
+     {
+      "path": "cards[1].steps[4].date.en",
+      "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Date · EN",
+      "from": "12–13 February 2027",
+      "to": "Dates to be announced"
+     },
+     {
+      "path": "cards[1].steps[4].date.lv",
+      "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Date · LV",
+      "from": "2027. gada 12.–13. februāris",
+      "to": "Datumi tiks paziņoti"
+     },
+     {
+      "path": "cards[1].callout.en",
+      "field": "Cards 2 (Young InnoHack) › Callout · EN",
+      "from": "Students work on real-world challenges around science, technology, sustainability and innovation. The final presentations take place on **Friday–Saturday 12–13 February 2027** (dates to be confirmed).",
+      "to": "Students work on real-world challenges around science, technology, sustainability and innovation. Dates for the final presentations will be announced."
+     },
+     {
+      "path": "cards[1].callout.lv",
+      "field": "Cards 2 (Young InnoHack) › Callout · LV",
+      "from": "Skolēni strādā pie reāliem izaicinājumiem zinātnes, tehnoloģiju, ilgtspējas un inovāciju jomā. Noslēguma prezentācijas notiks **piektdien–sestdien, 2027. gada 12.–13. februārī** (datumi tiks precizēti).",
+      "to": "Skolēni strādā pie reāliem izaicinājumiem zinātnes, tehnoloģiju, ilgtspējas un inovāciju jomā. Noslēguma prezentāciju datumi tiks paziņoti."
+     },
+     {
+      "path": "stripRight.en",
+      "field": "Strip right · EN",
+      "from": "RIGA | FINAL 6 FEBRUARY 2027 · HACKATHON 12–13 FEBRUARY (DATES TO BE CONFIRMED)",
+      "to": "RIGA | FINAL 6 FEBRUARY 2027 · HACKATHON: DATES TO BE ANNOUNCED"
+     },
+     {
+      "path": "stripRight.lv",
+      "field": "Strip right · LV",
+      "from": "RĪGA | FINĀLS 2027. GADA 6. FEBRUĀRĪ · HAKATONS 12.–13. FEBRUĀRĪ (DATUMI TIKS PRECIZĒTI)",
+      "to": "RĪGA | FINĀLS 2027. GADA 6. FEBRUĀRĪ · HAKATONS: DATUMI TIKS PAZIŅOTI"
+     }
+    ],
+    "why": "Only the unconfirmed 12–13 February 2027 hackathon date changes; the editors' wording around it stays."
+   },
+   {
+    "edit": "journey",
+    "category": "outdated",
+    "set": [
+     {
+      "path": "programmes[1].dateLabel.en",
+      "field": "Programmes 2 (Young Future InnoHack) › Date · EN",
+      "from": "12–13 February 2027 · dates to be confirmed",
+      "to": "Dates to be announced"
+     },
+     {
+      "path": "programmes[1].dateLabel.lv",
+      "field": "Programmes 2 (Young Future InnoHack) › Date · LV",
+      "from": "2027. gada 12.–13. februāris · datumi tiks precizēti",
+      "to": "Datumi tiks paziņoti"
+     },
+     {
+      "path": "programmes[1].audiences[0].steps[4].description.en",
+      "field": "Programmes 2 › Audiences 1 (Gymnasium) › Steps 5 › Description · EN",
+      "from": "Present your solution on 12–13 February 2027 (dates to be confirmed).",
+      "to": "Present your solution to the judges; dates to be announced."
+     },
+     {
+      "path": "programmes[1].audiences[0].steps[4].description.lv",
+      "field": "Programmes 2 › Audiences 1 (Gymnasium) › Steps 5 › Description · LV",
+      "from": "Prezentē savu risinājumu 2027. gada 12.–13. februārī (datumi tiks precizēti).",
+      "to": "Prezentē savu risinājumu žūrijai; datumi tiks paziņoti."
+     },
+     {
+      "path": "programmes[1].audiences[1].steps[4].description.en",
+      "field": "Programmes 2 › Audiences 2 (University) › Steps 5 › Description · EN",
+      "from": "Show your prototype to the jury on 12–13 February 2027 (dates to be confirmed).",
+      "to": "Show your prototype to the jury; dates to be announced."
+     },
+     {
+      "path": "programmes[1].audiences[1].steps[4].description.lv",
+      "field": "Programmes 2 › Audiences 2 (University) › Steps 5 › Description · LV",
+      "from": "Parādi savu prototipu žūrijai 2027. gada 12.–13. februārī (datumi tiks precizēti).",
+      "to": "Parādi savu prototipu žūrijai; datumi tiks paziņoti."
+     },
+     {
+      "path": "programmes[1].audiences[2].steps[4].description.en",
+      "field": "Programmes 2 › Audiences 3 (Professionals) › Steps 5 › Description · EN",
+      "from": "Judge the final presentations on 12–13 February 2027 (dates to be confirmed).",
+      "to": "Judge the final presentations; dates to be announced."
+     },
+     {
+      "path": "programmes[1].audiences[2].steps[4].description.lv",
+      "field": "Programmes 2 › Audiences 3 (Professionals) › Steps 5 › Description · LV",
+      "from": "Vērtē noslēguma prezentācijas 2027. gada 12.–13. februārī (datumi tiks precizēti).",
+      "to": "Vērtē noslēguma prezentācijas; datumi tiks paziņoti."
+     },
+     {
+      "path": "dates[2].value.en",
+      "field": "Dates 3 (Young InnoHack) › Value · EN",
+      "from": "12–13 February 2027 (dates and venue to be confirmed)",
+      "to": "Dates and venue to be announced"
+     },
+     {
+      "path": "dates[2].value.lv",
+      "field": "Dates 3 (Young InnoHack) › Value · LV",
+      "from": "2027. gada 12.–13. februāris (datumi un norises vieta tiks precizēti)",
+      "to": "Datumi un norises vieta tiks paziņoti"
+     }
+    ],
+    "why": "Only the unconfirmed 12–13 February 2027 dates change. The editors' Young Future InnoHack programme, its Latvian text and Riga's own RoboKidovation dates stay as saved."
+   },
+   {
+    "edit": "footer",
+    "category": "customised",
+    "set": [
+     {
+      "path": "description.en",
+      "field": "Description · EN",
+      "from": "Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Hosted by INIAC and SkillSkolan, with Blix as technology and kit partner.",
+      "to": "Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Hosted by INIAC and SkillSkolan."
+     },
+     {
+      "path": "description.lv",
+      "field": "Description · LV",
+      "from": "Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC un SkillSkolan, tehnoloģiju un komplektu partneris – Blix.",
+      "to": "Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC un SkillSkolan."
+     }
+    ],
+    "insert": [
+     {
+      "list": "programmeLinks",
+      "after": "Young InnoHack",
+      "field": "Programme links",
+      "item": {
+       "label": {
+        "en": "Events",
+        "lv": "Pasākumi"
+       },
+       "href": "/riga/events"
+      }
+     },
+     {
+      "list": "programmeLinks",
+      "after": "Events",
+      "field": "Programme links",
+      "item": {
+       "label": {
+        "en": "Sweden 2026",
+        "lv": "Zviedrija 2026"
+       },
+       "href": "/riga#season-2026"
+      }
+     }
+    ],
+    "why": "The footer named Blix as Riga's technology and kit partner, which isn't confirmed (Organiser decisions, 26 December 2026, 3); that clause is removed. Events and Sweden 2026 links are added. The rest of the footer stays as saved."
+   }
+  ]
+ },
+ "note": "Updated 26 December 2026 for the production content (vfi version 45, Riga version 10) and the organiser decisions. Rule: replace production content only where it gives an unconfirmed date, venue or partner, describes the 2026 season as still to come, or where the new navigation needs it; where only a date is wrong, change only that text; keep everything else as editors wrote it, including images and Latvian."
 }

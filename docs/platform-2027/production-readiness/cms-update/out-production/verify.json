@@ -36,9 +36,27 @@
   },
   {
    "site": "riga",
-   "check": "only confirmed partners: INIAC and SkillSkolan (education and technology)",
+   "check": "partner strip: INIAC and SkillSkolan only, exactly as saved (no Blix, no IBK)",
    "ok": true,
-   "detail": "INIAC (Programme & Pedagogy Partner), SkillSkolan (Education & Technology Partner)"
+   "detail": "INIAC (Programme & Pedagogy Partner), SkillSkolan (Education Delivery Partner)"
+  },
+  {
+   "site": "riga",
+   "check": "Blix not named anywhere on Riga (EN, LV)",
+   "ok": true,
+   "detail": "1 before"
+  },
+  {
+   "site": "riga",
+   "check": "menu and footer: Events opens /riga/events, Sweden 2026 opens /riga#season-2026; Young InnoHack and Register kept",
+   "ok": true,
+   "detail": "Home /riga · RoboKidovation /riga#journey-robokidovation · Young InnoHack /riga#journey-innohack · Events /riga/events · Sweden 2026 /riga#season-2026 · Register /riga/register · Contact /riga#contact-us"
+  },
+  {
+   "site": "riga",
+   "check": "the editors' Young Future InnoHack programme kept (title, audiences), only its dates changed",
+   "ok": true,
+   "detail": "3 audiences"
   },
   {
    "site": "riga",
@@ -83,13 +101,20 @@
   },
   {
    "site": "vfi",
-   "check": "SkillSkolan as education and technology partner in the footer and partner strip",
+   "check": "partner strip and footer description exactly as saved",
    "ok": true
   },
   {
    "site": "vfi",
-   "check": "the menu's own Contact link kept, register button books a workshop or demo",
-   "ok": true
+   "check": "the menu as saved plus Riga 2027 (/#riga-2027); register button books a workshop or demo",
+   "ok": true,
+   "detail": "Home · RoboKidovation  · Future InnoHack · Riga 2027 · Events · Register · About · Contact"
+  },
+  {
+   "site": "vfi",
+   "check": "hero fact boxes exactly as saved (four, English and Swedish)",
+   "ok": true,
+   "detail": "4 boxes"
   },
   {
    "site": "vfi",
@@ -140,22 +165,19 @@
   "rigaEnglishInLatvian": [
    "header.brand: RIGA FUTURE INNOVATORS ",
    "header.links[1].label: RoboKidovation",
-   "header.links[2].label: InnoHack",
+   "header.links[2].label: Young InnoHack",
    "hero.events[0].title: RoboKIDovation",
    "hero.facts[1].value: 20H STEM",
    "riga-2027.title: Riga Future Innovators 2027",
    "experience.cards[0].title: RoboKidovation",
-   "experience.cards[1].title: Future InnoHack",
+   "experience.cards[1].title: Young InnoHack",
+   "experience.venues[0].name: International School of Riga",
    "experience.stripLeft: // RIGA FUTURE INNOVATORS 2027",
-   "meet-us.kinds.hackathon: Future InnoHack",
+   "meet-us.kinds.hackathon: Young Inno Hack",
    "journey.programmes[0].title: RoboKidovation",
-   "journey.programmes[1].title: Future InnoHack",
-   "journey.programmes[1].tracks[0].label: Kid InnoHack",
-   "journey.programmes[1].tracks[0].audiences[0].label: Kid InnoHack",
-   "journey.programmes[1].tracks[1].label: Young InnoHack",
-   "journey.dates[1].label: RoboKidovation",
-   "journey.dates[2].label: Kid InnoHack",
-   "journey.dates[3].label: Young InnoHack",
+   "journey.programmes[1].title: Young Future InnoHack",
+   "journey.dates[2].label: Young InnoHack",
+   "teams.eyebrow: RoboKidovation 2027",
    "teams.categories[0].name: RoboKido Junior",
    "teams.categories[1].name: RoboKido Senior",
    "teams.categories[2].name: RoboKido GYM",
@@ -163,7 +185,7 @@
    "vote.filterYoung: Young InnoHack",
    "footer.title: RIGA FUTURE INNOVATORS 2027",
    "footer.programmeLinks[1].label: RoboKidovation",
-   "footer.programmeLinks[2].label: Kid & Young InnoHack",
+   "footer.programmeLinks[2].label: Young InnoHack",
    "footer.orgLines[0]: INIAC",
    "footer.copyright: © 2026 RIGA FUTURE INNOVATORS · INIAC"
   ],

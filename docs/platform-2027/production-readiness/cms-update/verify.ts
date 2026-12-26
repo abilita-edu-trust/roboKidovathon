@@ -78,7 +78,19 @@ for (const site of ['riga', 'vfi']) {
     check(site, 'University Grand Finale under discussion', /University Grand Finale[^\n]*under discussion|Under discussion/i.test(en));
     check(site, 'Riga 2027 right after the hero, then the programme, with the Swedish journey and opportunities', order(after).slice(0, 3).join(',') === 'header,hero,riga-2027' && order(after).includes('season-2026') && order(after).includes('opportunities'), order(after).join(','));
     const logos = (sec(after, 'partners')?.data?.logos ?? []) as { name: string; role: { en: string } }[];
-    check(site, 'only confirmed partners: INIAC and SkillSkolan (education and technology)', logos.map((l) => l.name).join(',') === 'INIAC,SkillSkolan' && logos[1]?.role.en === 'Education & Technology Partner', logos.map((l) => `${l.name} (${l.role.en})`).join(', '));
+    const savedLogos = ((sec(before, 'partners')?.data?.logos ?? []) as { name: string }[]).filter((l) => ['INIAC', 'SkillSkolan'].includes(l.name));
+    check(site, 'partner strip: INIAC and SkillSkolan only, exactly as saved (no Blix, no IBK)', logos.map((l) => l.name).join(',') === 'INIAC,SkillSkolan' && JSON.stringify(logos) === JSON.stringify(savedLogos), logos.map((l) => `${l.name} (${l.role.en})`).join(', '));
+    check(site, 'Blix not named anywhere on Riga (EN, LV)', !/Blix/.test(all(after, 'en')) && !/Blix/.test(all(after, 'lv')), `${(all(before, 'en').match(/Blix/g) ?? []).length} before`);
+    const rh = sec(after, 'header')?.data as { links: { label: { en: string }; href: string }[] };
+    const rf = sec(after, 'footer')?.data as { programmeLinks: { label: { en: string }; href: string }[] };
+    check(site, 'menu and footer: Events opens /riga/events, Sweden 2026 opens /riga#season-2026; Young InnoHack and Register kept',
+      rh.links.some((l) => l.href === '/riga/events') && rh.links.some((l) => l.href === '/riga#season-2026') && rh.links.some((l) => l.href === '/riga/register')
+        && rf.programmeLinks.some((l) => l.href === '/riga/events') && rf.programmeLinks.some((l) => l.href === '/riga#season-2026'),
+      rh.links.map((l) => `${l.label.en} ${l.href}`).join(' · '));
+    const progBefore = (sec(before, 'journey')?.data as { programmes: { title: unknown; audiences: unknown[] }[] }).programmes[1];
+    const progAfter = (sec(after, 'journey')?.data as { programmes: { title: unknown; audiences: unknown[] }[] }).programmes[1];
+    check(site, "the editors' Young Future InnoHack programme kept (title, audiences), only its dates changed",
+      JSON.stringify(progAfter.title) === JSON.stringify(progBefore.title) && progAfter.audiences.length === progBefore.audiences.length, `${progAfter.audiences.length} audiences`);
     const opp = JSON.stringify(sec(after, 'opportunities')?.data ?? {});
     check(site, 'every enquiry route opens Riga’s own form', [...opp.matchAll(/"href":"([^"]+)"/g)].every((m) => /^\/riga\/register\?tab=/.test(m[1])), [...opp.matchAll(/"href":"([^"]+)"/g)].map((m) => m[1]).join(' '));
     const season = sec(after, 'season-2026')?.data as { title?: { en: string }; gallery?: { approved: boolean }[] } | undefined;
@@ -96,9 +108,15 @@ for (const site of ['riga', 'vfi']) {
     check(site, 'hero: 2026 season completed, four events', /SEASON COMPLETED/.test(hero.badge.en) && hero.events.length === 4, hero.badge.en);
     const footer = sec(after, 'footer')?.data as { email: string; description: { en: string } };
     check(site, "the editors' own footer kept (contact@robokidovation.se)", footer.email === 'contact@robokidovation.se', footer.email);
-    check(site, 'SkillSkolan as education and technology partner in the footer and partner strip', /SkillSkolan as education and technology partner/.test(footer.description.en) && JSON.stringify(sec(after, 'partners')?.data).includes('Education & Technology Partner'));
-    const header = sec(after, 'header')?.data as { links: { href: string }[]; registerLabel: { en: string } };
-    check(site, "the menu's own Contact link kept, register button books a workshop or demo", header.links.some((l) => l.href === '/ibk#contact') && /BOOK A WORKSHOP/.test(header.registerLabel.en));
+    check(site, 'partner strip and footer description exactly as saved', JSON.stringify(sec(after, 'partners')) === JSON.stringify(sec(before, 'partners'))
+      && JSON.stringify(footer.description) === JSON.stringify((sec(before, 'footer')?.data as { description: unknown }).description));
+    const header = sec(after, 'header')?.data as { links: { href: string; label: { en: string } }[]; registerLabel: { en: string } };
+    const savedLinks = (sec(before, 'header')?.data as { links: { href: string }[] }).links;
+    check(site, "the menu as saved plus Riga 2027 (/#riga-2027); register button books a workshop or demo",
+      JSON.stringify(header.links.filter((l) => l.href !== '/#riga-2027')) === JSON.stringify(savedLinks) && header.links.some((l) => l.href === '/#riga-2027') && /BOOK A WORKSHOP/.test(header.registerLabel.en),
+      header.links.map((l) => l.label.en).join(' · '));
+    const facts = (sec(after, 'hero')?.data as { facts: unknown[] }).facts;
+    check(site, 'hero fact boxes exactly as saved (four, English and Swedish)', JSON.stringify(facts) === JSON.stringify((sec(before, 'hero')?.data as { facts: unknown[] }).facts), `${facts.length} boxes`);
     const gallery = (sec(after, 'season-2026')?.data as { gallery: { approved: boolean }[] }).gallery;
     check(site, 'no photo or video public until approved', gallery.every((g) => g.approved === false), `${gallery.length} item(s), none approved`);
   }
