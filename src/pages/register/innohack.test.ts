@@ -7,7 +7,7 @@ import { describe, expect, it, vi } from 'vitest';
 vi.mock('../../lib/supabase', () => ({ supabase: { rpc: vi.fn() }, isSupabaseConfigured: false }));
 
 const flow = await import('./flow');
-const { VFI_SITE } = await import('../../context/SiteContext');
+const { VFI_SITE, VFI_SITE_2026 } = await import('../../context/SiteContext');
 const { CITY_SITES } = await import('../../components/city/citySites');
 const { kidChildLimits, kidPayload, kidProblem, kidForm, kidSessionLabel } = await import('./forms/kid');
 const { squadPayload, squadForm, YOUNG_CATEGORIES } = await import('./forms/squad');
@@ -197,11 +197,13 @@ describe('Future InnoHack pages, shared track data and programme section', () =>
     const { journeyDefaults } = await import('../../content/sections/journey');
     const doc = (j: unknown) => [{ id: 'journey', type: 'journey', visible: true, data: j as Record<string, unknown> }];
     expect(innohackTracksFrom(doc(journeyDefaults(VFI_SITE))).map((t) => t.id)).toEqual(['kid', 'young']);
-    expect(innohackTracksFrom(doc(journeyDefaults(CITY_SITES.riga.site)))).toEqual([]);
+    // Riga shows the same tracks (layout only); Eskilstuna has none.
+    expect(innohackTracksFrom(doc(journeyDefaults(CITY_SITES.riga.site))).map((t) => t.id)).toEqual(['kid', 'young']);
+    expect(innohackTracksFrom(doc(journeyDefaults(CITY_SITES.esk.site)))).toEqual([]);
     expect(innohackTracksFrom([])).toEqual([]);
   });
 
-  it('gives vfi and IBK the Future InnoHack programme card and venues, and Riga its own as before', async () => {
+  it('gives vfi, IBK and Riga the Future InnoHack programme card, each with its own register page', async () => {
     const { experienceDefaults } = await import('../../content/sections/programmes');
     const vfi = experienceDefaults(VFI_SITE);
     expect(vfi.cards.map((c) => [c.title.en, c.steps.length])).toEqual([['RoboKidovation', 6], ['Future InnoHack', 0]]);
@@ -210,20 +212,22 @@ describe('Future InnoHack pages, shared track data and programme section', () =>
     expect(vfi.stripRight.en).toBe('VÄSTERÅS | 5–12 DECEMBER 2026');
     expect(experienceDefaults(CITY_SITES.ibk.site).cards[1].register?.href).toBe('/ibk/register?tab=hackathon');
     const riga = experienceDefaults(CITY_SITES.riga.site);
-    expect(riga.cards[1].title.en).toBe('Young Inno Hack');
-    expect(riga.cards[1].steps.length).toBe(6);
+    // Riga's dates and venues replace Västerås's in its home sections (network.test.ts).
+    expect(riga.cards[1].title.en).toBe('Future InnoHack');
+    expect(riga.cards[1].register?.href).toBe('/riga/register?tab=hackathon');
   });
 
-  it('names the hackathon sessions Future InnoHack on vfi and IBK only', async () => {
+  it('names the hackathon sessions Future InnoHack on vfi, IBK and Riga', async () => {
     const { meetUsDefaults } = await import('../../content/sections/live');
     expect(meetUsDefaults({ config: VFI_SITE }).kinds.hackathon.en).toBe('Future InnoHack');
-    expect(meetUsDefaults({ config: CITY_SITES.riga.site }).kinds.hackathon.en).toBe('Young Inno Hack');
+    expect(meetUsDefaults({ config: CITY_SITES.riga.site }).kinds.hackathon.en).toBe('Future InnoHack');
+    expect(meetUsDefaults({ config: CITY_SITES.esk.site }).kinds.hackathon.en).toBe('Young Inno Hack');
     expect(meetUsDefaults().kinds.hackathon.en).toBe('Young Inno Hack');
   });
 
-  it('shows the hero with RoboKidovation and Future InnoHack (5–12 December), the badge off until the CMS turns it on', async () => {
+  it('shows the 2026 season hero (IBK\'s) with RoboKidovation and Future InnoHack (5–12 December), the badge off until the CMS turns it on', async () => {
     const { heroDefaults, visiblePromo } = await import('../../content/sections/frame');
-    const hero = heroDefaults(VFI_SITE);
+    const hero = heroDefaults(VFI_SITE_2026);
     expect(hero.events.map((e) => [e.title.en, e.date.en, e.href])).toEqual([
       ['RoboKidovation', '5 DECEMBER', '/register?tab=competition'],
       ['Future InnoHack', '5–12 DECEMBER', '/register?tab=hackathon'],
@@ -234,15 +238,16 @@ describe('Future InnoHack pages, shared track data and programme section', () =>
   it('names both finals in the hero date boxes, the footer and the site description', async () => {
     const { heroDefaults } = await import('../../content/sections/frame');
     const { SITE_META } = await import('../../data/siteMeta');
-    const facts = heroDefaults(VFI_SITE).facts.map((f) => [f.label.en, f.value.en]);
+    // The 2026 season's hero and footer (IBK's); vfi's now show the completed season (network.test.ts).
+    const facts = heroDefaults(VFI_SITE_2026).facts.map((f) => [f.label.en, f.value.en]);
     expect(facts).toContainEqual(['ROBOKIDOVATION FINAL', '5 DECEMBER 2026']);
     expect(facts).toContainEqual(['FUTURE INNOHACK FINAL', '12 DECEMBER 2026']);
     expect(facts.map(([label]) => label)).not.toContain('FINAL DATE');
-    expect(VFI_SITE.footer.registerText.en).toContain('RoboKidovation on 5 December 2026');
-    expect(VFI_SITE.footer.registerText.en).toContain('Future InnoHack on 12 December 2026');
+    expect(VFI_SITE_2026.footer.registerText.en).toContain('RoboKidovation on 5 December 2026');
+    expect(VFI_SITE_2026.footer.registerText.en).toContain('Future InnoHack on 12 December 2026');
     expect(SITE_META.vfi.description).toContain('RoboKidovation final on 5 December 2026; Future InnoHack final on 12 December 2026.');
-    // Riga and Eskilstuna keep their own.
-    expect(CITY_SITES.riga.site.hero.facts).toContainEqual({ label: 'FINAL DATE', value: '6 FEBRUARY 2027' });
+    // Riga keeps its own: the planned school-level event at ISR.
+    expect(CITY_SITES.riga.site.hero.facts).toContainEqual({ label: 'SCHOOL-LEVEL EVENT (PLANNED)', value: '6 FEBRUARY 2027 · ISR' });
   });
 
   it('tells senders that guardians confirm by 12 December 2026 at 09:00 Swedish time', () => {

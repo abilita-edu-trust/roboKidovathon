@@ -99,7 +99,7 @@ const makeForm = (mentor: boolean): FormDef => ({
   intro: (ctx) =>
     mentor
       ? byDesign(ctx, ctx.L('Help student teams sharpen their ideas.', 'Hjälp elevlagen att vässa sina idéer.'), ctx.L('Support student teams and their projects. All fields are required.', 'Stötta elevlag och deras projekt. Alla fält är obligatoriska.'))
-      : ctx.site.intake.volunteer
+      : ctx.site.intake.volunteer?.intro
       ? pick(ctx.site.intake.volunteer.intro, ctx.lang)
       : byDesign(ctx, ctx.L(
           'Pick the events and roles that suit you.',

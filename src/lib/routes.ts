@@ -23,6 +23,7 @@ export const ROUTE_PATHS: Record<string, string> = {
   riga: '/riga',
   'riga-register': '/riga/register',
   'riga-ideas': '/riga/ideas',
+  'riga-events': '/riga/events',
   ibk: '/ibk',
   'ibk-register': '/ibk/register',
   'ibk-ideas': '/ibk/ideas',
@@ -42,7 +43,7 @@ export const ROUTE_PATHS: Record<string, string> = {
 const HOST_ROUTES: Record<string, string[]> = {
   'vxo.iniac.se': ['vxo', 'vxo-register', 'vxo-ideas'],
   'esk.iniac.se': ['esk', 'esk-register', 'esk-ideas'],
-  'riga.iniac.se': ['riga', 'riga-register', 'riga-ideas'],
+  'riga.iniac.se': ['riga', 'riga-register', 'riga-ideas', 'riga-events'],
   'indiskbarnklubb.se': ['ibk', 'ibk-register', 'ibk-ideas', 'ibk-guardian', 'ibk-privacy', 'ibk-winter-splash', 'ibk-winter-splash-privacy'],
   'www.indiskbarnklubb.se': ['ibk', 'ibk-register', 'ibk-ideas', 'ibk-guardian', 'ibk-privacy', 'ibk-winter-splash', 'ibk-winter-splash-privacy'],
 };
@@ -67,7 +68,7 @@ const normalizePath = (path: string) => (path.length > 1 ? path.replace(/\/+$/, 
 const SUB_PAGE = /^([a-z]+)\/([a-z0-9][a-z0-9-]{0,39})$/;
 export const isSubPageRoute = (route: string): boolean => {
   const m = SUB_PAGE.exec(route);
-  return Boolean(m && ROUTE_PATHS[`${m[1]}-register`] && !['register', 'ideas', 'guardian', 'privacy', 'winter-splash'].includes(m[2]));
+  return Boolean(m && ROUTE_PATHS[`${m[1]}-register`] && !['register', 'ideas', 'events', 'guardian', 'privacy', 'winter-splash'].includes(m[2]));
 };
 
 const resolvePath = (path: string): string => {
