@@ -143,7 +143,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   key={`${item.id}-${index}`}
                   href={hrefFor(item.id)}
                   onClick={(e) => handleLinkClick(e, item.id)}
-                  className={`relative px-2.5 2xl:px-3 py-1.5 text-xs font-sans font-medium tracking-wide whitespace-nowrap transition-all duration-200 ${
+                  className={`relative px-2 2xl:px-3 py-1.5 text-xs font-sans font-medium tracking-wide whitespace-nowrap transition-all duration-200 ${
                     isDarkHeader
                       ? isActive
                         ? 'text-[#0A1930] font-bold'
@@ -170,8 +170,11 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           {/* Action Button & Language Toggle (Right) */}
           <div className="hidden sm:flex items-center gap-2.5">
-            {/* Future Innovators regions (vfi and Riga only) */}
-            <RegionSwitch dark={isDarkHeader} />
+            {/* Future Innovators regions (vfi and Riga only). Next to the full menu it only fits on very wide screens;
+                below that it is in the mobile menu, and the menus link the other region (Riga 2027, Sweden 2026). */}
+            <div className="hidden min-[1800px]:block">
+              <RegionSwitch dark={isDarkHeader} />
+            </div>
             {/* Second language / English Language Switcher Pill */}
             <div
               className={`flex items-center p-0.5 transition-all duration-300 ${
@@ -221,9 +224,9 @@ export const Navbar: React.FC<NavbarProps> = ({
               onClick={(e) => handleLinkClick(e, nav.registerRoute)}
               className="btn-pill-lime text-xs font-black py-2.5 px-4 2xl:px-5 whitespace-nowrap transition-all duration-200 shadow-md flex items-center gap-2 group relative overflow-hidden"
             >
-              {/* The long label only fits next to the full menu on wide screens */}
-              <span className="2xl:hidden">{pickLang(nav.registerShort, language)}</span>
-              <span className="hidden 2xl:inline">{registerLabel}</span>
+              {/* The long label only fits next to the full menu and the region switch on very wide screens */}
+              <span className="min-[1800px]:hidden">{pickLang(nav.registerShort, language)}</span>
+              <span className="hidden min-[1800px]:inline">{registerLabel}</span>
               <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
             </motion.a>
           </div>
