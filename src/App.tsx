@@ -190,6 +190,7 @@ export function App() {
               <IntakeRegisterPage key={registerInitialTab ?? 'start'} initialTab={registerInitialTab} onNavigateHome={goHome} onNavigateVoting={goIdeas} />
             )}
             {page === 'ideas' && <IdeasVotingPage onNavigateHome={goHome} onNavigateSubmit={() => goRegister('submit-idea')} />}
+            {page === 'events' && <EventsPage go={goHref} onNavigateHome={goHome} />}
             {page === 'page' && <CityPage env={sectionEnv} page={pages.find((p) => p.path === path)} ready={ready} onNavigateHome={goHome} />}
             {page === 'guardian' && <GuardianConfirmPage onNavigateHome={goHome} />}
             {page === 'privacy' && <PrivacyNoticePage onNavigateHome={goHome} />}
@@ -304,12 +305,7 @@ export function App() {
 
         {currentRoute === 'events' && (
           <>
-            <EventsPage
-              onOpenRegister={() => handleNavigate('register')}
-              onBookWorkshop={() => handleNavigate('register', 'workshop')}
-              onNavigateVoting={() => handleNavigate('ideas')}
-              onNavigateHome={() => handleNavigate('future-innovators')}
-            />
+            <EventsPage go={goHref} onNavigateHome={() => handleNavigate('future-innovators')} />
             <section className="w-full bg-white px-4 sm:px-6 lg:px-10 pb-16">
               <div className="max-w-[1560px] mx-auto">
                 <ParticipationFees />

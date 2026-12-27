@@ -154,7 +154,7 @@ const FUTURE_INNOHACK_VENUES: VenueData[] = [
 
 export const experienceDefaults = (c: SiteConfig): ExperienceData => {
   const base = baseExperience(c);
-  if (!c.journey?.futureInnohack) return base;
+  if (!c.journey?.futureInnohack && !c.journey?.innohackTracks) return base;
   return {
     ...base,
     cards: [base.cards[0], futureInnohackCard(c)],

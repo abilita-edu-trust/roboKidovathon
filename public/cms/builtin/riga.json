@@ -31,7 +31,7 @@
      },
      {
       "label": {
-       "en": "Young InnoHack",
+       "en": "InnoHack",
        "lv": ""
       },
       "href": "/riga#journey-innohack"
@@ -41,14 +41,14 @@
        "en": "Events",
        "lv": "Pasākumi"
       },
-      "href": "/riga#choose-experience"
+      "href": "/riga/events"
      },
      {
       "label": {
-       "en": "Register",
-       "lv": "Reģistrācija"
+       "en": "Sweden 2026",
+       "lv": "Zviedrija 2026"
       },
-      "href": "/riga/register"
+      "href": "/riga#season-2026"
      },
      {
       "label": {
@@ -59,16 +59,16 @@
      }
     ],
     "registerLabel": {
-     "en": "REGISTER SCHOOL, ASSOCIATION OR TEAM",
-     "lv": "REĢISTRĒT SKOLU, BIEDRĪBU VAI KOMANDU"
+     "en": "REGISTER YOUR SCHOOL",
+     "lv": "REĢISTRĒT SKOLU"
     },
     "registerShort": {
      "en": "REGISTER",
      "lv": "REĢISTRĒTIES"
     },
     "season": {
-     "en": "Riga, Latvia · 2026–27 Season",
-     "lv": "Rīga, Latvija · 2026.–2027. gada sezona"
+     "en": "Riga, Latvia · 2027 programme",
+     "lv": "Rīga, Latvija · 2027. gada programma"
     }
    }
   },
@@ -78,8 +78,8 @@
    "visible": true,
    "data": {
     "badge": {
-     "en": "RIGA, LATVIA · FEBRUARY 2027",
-     "lv": "RĪGA, LATVIJA · 2027. GADA FEBRUĀRIS"
+     "en": "RIGA, LATVIA · 2027",
+     "lv": "RĪGA, LATVIJA · 2027"
     },
     "lines": [
      {
@@ -92,22 +92,22 @@
      }
     ],
     "intro": {
-     "en": "Two events. One mission. Inspiring the next generation of builders, creators and innovators.",
-     "lv": "Divi pasākumi. Viena misija. Iedvesmojam nākamo konstruktoru, radītāju un inovatoru paaudzi."
+     "en": "Three programmes for schools in Riga: robotics, ideas and innovation. Built on Future Innovators, which held three finals in Sweden in 2026.",
+     "lv": "Trīs programmas Rīgas skolām: robotika, idejas un inovācijas. Balstītas uz Future Innovators, kas 2026. gadā Zviedrijā aizvadīja trīs finālus."
     },
     "events": [
      {
       "date": {
-       "en": "6 FEBRUARY",
-       "lv": "6. FEBRUĀRIS"
+       "en": "6 FEBRUARY 2027 · PLANNED",
+       "lv": "2027. GADA 6. FEBRUĀRIS · PLĀNOTS"
       },
       "title": {
        "en": "RoboKidovation",
        "lv": ""
       },
       "kind": {
-       "en": "Robotics Competition",
-       "lv": "Robotikas sacensības"
+       "en": "School-level event · International School of Riga",
+       "lv": "Skolu līmeņa pasākums · Rīgas Starptautiskā skola"
       },
       "audience": {
        "en": "Grades 3–9",
@@ -117,43 +117,62 @@
      },
      {
       "date": {
-       "en": "12–13 FEBRUARY\nDATES TO BE CONFIRMED",
-       "lv": "12.–13. FEBRUĀRIS\nDATUMI TIKS PRECIZĒTI"
+       "en": "BOOK NOW",
+       "lv": "PIESAKIES TAGAD"
       },
       "title": {
-       "en": "Young Future InnoHack",
-       "lv": ""
+       "en": "School workshops",
+       "lv": "Skolu darbnīcas"
       },
       "kind": {
-       "en": "Innovation Hackathon",
-       "lv": "Inovāciju hakatons"
+       "en": "Robotics workshops and demos at your school",
+       "lv": "Robotikas darbnīcas un demonstrācijas jūsu skolā"
       },
       "audience": {
-       "en": "Students and young innovators",
-       "lv": "Skolēni un jaunie inovatori"
+       "en": "Riga schools",
+       "lv": "Rīgas skolas"
       },
-      "href": "/riga/register?tab=hackathon"
+      "href": "/riga/register?tab=workshop"
+     },
+     {
+      "date": {
+       "en": "UNDER DISCUSSION",
+       "lv": "TIEK APSPRIESTS"
+      },
+      "title": {
+       "en": "University Grand Finale",
+       "lv": "Universitātes lielais fināls"
+      },
+      "kind": {
+       "en": "Kid InnoHack and Young InnoHack",
+       "lv": "Kid InnoHack un Young InnoHack"
+      },
+      "audience": {
+       "en": "Date and venue to be confirmed",
+       "lv": "Datums un vieta tiks precizēti"
+      },
+      "href": "/riga#riga-2027"
      }
     ],
     "primary": {
      "label": {
-      "en": "Explore Both Programmes",
-      "lv": "Iepazīsti abas programmas"
+      "en": "Register your school",
+      "lv": "Reģistrēt savu skolu"
      },
-     "href": "/riga#choose-experience"
+     "href": "/riga/register"
     },
     "secondary": {
      "label": {
-      "en": "EXPLORE EVENTS",
-      "lv": "IEPAZĪT PASĀKUMUS"
+      "en": "OUR SWEDISH JOURNEY 2026",
+      "lv": "MŪSU CEĻŠ ZVIEDRIJĀ 2026"
      },
-     "href": "/riga#choose-experience"
+     "href": "/riga#season-2026"
     },
     "facts": [
      {
       "label": {
        "en": "GRADES",
-       "lv": ""
+       "lv": "KLASES"
       },
       "value": {
        "en": "1–9 + GYM",
@@ -163,7 +182,7 @@
      {
       "label": {
        "en": "ROBOTICS TRAINING",
-       "lv": ""
+       "lv": "ROBOTIKAS APMĀCĪBA"
       },
       "value": {
        "en": "20H STEM",
@@ -173,7 +192,7 @@
      {
       "label": {
        "en": "ARENA",
-       "lv": ""
+       "lv": "ARĒNA"
       },
       "value": {
        "en": "244 × 122 CM",
@@ -182,12 +201,22 @@
      },
      {
       "label": {
-       "en": "FINAL DATE",
-       "lv": ""
+       "en": "SCHOOL-LEVEL EVENT (PLANNED)",
+       "lv": "SKOLU LĪMEŅA PASĀKUMS (PLĀNOTS)"
       },
       "value": {
-       "en": "6 FEBRUARY 2027",
-       "lv": ""
+       "en": "6 FEBRUARY 2027 · ISR",
+       "lv": "2027. GADA 6. FEBRUĀRIS · ISR"
+      }
+     },
+     {
+      "label": {
+       "en": "UNIVERSITY GRAND FINALE",
+       "lv": "UNIVERSITĀTES LIELAIS FINĀLS"
+      },
+      "value": {
+       "en": "UNDER DISCUSSION",
+       "lv": "TIEK APSPRIESTS"
       }
      }
     ],
@@ -205,26 +234,91 @@
    }
   },
   {
+   "id": "riga-2027",
+   "type": "riga-2027",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "RIGA, LATVIA · 2027",
+     "lv": "RĪGA, LATVIJA · 2027"
+    },
+    "title": {
+     "en": "Riga Future Innovators 2027",
+     "lv": "Riga Future Innovators 2027"
+    },
+    "intro": {
+     "en": "The same three programmes, now for schools in Riga: a school-level RoboKidovation event at the International School of Riga, school workshops, and a University Grand Finale under discussion.",
+     "lv": "Tās pašas trīs programmas, tagad Rīgas skolām: RoboKidovation skolu līmeņa pasākums Rīgas Starptautiskajā skolā, skolu darbnīcas un universitātes lielais fināls, kas vēl tiek apspriests."
+    },
+    "programmesTitle": {
+     "en": "Three programmes",
+     "lv": "Trīs programmas"
+    },
+    "programmes": [
+     {
+      "id": "robo",
+      "status": {
+       "en": "Planned · 6 February 2027",
+       "lv": "Plānots · 2027. gada 6. februāris"
+      },
+      "text": {
+       "en": "Robotics for school teams: workshops, then a school-level competition at the International School of Riga.",
+       "lv": "Robotika skolu komandām: darbnīcas, pēc tam skolu līmeņa sacensības Rīgas Starptautiskajā skolā."
+      }
+     },
+     {
+      "id": "kid",
+      "status": {
+       "en": "Dates to be announced",
+       "lv": "Datumi tiks paziņoti"
+      },
+      "text": {
+       "en": "Children develop their own idea for a problem they care about.",
+       "lv": "Bērni izstrādā savu ideju problēmai, kas viņiem rūp."
+      }
+     },
+     {
+      "id": "young",
+      "status": {
+       "en": "University Grand Finale under discussion",
+       "lv": "Universitātes lielais fināls tiek apspriests"
+      },
+      "text": {
+       "en": "Students and young innovators solve real challenges with mentors.",
+       "lv": "Skolēni un jaunie inovatori kopā ar mentoriem risina reālus izaicinājumus."
+      }
+     }
+    ],
+    "registerSchool": {
+     "en": "Register your school",
+     "lv": "Reģistrēt savu skolu"
+    },
+    "bookWorkshop": {
+     "en": "Book a school workshop",
+     "lv": "Pieteikt skolas darbnīcu"
+    },
+    "partner": {
+     "en": "Partner, sponsor or mentor",
+     "lv": "Partneris, atbalstītājs vai mentors"
+    },
+    "visit": {
+     "en": "Visit Riga Future Innovators",
+     "lv": "Apmeklēt Riga Future Innovators"
+    }
+   }
+  },
+  {
    "id": "partners",
    "type": "partners",
    "visible": true,
    "data": {
     "logos": [
      {
-      "name": "Indisk BarnKlubb (IBK) Västerås",
-      "logo": "/ibk logo.png",
-      "role": {
-       "en": "Co-host",
-       "lv": ""
-      },
-      "href": "https://iniac.se"
-     },
-     {
       "name": "INIAC",
       "logo": "/iniac logo.png",
       "role": {
        "en": "Programme & Pedagogy Partner",
-       "lv": ""
+       "lv": "Programmas un pedagoģijas partneris"
       },
       "href": "https://iniac.se"
      },
@@ -232,26 +326,8 @@
       "name": "SkillSkolan",
       "logo": "/skillskolan logo.png",
       "role": {
-       "en": "Education Delivery Partner",
-       "lv": ""
-      },
-      "href": "https://iniac.se"
-     },
-     {
-      "name": "Blix",
-      "logo": "/blix a thon logo.png",
-      "role": {
-       "en": "Technology & Kit Partner",
-       "lv": ""
-      },
-      "href": "https://iniac.se"
-     },
-     {
-      "name": "ABF Västerås",
-      "logo": "/ibk-assets/abf.png",
-      "role": {
-       "en": "Venue Partner",
-       "lv": ""
+       "en": "Education & Technology Partner",
+       "lv": "Izglītības un tehnoloģiju partneris"
       },
       "href": "https://iniac.se"
      }
@@ -301,7 +377,7 @@
       "lv": ""
      },
      "hackathon": {
-      "en": "Young Inno Hack",
+      "en": "Future InnoHack",
       "lv": ""
      },
      "association": {
@@ -340,8 +416,8 @@
        "lv": ""
       },
       "dateLabel": {
-       "en": "5 December 2026",
-       "lv": ""
+       "en": "6 February 2027 · planned",
+       "lv": "2027. gada 6. februāris · plānots"
       },
       "accent": "blue",
       "audiences": [
@@ -364,7 +440,7 @@
          {
           "title": {
            "en": "Join a team",
-           "lv": ""
+           "lv": "Pievienojies komandai"
           },
           "description": {
            "en": "Team up with classmates or friends, or sign up alone and we find you a team.",
@@ -407,8 +483,8 @@
            "lv": ""
           },
           "description": {
-           "en": "Show your robot at MISV, Västerås on 5 December 2026.",
-           "lv": ""
+           "en": "Show your robot at the school-level event at the International School of Riga, planned for 6 February 2027.",
+           "lv": "Parādi savu robotu skolu līmeņa pasākumā Rīgas Starptautiskajā skolā, kas plānots 2027. gada 6. februārī."
           }
          }
         ],
@@ -420,7 +496,7 @@
         "imagePosition": "center",
         "benefitsHeading": {
          "en": "Why participate?",
-         "lv": ""
+         "lv": "Kāpēc piedalīties?"
         },
         "benefits": [
          {
@@ -506,8 +582,8 @@
            "lv": ""
           },
           "description": {
-           "en": "Cheer the team on at MISV, Västerås on 5 December 2026.",
-           "lv": ""
+           "en": "Cheer the team on at the International School of Riga, planned for 6 February 2027.",
+           "lv": "Atbalsti komandu Rīgas Starptautiskajā skolā – pasākums plānots 2027. gada 6. februārī."
           }
          }
         ],
@@ -519,7 +595,7 @@
         "imagePosition": "center",
         "benefitsHeading": {
          "en": "Why participate?",
-         "lv": ""
+         "lv": "Kāpēc piedalīties?"
         },
         "benefits": [
          {
@@ -555,8 +631,8 @@
          "lv": ""
         },
         "description": {
-         "en": "Lgr22-aligned workshops with kits and instructors, leading to an inter-school final for your best teams.",
-         "lv": ""
+         "en": "Curriculum-aligned workshops with kits and instructors, leading to an inter-school final for your best teams.",
+         "lv": "Mācību saturam atbilstošas darbnīcas ar komplektiem un instruktoriem, kas noslēdzas ar starpskolu finālu jūsu labākajām komandām."
         },
         "steps": [
          {
@@ -571,8 +647,8 @@
          },
          {
           "title": {
-           "en": "Plan with Lgr22",
-           "lv": ""
+           "en": "Plan with the curriculum",
+           "lv": "Plāno atbilstoši mācību saturam"
           },
           "description": {
            "en": "Link the sessions to technology and maths goals.",
@@ -595,8 +671,8 @@
            "lv": ""
           },
           "description": {
-           "en": "Teams compete in school on 12–25 November 2026.",
-           "lv": ""
+           "en": "Teams first compete in school; dates to be announced.",
+           "lv": "Vispirms komandas sacenšas skolā; datumi tiks paziņoti."
           }
          },
          {
@@ -605,8 +681,8 @@
            "lv": ""
           },
           "description": {
-           "en": "Up to 4 teams per school compete at MISV on 5 December 2026.",
-           "lv": ""
+           "en": "Your best teams compete at the International School of Riga, planned for 6 February 2027.",
+           "lv": "Jūsu labākās komandas sacenšas Rīgas Starptautiskajā skolā – pasākums plānots 2027. gada 6. februārī."
           }
          }
         ],
@@ -618,12 +694,12 @@
         "imagePosition": "center",
         "benefitsHeading": {
          "en": "Why participate?",
-         "lv": ""
+         "lv": "Kāpēc piedalīties?"
         },
         "benefits": [
          {
-          "en": "Connect learning to LGR22",
-          "lv": ""
+          "en": "Connect learning to the curriculum",
+          "lv": "Saisti mācīšanos ar mācību saturu"
          },
          {
           "en": "Bring practical STEM into classrooms",
@@ -647,315 +723,863 @@
      {
       "id": "innohack",
       "title": {
-       "en": "Young Future InnoHack",
+       "en": "Future InnoHack",
        "lv": ""
       },
       "subtitle": {
-       "en": "Innovation hackathon · Gymnasium to professionals",
-       "lv": ""
+       "en": "Two tracks. One opportunity to turn ideas into solutions.",
+       "lv": "Divi virzieni. Viena iespēja pārvērst idejas risinājumos."
       },
       "dateLabel": {
-       "en": "11–12 December 2026",
-       "lv": ""
+       "en": "Dates to be announced",
+       "lv": "Datumi tiks paziņoti"
       },
       "accent": "yellow",
-      "audiences": [
+      "audiences": [],
+      "tracks": [
        {
-        "id": "gymnasium",
-        "icon": "Lightbulb",
+        "id": "kid",
         "label": {
-         "en": "Gymnasium",
+         "en": "Kid InnoHack",
          "lv": ""
         },
-        "heading": {
-         "en": "Turn ideas into solutions",
-         "lv": ""
+        "eligibility": {
+         "en": "Grades 3–9",
+         "lv": "3.–9. klase"
         },
-        "description": {
-         "en": "Form a team, pick a real-world challenge and develop a solution you pitch to mentors and judges.",
-         "lv": ""
+        "summary": {
+         "en": "For grades 3–9. Sign up on your own or with up to three friends. We form teams of four, each team gets a challenge, and mentors help you build and present your solution. Dates, places and cost in Riga will be announced.",
+         "lv": "No 3. līdz 9. klasei. Piesakies viens pats vai kopā ar līdz trim draugiem. Mēs izveidojam četru dalībnieku komandas, katra komanda saņem izaicinājumu, un mentori palīdz izveidot un prezentēt risinājumu. Datumi, vietu skaits un dalības maksa Rīgā tiks paziņoti."
         },
-        "steps": [
+        "dateLabel": {
+         "en": "Dates to be announced",
+         "lv": "Datumi tiks paziņoti"
+        },
+        "venue": {
+         "en": "Riga · venue to be confirmed",
+         "lv": "Rīga · norises vieta tiks precizēta"
+        },
+        "highlights": [
          {
-          "title": {
-           "en": "Form your team",
-           "lv": ""
-          },
-          "description": {
-           "en": "Team up with classmates, or join alone and meet new teammates.",
-           "lv": ""
-          }
+          "en": "Grades 3–9",
+          "lv": "3.–9. klase"
          },
          {
-          "title": {
-           "en": "Choose a challenge",
-           "lv": ""
-          },
-          "description": {
-           "en": "Pick a challenge from schools, companies or the city.",
-           "lv": ""
-          }
+          "en": "Teams of four",
+          "lv": "Četru dalībnieku komandas"
          },
          {
-          "title": {
-           "en": "Brainstorm and plan",
-           "lv": ""
-          },
-          "description": {
-           "en": "Explore the problem and sketch possible solutions.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Build a prototype",
-           "lv": ""
-          },
-          "description": {
-           "en": "Develop your idea with help from mentors.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Pitch to the judges",
-           "lv": ""
-          },
-          "description": {
-           "en": "Present your solution on 11–12 December 2026.",
-           "lv": ""
-          }
+          "en": "Mentors at every checkpoint",
+          "lv": "Mentori katrā kontrolpunktā"
          }
         ],
         "image": "",
         "imageAlt": {
-         "en": "Upper-secondary students brainstorming ideas on sticky notes around a table",
-         "lv": ""
+         "en": "Children presenting their idea",
+         "lv": "Bērni prezentē savu ideju"
         },
-        "imagePosition": "center",
-        "benefitsHeading": {
-         "en": "Why participate?",
-         "lv": ""
+        "registrationOpen": false,
+        "closedMessage": {
+         "en": "Registration opens when the dates are announced",
+         "lv": "Reģistrācija tiks atvērta, kad būs paziņoti datumi"
         },
-        "benefits": [
+        "audiences": [
          {
-          "en": "Solve real-world challenges",
-          "lv": ""
-         },
-         {
-          "en": "Gain experience working in teams",
-          "lv": ""
-         },
-         {
-          "en": "Present ideas to mentors and judges",
-          "lv": ""
+          "id": "kids",
+          "icon": "Lightbulb",
+          "label": {
+           "en": "Kid InnoHack",
+           "lv": ""
+          },
+          "heading": {
+           "en": "Five sessions, one team, one solution",
+           "lv": "Piecas nodarbības, viena komanda, viens risinājums"
+          },
+          "description": {
+           "en": "You don’t need an idea to sign up. The challenges are revealed at the kickoff, and your team solves one of them together.",
+           "lv": "Lai pieteiktos, ideja nav vajadzīga. Izaicinājumus atklāj sākuma pasākumā, un tava komanda kopā risina vienu no tiem."
+          },
+          "steps": [
+           {
+            "title": {
+             "en": "Kickoff",
+             "lv": "Sākuma pasākums"
+            },
+            "description": {
+             "en": "Meet your team, get your challenge and learn NABC.",
+             "lv": "Iepazīsti savu komandu, saņem izaicinājumu un apgūsti NABC."
+            }
+           },
+           {
+            "title": {
+             "en": "Checkpoint 1",
+             "lv": "1. kontrolpunkts"
+            },
+            "description": {
+             "en": "Understand the problem and what the customer needs.",
+             "lv": "Izproti problēmu un to, kas vajadzīgs klientam."
+            }
+           },
+           {
+            "title": {
+             "en": "Checkpoint 2",
+             "lv": "2. kontrolpunkts"
+            },
+            "description": {
+             "en": "Show a sketch or first prototype, the benefits and what already exists.",
+             "lv": "Parādi skici vai pirmo prototipu, ieguvumus un to, kas jau pastāv."
+            }
+           },
+           {
+            "title": {
+             "en": "Checkpoint 3",
+             "lv": "3. kontrolpunkts"
+            },
+            "description": {
+             "en": "Practise your NABC pitch and get feedback from your mentor.",
+             "lv": "Trenē savu NABC prezentāciju un saņem mentora atsauksmes."
+            }
+           },
+           {
+            "title": {
+             "en": "Final",
+             "lv": "Fināls"
+            },
+            "description": {
+             "en": "Finish, present, and celebrate at the closing ceremony and awards.",
+             "lv": "Pabeidz darbu, prezentē un svini noslēguma ceremonijā un apbalvošanā."
+            }
+           }
+          ],
+          "imageAlt": {
+           "en": "Children explaining their idea to a mentor",
+           "lv": "Bērni skaidro savu ideju mentoram"
+          },
+          "benefits": [
+           {
+            "en": "Work in a real team",
+            "lv": "Strādā īstā komandā"
+           },
+           {
+            "en": "Learn to explain an idea with NABC",
+            "lv": "Iemācies izskaidrot ideju ar NABC"
+           },
+           {
+            "en": "Get help from mentors",
+            "lv": "Saņem mentoru palīdzību"
+           },
+           {
+            "en": "Present your idea at the final",
+            "lv": "Prezentē savu ideju finālā"
+           }
+          ],
+          "cta": {
+           "label": {
+            "en": "Register for Kid InnoHack",
+            "lv": "Reģistrēties Kid InnoHack"
+           },
+           "href": "/riga/register?tab=kid-innohack"
+          },
+          "secondaryCta": {
+           "label": {
+            "en": "",
+            "lv": ""
+           },
+           "href": ""
+          },
+          "image": "",
+          "imagePosition": "center",
+          "benefitsHeading": {
+           "en": "Why participate?",
+           "lv": "Kāpēc piedalīties?"
+          }
          }
         ],
-        "cta": {
-         "label": {
-          "en": "Register for the hackathon",
-          "lv": ""
+        "scheduleHeading": {
+         "en": "Kid InnoHack programme",
+         "lv": "Kid InnoHack programma"
+        },
+        "schedule": [
+         {
+          "date": {
+           "en": "Dates to be announced",
+           "lv": "Datumi tiks paziņoti"
+          },
+          "activity": {
+           "en": "Kickoff, three checkpoints and a final",
+           "lv": "Atklāšana, trīs starpposmi un fināls"
+          },
+          "detail": {
+           "en": "The Riga dates and venue will be announced here.",
+           "lv": "Rīgas datumi un norises vieta tiks paziņoti šeit."
+          }
+         }
+        ],
+        "challengesHeading": {
+         "en": "",
+         "lv": ""
+        },
+        "challengesNote": {
+         "en": "",
+         "lv": ""
+        },
+        "challenges": [],
+        "facts": [
+         {
+          "label": {
+           "en": "Who",
+           "lv": "Kam"
+          },
+          "value": {
+           "en": "Grades 3–9",
+           "lv": "3.–9. klase"
+          }
          },
-         "href": "/riga/register?tab=hackathon"
+         {
+          "label": {
+           "en": "Teams",
+           "lv": "Komandas"
+          },
+          "value": {
+           "en": "Teams of four",
+           "lv": "Četru dalībnieku komandas"
+          }
+         },
+         {
+          "label": {
+           "en": "Dates",
+           "lv": "Datumi"
+          },
+          "value": {
+           "en": "To be announced",
+           "lv": "Tiks paziņots"
+          }
+         }
+        ],
+        "sessionsHeading": {
+         "en": "The programme",
+         "lv": "Programma"
+        },
+        "sessions": [
+         {
+          "key": "s1",
+          "date": {
+           "en": "Date to be announced",
+           "lv": "Datums tiks paziņots"
+          },
+          "weekday": {
+           "en": "",
+           "lv": ""
+          },
+          "time": {
+           "en": "",
+           "lv": ""
+          },
+          "place": {
+           "en": "Riga",
+           "lv": "Rīga"
+          },
+          "online": false,
+          "title": {
+           "en": "Kickoff",
+           "lv": "Atklāšana"
+          },
+          "detail": {
+           "en": "The challenges are released and the teams are formed. You learn NABC and start to understand your problem.",
+           "lv": "Tiek paziņoti izaicinājumi un izveidotas komandas. Jūs apgūstat NABC un sākat izprast savu problēmu."
+          }
+         },
+         {
+          "key": "s2",
+          "date": {
+           "en": "Date to be announced",
+           "lv": "Datums tiks paziņots"
+          },
+          "weekday": {
+           "en": "",
+           "lv": ""
+          },
+          "time": {
+           "en": "",
+           "lv": ""
+          },
+          "place": {
+           "en": "Online",
+           "lv": "Tiešsaistē"
+          },
+          "online": true,
+          "title": {
+           "en": "Checkpoint 1",
+           "lv": "Starpposms 1"
+          },
+          "detail": {
+           "en": "Understand the problem and what the customer needs.",
+           "lv": "Izprotiet problēmu un to, kas vajadzīgs klientam."
+          }
+         },
+         {
+          "key": "s3",
+          "date": {
+           "en": "Date to be announced",
+           "lv": "Datums tiks paziņots"
+          },
+          "weekday": {
+           "en": "",
+           "lv": ""
+          },
+          "time": {
+           "en": "",
+           "lv": ""
+          },
+          "place": {
+           "en": "Online",
+           "lv": "Tiešsaistē"
+          },
+          "online": true,
+          "title": {
+           "en": "Checkpoint 2",
+           "lv": "Starpposms 2"
+          },
+          "detail": {
+           "en": "Show a sketch or a first prototype, the benefits, and what already exists.",
+           "lv": "Parādiet skici vai pirmo prototipu, ieguvumus un to, kas jau pastāv."
+          }
+         },
+         {
+          "key": "s4",
+          "date": {
+           "en": "Date to be announced",
+           "lv": "Datums tiks paziņots"
+          },
+          "weekday": {
+           "en": "",
+           "lv": ""
+          },
+          "time": {
+           "en": "",
+           "lv": ""
+          },
+          "place": {
+           "en": "Online",
+           "lv": "Tiešsaistē"
+          },
+          "online": true,
+          "title": {
+           "en": "Checkpoint 3",
+           "lv": "Starpposms 3"
+          },
+          "detail": {
+           "en": "Practise your NABC pitch, get feedback from your mentor and get ready for the final.",
+           "lv": "Trenējiet savu NABC prezentāciju, saņemiet mentora atsauksmes un sagatavojieties finālam."
+          }
+         },
+         {
+          "key": "s5",
+          "date": {
+           "en": "Date to be announced",
+           "lv": "Datums tiks paziņots"
+          },
+          "weekday": {
+           "en": "",
+           "lv": ""
+          },
+          "time": {
+           "en": "",
+           "lv": ""
+          },
+          "place": {
+           "en": "Riga",
+           "lv": "Rīga"
+          },
+          "online": false,
+          "title": {
+           "en": "Final",
+           "lv": "Fināls"
+          },
+          "detail": {
+           "en": "Finish your prototype and presentation, present your idea, then the closing ceremony and awards.",
+           "lv": "Pabeidziet prototipu un prezentāciju, prezentējiet savu ideju, pēc tam – noslēguma ceremonija un apbalvošana."
+          }
+         }
+        ],
+        "nabc": {
+         "heading": {
+          "en": "What is NABC?",
+          "lv": "Kas ir NABC?"
+         },
+         "intro": {
+          "en": "NABC is a simple way to explain an idea. Your team answers four questions, and together the answers become your pitch.",
+          "lv": "NABC ir vienkāršs veids, kā izskaidrot ideju. Jūsu komanda atbild uz četriem jautājumiem, un kopā atbildes kļūst par jūsu prezentāciju."
+         },
+         "exampleLabel": {
+          "en": "For example",
+          "lv": "Piemēram"
+         },
+         "parts": [
+          {
+           "letter": "N",
+           "word": {
+            "en": "Need",
+            "lv": "Vajadzība"
+           },
+           "question": {
+            "en": "Who has a problem, and why does it matter?",
+            "lv": "Kam ir problēma, un kāpēc tā ir svarīga?"
+           },
+           "example": {
+            "en": "Many pupils forget their PE kit at home.",
+            "lv": "Daudzi skolēni aizmirst sporta formu mājās."
+           }
+          },
+          {
+           "letter": "A",
+           "word": {
+            "en": "Approach",
+            "lv": "Pieeja"
+           },
+           "question": {
+            "en": "What is your idea for solving it?",
+            "lv": "Kā jūs to atrisinātu?"
+           },
+           "example": {
+            "en": "A reminder that pings the evening before PE.",
+            "lv": "Atgādinājums, kas pienāk vakarā pirms sporta stundas."
+           }
+          },
+          {
+           "letter": "B",
+           "word": {
+            "en": "Benefits",
+            "lv": "Ieguvumi"
+           },
+           "question": {
+            "en": "What gets better, and for whom?",
+            "lv": "Kas uzlabojas, un kam?"
+           },
+           "example": {
+            "en": "Nobody misses PE, and teachers save time.",
+            "lv": "Neviens nepalaiž garām sporta stundu, un skolotāji ietaupa laiku."
+           }
+          },
+          {
+           "letter": "C",
+           "word": {
+            "en": "Competition",
+            "lv": "Konkurence"
+           },
+           "question": {
+            "en": "What already exists, and why is your idea better?",
+            "lv": "Kas jau pastāv, un kāpēc jūsu ideja ir labāka?"
+           },
+           "example": {
+            "en": "A note on the fridge is easy to miss. Ours comes at the right time.",
+            "lv": "Zīmīti uz ledusskapja ir viegli nepamanīt. Mūsējais atgādinājums pienāk īstajā brīdī."
+           }
+          }
+         ]
         }
        },
        {
-        "id": "university",
-        "icon": "Code2",
+        "id": "young",
         "label": {
-         "en": "University",
+         "en": "Young InnoHack",
          "lv": ""
         },
-        "heading": {
-         "en": "Build and ship a digital solution",
-         "lv": ""
+        "eligibility": {
+         "en": "Gymnasium, University and Professionals",
+         "lv": "Ģimnāzija, universitāte un profesionāļi"
         },
-        "description": {
-         "en": "Code, design and prototype an app or service for a real challenge, together with mentors from industry.",
-         "lv": ""
+        "summary": {
+         "en": "For gymnasium and university students and professionals: a kickoff, teamwork with mentors, then a final where teams pitch to a jury. A University Grand Finale in Riga is under discussion; dates, venue and places will be announced.",
+         "lv": "Ģimnāzistiem, studentiem un profesionāļiem: atklāšana, komandas darbs ar mentoriem un fināls, kurā komandas prezentē risinājumu žūrijai. Tiek apspriests Universitātes lielais fināls Rīgā; datumi, norises vieta un vietu skaits tiks paziņoti."
         },
-        "steps": [
+        "dateLabel": {
+         "en": "University Grand Finale under discussion",
+         "lv": "Universitātes lielais fināls tiek apspriests"
+        },
+        "venue": {
+         "en": "Riga · date and venue to be confirmed",
+         "lv": "Rīga · datums un norises vieta tiks precizēti"
+        },
+        "highlights": [
          {
-          "title": {
-           "en": "Register your team",
-           "lv": ""
-          },
-          "description": {
-           "en": "Sign up as a team or on your own.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Pick a challenge",
-           "lv": ""
-          },
-          "description": {
-           "en": "Choose a problem set by companies and organisations.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Design the solution",
-           "lv": ""
-          },
-          "description": {
-           "en": "Map users, needs and the features that matter most.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Code a prototype",
-           "lv": ""
-          },
-          "description": {
-           "en": "Build a working demo with feedback from mentors.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Demo and pitch",
-           "lv": ""
-          },
-          "description": {
-           "en": "Show your prototype to the jury on 11–12 December 2026.",
-           "lv": ""
-          }
+          "en": "Gymnasium, University and Professionals",
+          "lv": "Ģimnāzija, universitāte un profesionāļi"
          }
         ],
         "image": "",
         "imageAlt": {
-         "en": "University students coding and prototyping an app together on laptops",
-         "lv": ""
+         "en": "Students and professionals working on a challenge",
+         "lv": "Studenti un profesionāļi strādā pie izaicinājuma"
         },
-        "imagePosition": "center",
-        "benefitsHeading": {
-         "en": "Why participate?",
-         "lv": ""
+        "registrationOpen": false,
+        "closedMessage": {
+         "en": "Registration opens when the dates are announced",
+         "lv": "Reģistrācija tiks atvērta, kad būs paziņoti datumi"
         },
-        "benefits": [
+        "audiences": [
          {
-          "en": "Develop practical portfolio projects",
-          "lv": ""
+          "id": "gymnasium",
+          "icon": "Lightbulb",
+          "label": {
+           "en": "Gymnasium",
+           "lv": "Ģimnāzija"
+          },
+          "heading": {
+           "en": "Turn ideas into solutions",
+           "lv": "Pārvērt idejas risinājumos"
+          },
+          "description": {
+           "en": "Register alone or with your team, pick two themes and build a solution you pitch to mentors and the jury.",
+           "lv": "Reģistrējies viens vai ar savu komandu, izvēlies divas tēmas un izveido risinājumu, ko prezentēsi mentoriem un žūrijai."
+          },
+          "steps": [
+           {
+            "title": {
+             "en": "Choose how you take part",
+             "lv": "Izvēlies, kā piedalīsies"
+            },
+            "description": {
+             "en": "How you can take part (on site or online) will be announced with the dates.",
+             "lv": "Dalības veids (klātienē vai tiešsaistē) tiks paziņots kopā ar datumiem."
+            }
+           },
+           {
+            "title": {
+             "en": "Join a team",
+             "lv": "Pievienojies komandai"
+            },
+            "description": {
+             "en": "Register alone and get allocated to a team, create a team, or join one with its code.",
+             "lv": "Reģistrējies viens un tiec iedalīts komandā, izveido komandu vai pievienojies esošai komandai ar tās kodu."
+            }
+           },
+           {
+            "title": {
+             "en": "Pick your themes",
+             "lv": "Izvēlies tēmas"
+            },
+            "description": {
+             "en": "Choose the themes you want to work on. The Riga themes will be announced with the dates.",
+             "lv": "Izvēlies tēmas, ar kurām vēlies strādāt. Rīgas tēmas tiks paziņotas kopā ar datumiem."
+            }
+           },
+           {
+            "title": {
+             "en": "Kick off and build",
+             "lv": "Sāc un veido"
+            },
+            "description": {
+             "en": "A kickoff, then teamwork with checkpoints and mentors.",
+             "lv": "Atklāšana, pēc tam komandas darbs ar starpposmiem un mentoriem."
+            }
+           },
+           {
+            "title": {
+             "en": "Pitch at the finale",
+             "lv": "Prezentē finālā"
+            },
+            "description": {
+             "en": "Pitch your solution to the jury at the final.",
+             "lv": "Prezentē savu risinājumu žūrijai finālā."
+            }
+           }
+          ],
+          "imageAlt": {
+           "en": "Upper-secondary students brainstorming ideas on sticky notes around a table",
+           "lv": "Vidusskolēni pie galda ģenerē idejas uz līmlapiņām"
+          },
+          "benefits": [
+           {
+            "en": "Solve real-world challenges",
+            "lv": "Risini reālus izaicinājumus"
+           },
+           {
+            "en": "Gain experience working in teams",
+            "lv": "Gūsti pieredzi darbā komandā"
+           },
+           {
+            "en": "Present ideas to mentors and judges",
+            "lv": "Prezentē idejas mentoriem un žūrijai"
+           }
+          ],
+          "cta": {
+           "label": {
+            "en": "Register for Young InnoHack",
+            "lv": "Reģistrēties Young InnoHack"
+           },
+           "href": "/riga/register?tab=young-innohack"
+          },
+          "image": "",
+          "imagePosition": "center",
+          "benefitsHeading": {
+           "en": "Why participate?",
+           "lv": "Kāpēc piedalīties?"
+          },
+          "secondaryCta": {
+           "label": {
+            "en": "",
+            "lv": ""
+           },
+           "href": ""
+          }
          },
          {
-          "en": "Collaborate with companies and mentors",
-          "lv": ""
+          "id": "university",
+          "icon": "Code2",
+          "label": {
+           "en": "University",
+           "lv": "Universitāte"
+          },
+          "heading": {
+           "en": "Build and ship a digital solution",
+           "lv": "Izveido un palaid digitālu risinājumu"
+          },
+          "description": {
+           "en": "Code, design and prototype an app or service for one of three themes, together with mentors from industry.",
+           "lv": "Programmē, projektē un veido prototipu lietotnei vai pakalpojumam vienā no trim tēmām kopā ar nozares mentoriem."
+          },
+          "steps": [
+           {
+            "title": {
+             "en": "Choose how you take part",
+             "lv": "Izvēlies, kā piedalīsies"
+            },
+            "description": {
+             "en": "How you can take part (on site or online) will be announced with the dates.",
+             "lv": "Dalības veids (klātienē vai tiešsaistē) tiks paziņots kopā ar datumiem."
+            }
+           },
+           {
+            "title": {
+             "en": "Join a team",
+             "lv": "Pievienojies komandai"
+            },
+            "description": {
+             "en": "Register alone and get allocated to a team, create a team, or join one with its code.",
+             "lv": "Reģistrējies viens un tiec iedalīts komandā, izveido komandu vai pievienojies esošai komandai ar tās kodu."
+            }
+           },
+           {
+            "title": {
+             "en": "Pick your themes",
+             "lv": "Izvēlies tēmas"
+            },
+            "description": {
+             "en": "Choose the themes you want to work on. The Riga themes will be announced with the dates.",
+             "lv": "Izvēlies tēmas, ar kurām vēlies strādāt. Rīgas tēmas tiks paziņotas kopā ar datumiem."
+            }
+           },
+           {
+            "title": {
+             "en": "Kick off and build",
+             "lv": "Sāc un veido"
+            },
+            "description": {
+             "en": "A kickoff, then teamwork with checkpoints and mentors.",
+             "lv": "Atklāšana, pēc tam komandas darbs ar starpposmiem un mentoriem."
+            }
+           },
+           {
+            "title": {
+             "en": "Pitch at the finale",
+             "lv": "Prezentē finālā"
+            },
+            "description": {
+             "en": "Pitch your solution to the jury at the final.",
+             "lv": "Prezentē savu risinājumu žūrijai finālā."
+            }
+           }
+          ],
+          "imageAlt": {
+           "en": "University students coding and prototyping an app together on laptops",
+           "lv": "Studenti klēpjdatoros kopā programmē un veido lietotnes prototipu"
+          },
+          "benefits": [
+           {
+            "en": "Develop practical portfolio projects",
+            "lv": "Izstrādā praktiskus projektus savam portfolio"
+           },
+           {
+            "en": "Collaborate with companies and mentors",
+            "lv": "Sadarbojies ar uzņēmumiem un mentoriem"
+           },
+           {
+            "en": "Build and demonstrate innovative solutions",
+            "lv": "Izveido un demonstrē inovatīvus risinājumus"
+           }
+          ],
+          "cta": {
+           "label": {
+            "en": "Register as a university team",
+            "lv": "Reģistrēties kā universitātes komanda"
+           },
+           "href": "/riga/register?tab=young-innohack"
+          },
+          "image": "",
+          "imagePosition": "center",
+          "benefitsHeading": {
+           "en": "Why participate?",
+           "lv": "Kāpēc piedalīties?"
+          },
+          "secondaryCta": {
+           "label": {
+            "en": "",
+            "lv": ""
+           },
+           "href": ""
+          }
          },
          {
-          "en": "Build and demonstrate innovative solutions",
-          "lv": ""
+          "id": "professionals",
+          "icon": "Handshake",
+          "label": {
+           "en": "Professionals",
+           "lv": "Profesionāļi"
+          },
+          "heading": {
+           "en": "Take part or mentor",
+           "lv": "Piedalies vai kļūsti par mentoru"
+          },
+          "description": {
+           "en": "Join a team and work on one of three themes yourself, or share your expertise as a mentor for the teams.",
+           "lv": "Pievienojies komandai un pats strādā pie vienas no trim tēmām vai dalies savā pieredzē kā komandu mentors."
+          },
+          "steps": [
+           {
+            "title": {
+             "en": "Choose your role",
+             "lv": "Izvēlies savu lomu"
+            },
+            "description": {
+             "en": "Take part in a team, or mentor the teams.",
+             "lv": "Piedalies komandā vai kļūsti par komandu mentoru."
+            }
+           },
+           {
+            "title": {
+             "en": "Join a team",
+             "lv": "Pievienojies komandai"
+            },
+            "description": {
+             "en": "Register alone and get allocated to a team, create a team, or join one with its code.",
+             "lv": "Reģistrējies viens un tiec iedalīts komandā, izveido komandu vai pievienojies esošai komandai ar tās kodu."
+            }
+           },
+           {
+            "title": {
+             "en": "Pick your themes",
+             "lv": "Izvēlies tēmas"
+            },
+            "description": {
+             "en": "Choose the themes you want to work on. The Riga themes will be announced with the dates.",
+             "lv": "Izvēlies tēmas, ar kurām vēlies strādāt. Rīgas tēmas tiks paziņotas kopā ar datumiem."
+            }
+           },
+           {
+            "title": {
+             "en": "Kick off and build",
+             "lv": "Sāc un veido"
+            },
+            "description": {
+             "en": "A kickoff, then teamwork with checkpoints and mentors.",
+             "lv": "Atklāšana, pēc tam komandas darbs ar starpposmiem un mentoriem."
+            }
+           },
+           {
+            "title": {
+             "en": "Pitch at the finale",
+             "lv": "Prezentē finālā"
+            },
+            "description": {
+             "en": "Pitch your solution to the jury at the final.",
+             "lv": "Prezentē savu risinājumu žūrijai finālā."
+            }
+           }
+          ],
+          "imageAlt": {
+           "en": "An industry mentor giving feedback to a student team during a pitch",
+           "lv": "Nozares mentors sniedz atgriezenisko saiti studentu komandai prezentācijas laikā"
+          },
+          "benefits": [
+           {
+            "en": "Apply your expertise to real challenges",
+            "lv": "Izmanto savas zināšanas reālu izaicinājumu risināšanā"
+           },
+           {
+            "en": "Mentor emerging talent",
+            "lv": "Atbalsti jaunos talantus kā mentors"
+           },
+           {
+            "en": "Discover new ideas and collaboration opportunities",
+            "lv": "Atklāj jaunas idejas un sadarbības iespējas"
+           }
+          ],
+          "cta": {
+           "label": {
+            "en": "Participate in Young InnoHack",
+            "lv": "Piedalīties Young InnoHack"
+           },
+           "href": "/riga/register?tab=young-innohack"
+          },
+          "secondaryCta": {
+           "label": {
+            "en": "Become a Mentor",
+            "lv": "Kļūsti par mentoru"
+           },
+           "href": "/riga/register?tab=mentor"
+          },
+          "image": "",
+          "imagePosition": "center",
+          "benefitsHeading": {
+           "en": "Why participate?",
+           "lv": "Kāpēc piedalīties?"
+          }
          }
         ],
-        "cta": {
-         "label": {
-          "en": "Register as a university team",
-          "lv": ""
-         },
-         "href": "/riga/register?tab=hackathon"
-        }
-       },
-       {
-        "id": "professionals",
-        "icon": "Handshake",
-        "label": {
-         "en": "Professionals",
-         "lv": ""
+        "scheduleHeading": {
+         "en": "Young InnoHack programme",
+         "lv": "Young InnoHack programma"
         },
-        "heading": {
-         "en": "Mentor the next generation",
-         "lv": ""
-        },
-        "description": {
-         "en": "Share your expertise: set a challenge, coach teams during the hackathon or join the jury.",
-         "lv": ""
-        },
-        "steps": [
+        "schedule": [
          {
-          "title": {
-           "en": "Choose your role",
-           "lv": ""
+          "date": {
+           "en": "Dates to be announced",
+           "lv": "Datumi tiks paziņoti"
           },
-          "description": {
-           "en": "Mentor, challenge owner or judge.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Share a challenge",
-           "lv": ""
+          "activity": {
+           "en": "Kickoff, teamwork with mentors and the final",
+           "lv": "Atklāšana, komandas darbs ar mentoriem un fināls"
           },
-          "description": {
-           "en": "Bring a real problem from your organisation.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Meet the teams",
-           "lv": ""
-          },
-          "description": {
-           "en": "Get to know the participants and their ideas.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Coach and give feedback",
-           "lv": ""
-          },
-          "description": {
-           "en": "Help teams sharpen their solutions during the event.",
-           "lv": ""
-          }
-         },
-         {
-          "title": {
-           "en": "Evaluate the pitches",
-           "lv": ""
-          },
-          "description": {
-           "en": "Judge the final presentations on 11–12 December 2026.",
-           "lv": ""
+          "detail": {
+           "en": "A University Grand Finale in Riga is under discussion. Dates and venue will be announced here.",
+           "lv": "Tiek apspriests Universitātes lielais fināls Rīgā. Datumi un norises vieta tiks paziņoti šeit."
           }
          }
         ],
-        "image": "",
-        "imageAlt": {
-         "en": "An industry mentor giving feedback to a student team during a pitch",
-         "lv": ""
+        "challengesHeading": {
+         "en": "Innovation themes",
+         "lv": "Inovāciju tēmas"
         },
-        "imagePosition": "center",
-        "benefitsHeading": {
-         "en": "Why participate?",
-         "lv": ""
+        "challengesNote": {
+         "en": "The Riga themes will be announced with the dates.",
+         "lv": "Rīgas tēmas tiks paziņotas kopā ar datumiem."
         },
-        "benefits": [
+        "challenges": [
          {
-          "en": "Mentor emerging talent",
-          "lv": ""
-         },
-         {
-          "en": "Contribute industry challenges",
-          "lv": ""
-         },
-         {
-          "en": "Discover new ideas and collaboration opportunities",
-          "lv": ""
+          "visible": false,
+          "company": "",
+          "logo": "",
+          "title": {
+           "en": "",
+           "lv": ""
+          },
+          "problem": {
+           "en": "",
+           "lv": ""
+          }
          }
-        ],
-        "cta": {
-         "label": {
-          "en": "Become a mentor",
-          "lv": "Kļūsti par mentoru"
-         },
-         "href": "/riga/register?tab=mentor"
-        }
+        ]
        }
       ]
      }
@@ -988,18 +1612,28 @@
        "lv": ""
       },
       "value": {
-       "en": "6 February 2027 (International School of Riga)",
-       "lv": ""
+       "en": "6 February 2027, school-level event (planned, International School of Riga)",
+       "lv": "2027. gada 6. februāris, skolu līmeņa pasākums (plānots, Rīgas Starptautiskā skola)"
       }
      },
      {
       "label": {
-       "en": "Young Inno Hack",
+       "en": "Kid InnoHack",
        "lv": ""
       },
       "value": {
-       "en": "12–13 February 2027 (dates and venue to be confirmed)",
+       "en": "Dates to be announced",
+       "lv": "Datumi tiks paziņoti"
+      }
+     },
+     {
+      "label": {
+       "en": "Young InnoHack",
        "lv": ""
+      },
+      "value": {
+       "en": "University Grand Finale under discussion",
+       "lv": "Universitātes lielais fināls tiek apspriests"
       }
      }
     ],
@@ -1103,8 +1737,8 @@
          "lv": ""
         },
         "desc": {
-         "en": "Compete in the Final on 6 February 2027 in Riga.",
-         "lv": ""
+         "en": "Compete in the Final on 6 February 2027 at the International School of Riga (planned).",
+         "lv": "Sacenties finālā 2027. gada 6. februārī Rīgas Starptautiskajā skolā (plānots)."
         },
         "badge": {
          "en": "Arena Showdown",
@@ -1208,8 +1842,8 @@
          "lv": ""
         },
         "desc": {
-         "en": "Attend the Final on 6 February 2027 in Riga and celebrate student achievements.",
-         "lv": ""
+         "en": "Attend the Final on 6 February 2027 at the International School of Riga (planned) and celebrate student achievements.",
+         "lv": "Apmeklē finālu 2027. gada 6. februārī Rīgas Starptautiskajā skolā (plānots) un svini skolēnu sasniegumus."
         },
         "badge": {
          "en": "Family Friendly",
@@ -1229,12 +1863,12 @@
        "lv": ""
       },
       "summary": {
-       "en": "Lgr22 curriculum-aligned robotics demos and 20-hour STEM workshops delivered straight to your school.",
-       "lv": ""
+       "en": "Curriculum-aligned robotics demos and 20-hour STEM workshops delivered straight to your school.",
+       "lv": "Mācību saturam atbilstošas robotikas demonstrācijas un 20 stundu STEM darbnīcas tieši jūsu skolā."
       },
       "eligibility": {
-       "en": "Primary, Middle, and Secondary schools, and educational associations across Sweden.",
-       "lv": ""
+       "en": "Primary, middle and secondary schools, and educational associations.",
+       "lv": "Sākumskolas, pamatskolas un vidusskolas, kā arī izglītības biedrības."
       },
       "cta": {
        "label": {
@@ -1261,8 +1895,8 @@
          "lv": ""
         },
         "badge": {
-         "en": "Lgr22 Aligned",
-         "lv": ""
+         "en": "Curriculum aligned",
+         "lv": "Atbilst mācību saturam"
         }
        },
        {
@@ -1313,8 +1947,8 @@
          "lv": ""
         },
         "desc": {
-         "en": "Up to 4 teams per school or association qualify for the Final on 6 February 2027 in Riga.",
-         "lv": ""
+         "en": "Up to 4 teams per school or association qualify for the Final on 6 February 2027 at the International School of Riga (planned).",
+         "lv": "Līdz 4 komandām no katras skolas vai biedrības kvalificējas finālam 2027. gada 6. februārī Rīgas Starptautiskajā skolā (plānots)."
         },
         "badge": {
          "en": "School Glory",
@@ -1361,38 +1995,38 @@
     "banner": "",
     "categoriesLabel": {
      "en": "RoboKidovation categories",
-     "lv": ""
+     "lv": "RoboKidovation kategorijas"
     },
     "categories": [],
     "finalLabel": {
      "en": "Final day",
-     "lv": ""
+     "lv": "Fināla diena"
     },
     "roboFinal": {
      "date": {
-      "en": "5 December 2026",
-      "lv": ""
+      "en": "6 February 2027 · planned",
+      "lv": "2027. gada 6. februāris · plānots"
      },
      "venue": {
-      "en": "MISV, Västerås",
-      "lv": ""
+      "en": "International School of Riga (ISR)",
+      "lv": "Rīgas Starptautiskā skola (ISR)"
      },
      "cta": {
       "label": {
        "en": "Categories and rules",
-       "lv": ""
+       "lv": "Kategorijas un noteikumi"
       },
       "href": "/riga#teams-final-day"
      }
     },
     "hackFinal": {
      "date": {
-      "en": "12 December 2026",
-      "lv": ""
+      "en": "Under discussion",
+      "lv": "Tiek apspriests"
      },
      "venue": {
-      "en": "Mälardalen University, Västerås",
-      "lv": ""
+      "en": "University Grand Finale · Riga",
+      "lv": "Universitātes lielais fināls · Rīga"
      }
     },
     "trackPanels": [
@@ -1401,15 +2035,15 @@
       "icon": "Users",
       "description": {
        "en": "Your own idea for a problem you care about.",
-       "lv": ""
+       "lv": "Tava ideja problēmai, kas tev rūp."
       }
      },
      {
       "id": "young",
       "icon": "GraduationCap",
       "description": {
-       "en": "Solve one of six company challenges, alone or in a team.",
-       "lv": ""
+       "en": "Solve a real challenge, alone or in a team.",
+       "lv": "Atrisini reālu izaicinājumu – viens pats vai komandā."
       }
      }
     ],
@@ -1451,8 +2085,8 @@
          "lv": ""
         },
         "date": {
-         "en": "1–14 October 2026",
-         "lv": ""
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
         },
         "highlight": false
        },
@@ -1467,8 +2101,8 @@
          "lv": ""
         },
         "date": {
-         "en": "15–28 October 2026",
-         "lv": ""
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
         },
         "highlight": false
        },
@@ -1483,8 +2117,8 @@
          "lv": ""
         },
         "date": {
-         "en": "29 October – 11 November 2026",
-         "lv": ""
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
         },
         "highlight": false
        },
@@ -1499,8 +2133,8 @@
          "lv": ""
         },
         "date": {
-         "en": "12–25 November 2026",
-         "lv": ""
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
         },
         "highlight": false
        },
@@ -1515,31 +2149,31 @@
          "lv": ""
         },
         "date": {
-         "en": "26 November – 4 December 2026",
-         "lv": ""
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
         },
         "highlight": false
        },
        {
         "icon": "Trophy",
         "title": {
-         "en": "Västerås Future Innovators Final",
-         "lv": ""
+         "en": "Riga school-level event",
+         "lv": "Rīgas skolu līmeņa pasākums"
         },
         "subtitle": {
          "en": "Compete, showcase & celebrate innovation",
          "lv": ""
         },
         "date": {
-         "en": "5 December 2026",
-         "lv": ""
+         "en": "6 February 2027 · planned",
+         "lv": "2027. gada 6. februāris · plānots"
         },
         "highlight": true
        }
       ],
       "callout": {
-       "en": "From school workshops and internal competitions, up to **4 teams** from each participating school or association qualify for the Västerås RoboKidovation Final on **5 December 2026**.",
-       "lv": ""
+       "en": "From school workshops and internal competitions, the best teams go on to the school-level event at the International School of Riga, planned for **6 February 2027**.",
+       "lv": "Pēc skolu darbnīcām un iekšējām sacensībām labākās komandas piedalās skolu līmeņa pasākumā Rīgas Starptautiskajā skolā, kas plānots **2027. gada 6. februārī**."
       },
       "cta": {
        "label": {
@@ -1560,135 +2194,38 @@
       "theme": "hack",
       "icon": "Lightbulb",
       "title": {
-       "en": "Young Inno Hack",
+       "en": "Future InnoHack",
        "lv": ""
       },
       "tagline": {
        "en": "IDEAS TODAY. A BRIGHTER TOMORROW.",
-       "lv": ""
+       "lv": "IDEJAS ŠODIEN. GAIŠĀKA NĀKOTNE."
       },
       "intro": [
        {
-        "en": "An innovation challenge solving real-world problems.",
-        "lv": ""
+        "en": "An innovation programme with two tracks.",
+        "lv": "Inovāciju programma ar diviem virzieniem."
        },
        {
-        "en": "Develop a concept and pitch to the jury.",
-        "lv": ""
+        "en": "Kid InnoHack: grades 3–9, in teams of four. Dates to be announced.",
+        "lv": "Kid InnoHack: 3.–9. klase, četru dalībnieku komandās. Datumi tiks paziņoti."
        },
        {
-        "en": "Basic: grades 7–9 · Medium: gymnasiet · Advanced: university students.",
-        "lv": ""
+        "en": "Young InnoHack: gymnasium, university and professionals. A University Grand Finale is under discussion.",
+        "lv": "Young InnoHack: ģimnāzisti, studenti un profesionāļi. Tiek apspriests Universitātes lielais fināls."
        }
       ],
-      "steps": [
-       {
-        "icon": "Compass",
-        "title": {
-         "en": "Listen",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "Collect ideas from schools",
-         "lv": ""
-        },
-        "date": {
-         "en": "1–20 November 2026",
-         "lv": ""
-        },
-        "highlight": false
-       },
-       {
-        "icon": "Search",
-        "title": {
-         "en": "Select",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "Identify key challenges",
-         "lv": ""
-        },
-        "date": {
-         "en": "20–25 November 2026",
-         "lv": ""
-        },
-        "highlight": false
-       },
-       {
-        "icon": "UserPlus",
-        "title": {
-         "en": "Connect",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "Form mixed teams with mentors",
-         "lv": ""
-        },
-        "date": {
-         "en": "25–30 November 2026",
-         "lv": ""
-        },
-        "highlight": false
-       },
-       {
-        "icon": "Layers",
-        "title": {
-         "en": "Build",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "Turn ideas into a prototype",
-         "lv": ""
-        },
-        "date": {
-         "en": "1–7 December 2026",
-         "lv": ""
-        },
-        "highlight": false
-       },
-       {
-        "icon": "LineChart",
-        "title": {
-         "en": "Prepare Pitch",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "Refine your solution and pitch",
-         "lv": ""
-        },
-        "date": {
-         "en": "11 December 2026",
-         "lv": ""
-        },
-        "highlight": false
-       },
-       {
-        "icon": "Rocket",
-        "title": {
-         "en": "Demonstrate",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "Present to the jury and win",
-         "lv": ""
-        },
-        "date": {
-         "en": "12 December 2026",
-         "lv": ""
-        },
-        "highlight": true
-       }
-      ],
+      "steps": [],
       "callout": {
-       "en": "Students work on real-world challenges around science, technology, sustainability and innovation. The final presentations take place on **11–12 December 2026**.",
-       "lv": ""
+       "en": "A **University Grand Finale** in Riga is under discussion. Dates and venue will be announced.",
+       "lv": "Tiek apspriests **Universitātes lielais fināls** Rīgā. Datumi un norises vieta tiks paziņoti."
       },
       "cta": {
        "label": {
-        "en": "EXPLORE TRACK",
-        "lv": "IEPAZĪT VIRZIENU"
+        "en": "SEE THE STEPS",
+        "lv": "SKATĪT SOĻUS"
        },
-       "href": "/workflow"
+       "href": "/riga#journey-innohack"
       },
       "register": {
        "label": {
@@ -1702,48 +2239,32 @@
     "venues": [
      {
       "label": {
-       "en": "RoboKidovation Final Venue",
-       "lv": ""
+       "en": "RoboKidovation · school-level event (planned)",
+       "lv": "RoboKidovation · skolu līmeņa pasākums (plānots)"
       },
       "name": {
-       "en": "MISV",
-       "lv": ""
+       "en": "International School of Riga (ISR)",
+       "lv": "Rīgas Starptautiskā skola (ISR)"
       },
       "detail": {
-       "en": "Mälardalen International School Västerås",
-       "lv": ""
+       "en": "6 February 2027 · planned",
+       "lv": "2027. gada 6. februāris · plānots"
       },
-      "image": "/venue.png",
+      "image": "",
       "theme": "robo"
      },
      {
       "label": {
-       "en": "Young Inno Hack Opening AW",
-       "lv": ""
+       "en": "Future InnoHack · University Grand Finale",
+       "lv": "Future InnoHack · Universitātes lielais fināls"
       },
       "name": {
-       "en": "TBD",
-       "lv": ""
+       "en": "To be confirmed",
+       "lv": "Tiks precizēts"
       },
       "detail": {
-       "en": "Opening After Work · venue to be announced",
-       "lv": ""
-      },
-      "image": "",
-      "theme": "hack"
-     },
-     {
-      "label": {
-       "en": "Young Inno Hack Final Venue",
-       "lv": ""
-      },
-      "name": {
-       "en": "TBC",
-       "lv": ""
-      },
-      "detail": {
-       "en": "Venue to be confirmed",
-       "lv": ""
+       "en": "University Grand Finale under discussion",
+       "lv": "Universitātes lielais fināls tiek apspriests"
       },
       "image": "",
       "theme": "hack"
@@ -1754,17 +2275,128 @@
      "lv": ""
     },
     "stripLeft": {
-     "en": "// VÄSTERÅS FUTURE INNOVATORS 2026",
-     "lv": ""
+     "en": "// RIGA FUTURE INNOVATORS 2027",
+     "lv": "// RĪGA FUTURE INNOVATORS 2027"
     },
     "stripMiddle": {
      "en": "Students Today. A Brighter Tomorrow.",
      "lv": ""
     },
     "stripRight": {
-     "en": "VÄSTERÅS | 5 & 11–12 DECEMBER 2026",
-     "lv": ""
+     "en": "RIGA, LATVIA | 2027",
+     "lv": "RĪGA, LATVIJA | 2027"
     }
+   }
+  },
+  {
+   "id": "season-2026",
+   "type": "season-2026",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "OUR SWEDISH JOURNEY · 2026",
+     "lv": "MŪSU CEĻŠ ZVIEDRIJĀ · 2026"
+    },
+    "title": {
+     "en": "Future Innovators 2026 in Sweden",
+     "lv": "Future Innovators 2026 Zviedrijā"
+    },
+    "intro": {
+     "en": "Before Riga, Future Innovators ran in Sweden. These three events took place in Eskilstuna and Västerås, Sweden, with Swedish schools, venues and partners.",
+     "lv": "Pirms Rīgas Future Innovators norisinājās Zviedrijā. Šie trīs pasākumi notika Eskilstunā un Vesterosā, Zviedrijā, ar Zviedrijas skolām, norises vietām un partneriem."
+    },
+    "galleryTitle": {
+     "en": "Highlights",
+     "lv": "Spilgtākie mirkļi"
+    },
+    "galleryEmpty": {
+     "en": "Approved photos and videos from the 2026 events will appear here.",
+     "lv": "Šeit būs redzami apstiprināti 2026. gada pasākumu foto un video."
+    },
+    "gallery": [
+     {
+      "title": {
+       "en": "",
+       "lv": ""
+      },
+      "caption": {
+       "en": "",
+       "lv": ""
+      },
+      "image": "",
+      "video": "",
+      "approved": false
+     }
+    ],
+    "watchVideo": {
+     "en": "Watch the video",
+     "lv": "Skatīties video"
+    }
+   }
+  },
+  {
+   "id": "opportunities",
+   "type": "opportunities",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "GET INVOLVED · RIGA 2027",
+     "lv": "IESAISTIES · RĪGA 2027"
+    },
+    "title": {
+     "en": "Opportunities",
+     "lv": "Iespējas"
+    },
+    "links": [
+     {
+      "icon": "School",
+      "title": {
+       "en": "Schools",
+       "lv": "Skolas"
+      },
+      "text": {
+       "en": "Book a robotics workshop or demo, then bring your teams to RoboKidovation.",
+       "lv": "Piesakiet robotikas darbnīcu vai demonstrāciju un pēc tam vediet savas komandas uz RoboKidovation."
+      },
+      "href": "/riga/register?tab=workshop"
+     },
+     {
+      "icon": "GraduationCap",
+      "title": {
+       "en": "Universities",
+       "lv": "Universitātes"
+      },
+      "text": {
+       "en": "A University Grand Finale is under discussion. Host it, or bring student mentors.",
+       "lv": "Tiek apspriests universitātes lielais fināls. Uzņemiet to vai iesaistiet studentus kā mentorus."
+      },
+      "href": "/riga/register?tab=partner"
+     },
+     {
+      "icon": "Handshake",
+      "title": {
+       "en": "Sponsors",
+       "lv": "Atbalstītāji"
+      },
+      "text": {
+       "en": "Support robotics kits for schools, prizes or an event day.",
+       "lv": "Atbalstiet robotikas komplektus skolām, balvas vai pasākuma dienu."
+      },
+      "href": "/riga/register?tab=partner"
+     },
+     {
+      "icon": "Lightbulb",
+      "title": {
+       "en": "Industry and mentors",
+       "lv": "Nozare un mentori"
+      },
+      "text": {
+       "en": "Bring a real challenge for the InnoHack teams, or mentor them.",
+       "lv": "Piedāvājiet reālu izaicinājumu InnoHack komandām vai kļūstiet par to mentoru."
+      },
+      "href": "/riga/register?tab=mentor"
+     }
+    ]
    }
   },
   {
@@ -1773,8 +2405,8 @@
    "visible": true,
    "data": {
     "eyebrow": {
-     "en": "RoboKidovation 2026",
-     "lv": ""
+     "en": "RoboKidovation Riga 2027",
+     "lv": "RoboKidovation Rīga 2027"
     },
     "title": {
      "en": "Categories, teams & final day",
@@ -1782,7 +2414,7 @@
     },
     "postersTitle": {
      "en": "Build & Play, Junior Robo Sprint and Senior Robo Sprint",
-     "lv": ""
+     "lv": "Build & Play, Junior Robo Sprint un Senior Robo Sprint"
     },
     "posters": [],
     "codingLabel": {
@@ -1896,7 +2528,7 @@
       },
       "grades": {
        "en": "Gymnasium",
-       "lv": ""
+       "lv": "Ģimnāzija"
       },
       "focus": {
        "en": "Programmable/autonomous robot",
@@ -1949,12 +2581,12 @@
      {
       "icon": "CalendarDays",
       "value": {
-       "en": "Teams form in Nov, week 1",
-       "lv": ""
+       "en": "Teams form at the first workshop",
+       "lv": "Komandas veidojas pirmajā darbnīcā"
       },
       "text": {
-       "en": "At the first workshop, balanced by age, experience and gender.",
-       "lv": ""
+       "en": "Balanced by age, experience and gender.",
+       "lv": "Līdzsvarotas pēc vecuma, pieredzes un dzimuma."
       }
      },
      {
@@ -2046,8 +2678,8 @@
       "lv": ""
      },
      {
-      "en": "Teams will be formed during the first workshop in the first week of November.",
-      "lv": ""
+      "en": "Teams will be formed during the first workshop.",
+      "lv": "Komandas tiks izveidotas pirmās darbnīcas laikā."
      },
      {
       "en": "Where possible, teams should be balanced by age/grade level, experience and gender. Students from different schools can be placed in the same team if needed.",
@@ -2217,15 +2849,15 @@
     },
     "closedTitle": {
      "en": "Ideas of Young Minds",
-     "lv": ""
+     "lv": "Jauno prātu idejas"
     },
     "closedIntro": {
      "en": "Public voting has closed. These are the published ideas with their final votes.",
-     "lv": ""
+     "lv": "Publiskā balsošana ir noslēgusies. Šeit ir publicētās idejas ar galīgo balsu skaitu."
     },
     "votingClosed": {
      "en": "Voting closed",
-     "lv": ""
+     "lv": "Balsošana noslēgusies"
     },
     "submitButton": {
      "en": "+ Submit Idea",
@@ -2245,7 +2877,7 @@
     },
     "filterAll": {
      "en": "All Ideas",
-     "lv": ""
+     "lv": "Visas idejas"
     },
     "filterKid": {
      "en": "Kid InnoHack",
@@ -2261,7 +2893,7 @@
     },
     "solutionLabel": {
      "en": "Solution",
-     "lv": ""
+     "lv": "Risinājums"
     },
     "loading": {
      "en": "Loading young minds' ideas...",
@@ -2413,8 +3045,8 @@
      "lv": ""
     },
     "description": {
-     "en": "Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Hosted by INIAC and SkillSkolan, with Blix as technology and kit partner.",
-     "lv": "Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC un SkillSkolan, tehnoloģiju un komplektu partneris – Blix."
+     "en": "Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Organised by INIAC, with SkillSkolan as education and technology partner.",
+     "lv": "Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC, izglītības un tehnoloģiju partneris – SkillSkolan."
     },
     "location": {
      "en": "RIGA, LATVIA",
@@ -2445,10 +3077,24 @@
      },
      {
       "label": {
-       "en": "Young InnoHack",
+       "en": "Kid & Young InnoHack",
        "lv": ""
       },
       "href": "/riga#journey-innohack"
+     },
+     {
+      "label": {
+       "en": "Events",
+       "lv": "Pasākumi"
+      },
+      "href": "/riga/events"
+     },
+     {
+      "label": {
+       "en": "Sweden 2026",
+       "lv": "Zviedrija 2026"
+      },
+      "href": "/riga#season-2026"
      },
      {
       "label": {
@@ -2501,13 +3147,13 @@
      "lv": "REĢISTRĒTIES"
     },
     "registerText": {
-     "en": "Registration is open for schools, associations and independent teams ahead of the 6 February 2027 Final.",
-     "lv": "Reģistrācija ir atvērta skolām, biedrībām un neatkarīgām komandām – fināls notiks 2027. gada 6. februārī."
+     "en": "Schools in Riga can register now. Planned: a school-level RoboKidovation event on 6 February 2027 at the International School of Riga.",
+     "lv": "Rīgas skolas var reģistrēties jau tagad. Plānots: RoboKidovation skolu līmeņa pasākums 2027. gada 6. februārī Rīgas Starptautiskajā skolā."
     },
     "register": {
      "label": {
-      "en": "REGISTER SCHOOL, ASSOCIATION OR TEAM",
-      "lv": "REĢISTRĒT SKOLU, BIEDRĪBU VAI KOMANDU"
+      "en": "REGISTER YOUR SCHOOL",
+      "lv": "REĢISTRĒT SKOLU"
      },
      "href": "/riga/register"
     },

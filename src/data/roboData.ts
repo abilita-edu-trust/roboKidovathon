@@ -132,8 +132,8 @@ export const STATS_DATA = [
 export const PARTNER_LOGOS: PartnerLogo[] = [
   { name: 'Indisk BarnKlubb (IBK) Västerås', file: '/ibk logo.png', role: 'Co-host', url: 'https://iniac.se' },
   { name: 'INIAC', file: '/iniac logo.png', role: 'Programme & Pedagogy Partner', url: 'https://iniac.se' },
-  { name: 'SkillSkolan', file: '/skillskolan logo.png', role: 'Education Delivery Partner', url: 'https://iniac.se' },
-  { name: 'Blix', file: '/blix a thon logo.png', role: 'Technology & Kit Partner', url: 'https://iniac.se' },
+  { name: 'SkillSkolan', file: '/skillskolan logo.png', role: 'Education & Technology Partner', url: 'https://iniac.se' },
+  { name: 'Blix', file: '/blix a thon logo.png', role: 'Robotics-Kit Partner', url: 'https://iniac.se' },
   { name: 'ABF Västerås', file: '/ibk-assets/abf.png', role: 'Venue Partner', url: 'https://iniac.se' },
 ];
 
@@ -548,7 +548,7 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     id: 'faq-7',
     question: 'Where does this competition format come from?',
-    answer: 'The Robo-Sprint arena format is adapted from Blix-A-Thon, a robotics competition hosted at Techfest, IIT Bombay. In Västerås it is delivered as INIAC’s own STEM programme and pedagogy, with Blix providing the reusable hardware kit as technology partner, and IBK Västerås and SkillSkolan as host and delivery partners.',
+    answer: 'The Robo-Sprint arena format is adapted from Blix-A-Thon, a robotics competition hosted at Techfest, IIT Bombay. In Västerås it is delivered as INIAC’s own STEM programme and pedagogy, with Blix providing the reusable robotics kit, IBK Västerås as host and SkillSkolan as education and technology partner.',
     category: 'Eligibility'
   },
   {

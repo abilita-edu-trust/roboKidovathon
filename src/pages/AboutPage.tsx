@@ -68,7 +68,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
             </h2>
 
             <p className="text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-              Västerås Future Innovators 2026 is organized by Indisk BarnKlubb (IBK) Västerås alongside INIAC as programme and pedagogy partner, and SkillSkolan as education delivery partner, with Blix supplying the reusable hardware kit as technology partner.
+              Västerås Future Innovators 2026 is organized by Indisk BarnKlubb (IBK) Västerås alongside INIAC as programme and pedagogy partner, and SkillSkolan as education and technology partner, with Blix supplying the reusable robotics kit.
             </p>
 
             <p className="text-sm sm:text-base text-slate-600 font-light leading-relaxed">

@@ -7,6 +7,7 @@ import { ibkSite } from '../data/cities/ibk';
 import { CITY_SITES } from '../components/city/citySites';
 import { wsEventOver } from '../pages/WinterSplashPage';
 import { seasonCompleted } from '../pages/EventsPage';
+import { eventsFor } from '../content/network';
 import { experienceDefaults } from '../content/sections/programmes';
 
 describe('a city closing its completed season', () => {
@@ -67,8 +68,10 @@ describe('a city closing its completed season', () => {
     expect(wsEventOver(Date.parse('2026-12-12T17:00:00+01:00'))).toBe(true);
     expect(seasonCompleted(Date.parse('2026-12-12T20:00:00+01:00'))).toBe(false);
     expect(seasonCompleted(Date.parse('2026-12-13T00:00:00+01:00'))).toBe(true);
-    const events = readFileSync('src/pages/EventsPage.tsx', 'utf8');
-    expect(events).toMatch(/done \? \(\s*<span[^]*Completed/);
+    // The events page lists the three Swedish finals as completed, with highlights and results instead of registration.
+    const done = eventsFor({ region: 'sweden', when: 'completed' });
+    expect(done.map((e) => e.id)).toEqual(['ies-eskilstuna-2026', 'misv-vasteras-2026', 'mdu-grand-finale-2026']);
+    for (const e of done) expect(e.links.every((l) => !l.path.includes('register')), e.id).toBe(true);
   });
 
   it('keeps every site\'s programme-card register buttons on its own register page', () => {

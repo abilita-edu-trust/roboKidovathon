@@ -9,7 +9,7 @@ const rpc = vi.fn(async () => ({ data: 'EU-SWE-VAST-001', error: null }));
 vi.mock('../../lib/supabase', () => ({ supabase: { rpc }, isSupabaseConfigured: false }));
 
 const flow = await import('./flow');
-const { VFI_SITE } = await import('../../context/SiteContext');
+const { VFI_SITE, VFI_SITE_2026 } = await import('../../context/SiteContext');
 const { CITY_SITES } = await import('../../components/city/citySites');
 const { buildPlayForm, BUILD_PLAY_GRADES } = await import('./forms/buildPlay');
 const { categoryOptions } = await import('./forms/competition');
@@ -94,7 +94,8 @@ describe('RoboKidovation categories on vfi and IBK: Build & Play, Junior Robo Sp
   it('names Build & Play in the eligibility labels, key dates and fees of vfi and IBK only', () => {
     const hero = heroDefaults(VFI_SITE);
     expect(hero.facts[0]).toEqual({ label: { en: 'GRADES', sv: '' }, value: { en: 'PRESCHOOL–9', sv: '' } });
-    expect(hero.events[0].audience.en).toBe('Preschool–Grade 9');
+    // The 2026 season hero (IBK's) names the grades on its first event; vfi's now lists the completed finals.
+    expect(heroDefaults(VFI_SITE_2026).events[0].audience.en).toBe('Preschool–Grade 9');
     expect(experienceDefaults(VFI_SITE).cards[0].intro.map((x) => x.en).join(' ')).toContain('Build & Play: preschool–grade 2, with a parent, free');
     const j = journeyDefaults(VFI_SITE)!;
     expect(j.programmes[0].subtitle.en).toBe('Build & Play and the robotics competition · Preschool–Grade 9');

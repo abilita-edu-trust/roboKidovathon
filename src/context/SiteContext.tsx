@@ -30,8 +30,9 @@ export interface IdeasCityFilter {
 
 export interface IntakeVolunteerConfig {
   eventOptions: { value: string; en: string; sv: string; lv?: string }[];
-  eyebrow: Bilingual;
-  intro: Bilingual;
+  eyebrow?: Bilingual;
+  /** The volunteer form's intro; the form's own wording when left out. */
+  intro?: Bilingual;
   teamName: string;
 }
 
@@ -59,6 +60,8 @@ export interface HeroEvent {
 }
 
 export interface SiteConfig {
+  /** Adapts a built-in section default to the site's region (Riga: its own dates and venues). */
+  localise?: (type: string, data: unknown) => unknown;
   /** vfi and IBK: the calmer type system and shorter page (Plus Jakarta Sans headings, Inter text, no all-caps labels). */
   designV2?: boolean;
   /** City the site belongs to; null = the open multi-city VFI intake. */
@@ -123,8 +126,12 @@ export interface SiteConfig {
     rulesTarget?: string;
     /** Show the RoboKidovation and Young Future InnoHack programme boxes instead of the single guide. */
     audienceJourneys?: boolean;
-    /** The hackathon box is Future InnoHack with its Kid and Young tracks (vfi and IBK). */
+    /** The hackathon box is Future InnoHack with its Kid and Young tracks (vfi and IBK). This also ties the site to
+     *  the Västerås 2026 Future InnoHack: its ideas deadline, its published company challenges and track tags. */
     futureInnohack?: boolean;
+    /** Show the same Future InnoHack box (Kid and Young tracks) and programme card, as layout only: none of the
+     *  Västerås 2026 deadlines or challenges (Riga, whose own dates are not announced yet). */
+    innohackTracks?: boolean;
   };
   footer: {
     title: string;
@@ -173,7 +180,8 @@ export interface SiteConfig {
 /** Cities with their own site; their ideas are kept off the Västerås pages. */
 export const CITY_SITE_SLUGS = ['vaxjo', 'eskilstuna', 'riga'];
 
-export const VFI_SITE: SiteConfig = {
+/** vfi.iniac.se as it was for the 2026 season. IBK (indiskbarnklubb.se) is built on it and keeps it unchanged. */
+export const VFI_SITE_2026: SiteConfig = {
   designV2: true,
   location: null,
   formLocation: { countrySlug: 'sweden', citySlug: 'vasteras', countryName: 'Sweden', cityName: 'Västerås' },
@@ -332,6 +340,69 @@ export const VFI_SITE: SiteConfig = {
     // The participation-fee box is not shown under the registration forms (decided 17 November 2026).
     showFees: false,
     buildAndPlay: true,
+  },
+};
+
+/**
+ * vfi.iniac.se, the reference site of the Future Innovators network: the completed 2026 season in Sweden
+ * (IES Eskilstuna 2 December, MISV 5 December, the Grand Finale at Mälardalen University 12 December) and
+ * Riga 2027 next. The programme information stays as it was.
+ */
+export const VFI_SITE: SiteConfig = {
+  ...VFI_SITE_2026,
+  nav: {
+    ...VFI_SITE_2026.nav,
+    registerLabel: { en: 'BOOK A WORKSHOP OR DEMO', sv: 'BOKA WORKSHOP ELLER DEMO' },
+    registerShort: { en: 'BOOK', sv: 'BOKA' },
+    season: { en: 'Sweden · 2026 season completed · Riga 2027 next', sv: 'Sverige · säsongen 2026 genomförd · Riga 2027 härnäst' },
+  },
+  hero: {
+    ...VFI_SITE_2026.hero,
+    badge: { en: 'FUTURE INNOVATORS · SWEDEN 2026 · SEASON COMPLETED', sv: 'FUTURE INNOVATORS · SVERIGE 2026 · SÄSONGEN GENOMFÖRD' },
+    intro: {
+      en: 'Three finals in Sweden in 2026: robotics in Eskilstuna and Västerås, and the Future InnoHack Grand Finale. Next: Riga, Latvia, in 2027.',
+      sv: 'Tre finaler i Sverige 2026: robotik i Eskilstuna och Västerås, och Future InnoHacks stora final. Nästa: Riga i Lettland, 2027.',
+    },
+    events: [
+      { date: same('2 DECEMBER 2026'), title: same('RoboKidovation · Eskilstuna'), kind: { en: 'COMPLETED · IES ESKILSTUNA', sv: 'GENOMFÖRT · IES ESKILSTUNA' }, audience: { en: 'See all events', sv: 'Se alla evenemang' }, target: 'events' },
+      { date: same('5 DECEMBER 2026'), title: same('RoboKidovation · Västerås'), kind: { en: 'COMPLETED · MISV', sv: 'GENOMFÖRT · MISV' }, audience: { en: 'See the ideas and final votes', sv: 'Se idéerna och slutrösterna' }, target: 'ideas' },
+      { date: same('12 DECEMBER 2026'), title: { en: 'Future InnoHack Grand Finale', sv: 'Future InnoHack, stora finalen' }, kind: { en: 'COMPLETED · MÄLARDALEN UNIVERSITY', sv: 'GENOMFÖRT · MÄLARDALENS UNIVERSITET' }, audience: { en: 'See the 2026 season', sv: 'Se säsongen 2026' }, target: 'future-innovators#season-2026' },
+      { date: { en: '6 FEBRUARY 2027', sv: '6 FEBRUARI 2027' }, title: same('Riga Future Innovators'), kind: { en: 'PLANNED · INTERNATIONAL SCHOOL OF RIGA', sv: 'PLANERAT · INTERNATIONAL SCHOOL OF RIGA' }, audience: { en: 'Riga, Latvia', sv: 'Riga, Lettland' }, target: 'riga' },
+    ],
+    primary: { label: { en: 'See the 2026 season', sv: 'Se säsongen 2026' }, target: 'future-innovators#season-2026' },
+    secondary: { label: { en: 'RIGA 2027', sv: 'RIGA 2027' }, target: 'future-innovators#riga-2027' },
+    facts: [
+      { label: 'GRADES', value: 'PRESCHOOL–9' },
+      { label: 'PROGRAMME', value: '20H STEM' },
+      { label: 'LGR22', value: 'CURRICULUM FIT' },
+      { label: 'ARENA', value: '244 × 122 CM' },
+      { label: '2026 FINALS · SWEDEN', value: '2, 5 & 12 DECEMBER' },
+      { label: 'NEXT · RIGA (PLANNED)', value: '6 FEBRUARY 2027' },
+    ],
+  },
+  intake: {
+    ...VFI_SITE_2026.intake,
+    // The volunteer and mentor form stays open after the 2026 season (workshops, demos and 2027 events), so it no
+    // longer offers the completed December 2026 events. Same stored values as before, for the Admin filters.
+    volunteer: {
+      eventOptions: [
+        { value: 'school-workshops-demos', en: 'In-school workshops & demos', sv: 'Workshoppar och demos på skolor' },
+        { value: 'any-vfi-event', en: 'Any VFI event', sv: 'Valfritt VFI-evenemang' },
+      ],
+      teamName: 'VFI',
+    },
+  },
+  footer: {
+    ...VFI_SITE_2026.footer,
+    description: {
+      en: 'Hands-on STEM programme and robotics competition for schools, associations and independent teams. Hosted by Indisk BarnKlubb (IBK) Västerås and INIAC, with SkillSkolan as education and technology partner and Blix as robotics-kit partner.',
+      sv: 'Ett praktiskt STEM-program och en robotiktävling för skolor, föreningar och fristående lag. Arrangeras av Indisk BarnKlubb (IBK) Västerås och INIAC, med SkillSkolan som utbildnings- och teknikpartner och Blix som partner för robotbyggsatser.',
+    },
+    registerText: {
+      en: 'The 2026 season in Sweden is completed. Schools can book a robotics workshop or demo now; universities, sponsors and companies can get in touch about 2027.',
+      sv: 'Säsongen 2026 i Sverige är genomförd. Skolor kan boka en robotworkshop eller demo nu; universitet, sponsorer och företag kan höra av sig om 2027.',
+    },
+    register: VFI_SITE_2026.footer.register && { ...VFI_SITE_2026.footer.register, label: { en: 'BOOK A WORKSHOP OR DEMO', sv: 'BOKA WORKSHOP ELLER DEMO' } },
   },
 };
 

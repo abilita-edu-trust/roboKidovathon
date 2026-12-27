@@ -45,6 +45,8 @@ import { detailsDefaults, joinDefaults, type DetailsData, type JoinData } from '
 import { teamsDefaults, type TeamsData } from './sections/teams';
 import { experienceDefaults, programmeDefaults, type ExperienceData, type ProgrammeData } from './sections/programmes';
 import { journeyDefaults, type JourneyData } from './sections/journey';
+import { opportunitiesDefaults, riga2027Defaults, seasonDefaults, type Riga2027Data, type SeasonData } from './sections/network';
+import { Riga2027Section, SeasonSection } from '../components/network/NetworkSections';
 import {
   meetUsDefaults, voteDefaults, winnersDefaults, type MeetUsData, type VoteData, type WinnersData,
 } from './sections/live';
@@ -141,8 +143,28 @@ export const SECTION_DEFS: Record<string, SectionDef> = {
   // Added by editors anywhere in the order; never part of the defaults.
   media: def<MediaData>({ defaults: mediaDefaults, render: (d, env, section) => <MediaBlock id={section.id} data={d} go={env.go} /> }),
   volunteer: def<VolunteerData>({ defaults: (env) => volunteerDefaults(env.config), render: (d, env) => <VolunteerCta data={d} go={env.go} /> }),
+  // The Future Innovators network (vfi and Riga): the 2026 season in Sweden, Riga 2027 and the opportunities.
+  'season-2026': def<SeasonData>({ defaults: (env) => seasonDefaults(env.config), render: (d, env) => <SeasonSection data={d} siteKey={env.siteKey} go={env.go} /> }),
+  'riga-2027': def<Riga2027Data>({ defaults: (env) => riga2027Defaults(env.config), render: (d, env) => <Riga2027Section data={d} go={env.go} /> }),
+  opportunities: def<ReadMoreData>({
+    defaults: (env) => opportunitiesDefaults(env.config),
+    render: (d, env) => (
+      <div id="opportunities" className="scroll-mt-20" data-section="opportunities">
+        <FutureInnovatorsDetailLinks data={d} go={env.go} />
+      </div>
+    ),
+  }),
   'read-more': def<ReadMoreData>({ defaults: readMoreDefaults, render: (d, env) => <FutureInnovatorsDetailLinks data={d} go={env.go} /> }),
 };
+
+// A site can adapt built-in defaults to its own region (Riga: its own dates and venues, never Västerås's).
+for (const [type, d] of Object.entries(SECTION_DEFS)) {
+  const base = d.defaults;
+  d.defaults = (env) => {
+    const data = base(env);
+    return env.config.localise && data ? (env.config.localise(type, data) as typeof data) : data;
+  };
+}
 
 export const KNOWN_SECTION_TYPES = new Set(Object.keys(SECTION_DEFS));
 
@@ -163,7 +185,14 @@ const CityProgramme: React.FC<{ data: ProgrammeData; env: SectionEnv }> = ({ dat
   </section>
 );
 
-const VFI_HOME = ['hero', 'partners', 'meet-us', 'journey', 'experience', 'winners', 'teams', 'fees', 'vote', 'jury', 'speakers', 'volunteer', 'read-more'];
+// vfi: the completed 2026 season, its results and ideas, Riga 2027 and the opportunities first; then the full
+// programme information (journeys, programmes and venues, categories, fees), people and links.
+// The earlier sections keep their order; the three network sections come straight after the hero. A saved Site CMS
+// document gets them in the same place (resolveDocument puts a missing section after the one before it here).
+const VFI_HOME = [
+  'hero', 'season-2026', 'riga-2027', 'opportunities', 'partners', 'meet-us', 'journey', 'experience', 'winners',
+  'teams', 'fees', 'vote', 'jury', 'speakers', 'volunteer', 'read-more',
+];
 
 /** The site's home sections in their default order, each with its default data. */
 export function defaultSections(env: SectionEnv): SectionDoc[] {
@@ -171,7 +200,7 @@ export function defaultSections(env: SectionEnv): SectionDoc[] {
   const offersHackathon = !config.intake.tabs || config.intake.tabs.includes('hackathon');
   const middle = city
     ? [
-        'hero', 'partners', 'meet-us', ...(config.journey ? ['journey'] : []),
+        'hero', ...(city.lead ?? []), 'partners', 'meet-us', ...(config.journey ? ['journey'] : []),
         ...(city.pathway ? ['programme'] : []),
         ...(offersHackathon ? ['winners'] : []),
         ...city.home, 'jury', 'speakers', 'volunteer',

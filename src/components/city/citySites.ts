@@ -22,6 +22,8 @@ export interface CitySite {
   /** Title and description on all the site's pages: its entry in SITE_META (data/siteMeta.ts). */
   meta: { title: string; description: string };
   site: SiteConfig;
+  /** Sections right after the hero (registry types), before the partners. */
+  lead?: string[];
   /** The city's own home sections (registry types), in their default order between the programme card and the Jury. */
   home: string[];
   /** Rows of the "Event details" section; null values show as TBC. */
@@ -71,8 +73,10 @@ export const CITY_SITES: Record<string, CitySite> = {
     route: 'riga',
     meta: SITE_META.riga,
     site: rigaSite,
-    // The vfi programme cards, venues and registration, then the categories and the ideas vote.
-    home: ['experience', 'teams', 'vote'],
+    // Riga 2027 first; then the three programmes (journey), programmes and venues, the Swedish 2026 journey,
+    // the opportunities, the categories and the ideas vote.
+    lead: ['riga-2027'],
+    home: ['experience', 'season-2026', 'opportunities', 'teams', 'vote'],
     details: [],
   },
   // indiskbarnklubb.se — Indisk Barnklubb (IBK) Västerås: the vfi site under IBK's name, with its board and contact
@@ -88,7 +92,7 @@ export const CITY_SITES: Record<string, CitySite> = {
 
 /** 'page' is one of the site's own pages from the Site CMS (route '<site>/<path>', e.g. 'ibk/about');
  *  'guardian' and 'privacy' are Future InnoHack's guardian confirmation and privacy notice (IBK). */
-export type CityPageKind = 'home' | 'register' | 'ideas' | 'page' | 'guardian' | 'privacy' | 'winter-splash' | 'winter-splash-privacy';
+export type CityPageKind = 'home' | 'register' | 'ideas' | 'events' | 'page' | 'guardian' | 'privacy' | 'winter-splash' | 'winter-splash-privacy';
 
 /** The city site and page a route belongs to (with the page's address for 'page'), or null for VFI routes. */
 export function cityPageFor(route: string): { city: CitySite; page: CityPageKind; path?: string } | null {
@@ -97,7 +101,7 @@ export function cityPageFor(route: string): { city: CitySite; page: CityPageKind
     const city = CITY_SITES[base];
     return city && path ? { city, page: 'page', path } : null;
   }
-  const [base, suffix] = route.split(/-(winter-splash-privacy|winter-splash|register|ideas|guardian|privacy)$/);
+  const [base, suffix] = route.split(/-(winter-splash-privacy|winter-splash|register|ideas|events|guardian|privacy)$/);
   const city = CITY_SITES[base];
   if (!city) return null;
   return { city, page: (suffix as CityPageKind | undefined) ?? 'home' };
