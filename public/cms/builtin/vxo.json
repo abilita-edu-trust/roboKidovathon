@@ -1,0 +1,1751 @@
+{
+ "site": "vxo",
+ "sections": [
+  {
+   "id": "header",
+   "type": "header",
+   "visible": true,
+   "data": {
+    "brand": {
+     "en": "YNG ROBOHACK VÄXJÖ",
+     "sv": ""
+    },
+    "brandChip": {
+     "en": "2026",
+     "sv": ""
+    },
+    "links": [
+     {
+      "label": {
+       "en": "Home",
+       "sv": "Hem"
+      },
+      "href": "/vxo"
+     },
+     {
+      "label": {
+       "en": "RoboHack",
+       "sv": ""
+      },
+      "href": "/vxo#tracks"
+     },
+     {
+      "label": {
+       "en": "Challenges",
+       "sv": "Utmaningar"
+      },
+      "href": "/vxo#challenges"
+     },
+     {
+      "label": {
+       "en": "Ideas & Vote",
+       "sv": "Idéer och röstning"
+      },
+      "href": "/vxo/ideas"
+     },
+     {
+      "label": {
+       "en": "Register",
+       "sv": "Registrering"
+      },
+      "href": "/vxo/register"
+     },
+     {
+      "label": {
+       "en": "Partners",
+       "sv": "Partner"
+      },
+      "href": "/vxo#partners"
+     },
+     {
+      "label": {
+       "en": "Contact",
+       "sv": "Kontakt"
+      },
+      "href": "/vxo#contact-us"
+     }
+    ],
+    "registerLabel": {
+     "en": "JOIN ROBOHACK",
+     "sv": "VAR MED I ROBOHACK"
+    },
+    "registerShort": {
+     "en": "REGISTER",
+     "sv": "REGISTRERA"
+    },
+    "season": {
+     "en": "Växjö, Sweden · 21–22 November 2026",
+     "sv": "Växjö, Sverige · 21–22 november 2026"
+    }
+   }
+  },
+  {
+   "id": "hero",
+   "type": "hero",
+   "visible": true,
+   "data": {
+    "badge": {
+     "en": "21–22 NOVEMBER 2026 · LINNAEUS UNIVERSITY, VÄXJÖ",
+     "sv": ""
+    },
+    "lines": [
+     {
+      "en": "You see the problem.",
+      "sv": "Du ser problemet."
+     },
+     {
+      "en": "You bring the idea.",
+      "sv": "Du kommer med idén."
+     },
+     {
+      "en": "We help you build it.",
+      "sv": "Vi hjälper dig att bygga den."
+     }
+    ],
+    "intro": {
+     "en": "A youth innovation platform where curiosity becomes STEM learning, ideas become prototypes, and young people become future innovators.",
+     "sv": "En innovationsplattform för unga där nyfikenhet blir STEM-lärande, idéer blir prototyper och unga blir framtidens innovatörer."
+    },
+    "events": [],
+    "primary": {
+     "label": {
+      "en": "BRING YOUR IDEA",
+      "sv": "KOM MED DIN IDÉ"
+     },
+     "href": "/vxo/register?tab=submit-idea"
+    },
+    "secondary": {
+     "label": {
+      "en": "JOIN ROBOHACK",
+      "sv": "VAR MED I ROBOHACK"
+     },
+     "href": "/vxo/register?tab=hackathon"
+    },
+    "facts": [
+     {
+      "label": {
+       "en": "DATES",
+       "sv": ""
+      },
+      "value": {
+       "en": "21–22 NOVEMBER 2026",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "VENUE",
+       "sv": ""
+      },
+      "value": {
+       "en": "LINNAEUS UNIVERSITY",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "TRACKS",
+       "sv": ""
+      },
+      "value": {
+       "en": "ROBOTICS · CODE · HACK",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "FOR",
+       "sv": ""
+      },
+      "value": {
+       "en": "STUDENTS & YOUNG INNOVATORS",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "CODING",
+       "sv": ""
+      },
+      "value": {
+       "en": "NOT REQUIRED",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "POWERED BY",
+       "sv": ""
+      },
+      "value": {
+       "en": "INIAC × LNU AI SOCIETY",
+       "sv": ""
+      }
+     }
+    ],
+    "image": "/site/arena_court_hd.jpg",
+    "video": "",
+    "promo": {
+     "visible": false,
+     "image": "",
+     "alt": {
+      "en": "",
+      "sv": ""
+     },
+     "href": ""
+    }
+   }
+  },
+  {
+   "id": "partners",
+   "type": "partners",
+   "visible": true,
+   "data": {
+    "logos": [
+     {
+      "name": "Indisk BarnKlubb (IBK) Västerås",
+      "logo": "/ibk logo.png",
+      "role": {
+       "en": "Co-host",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "INIAC",
+      "logo": "/iniac logo.png",
+      "role": {
+       "en": "Programme & Pedagogy Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "SkillSkolan",
+      "logo": "/skillskolan logo.png",
+      "role": {
+       "en": "Education Delivery Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "Blix",
+      "logo": "/blix a thon logo.png",
+      "role": {
+       "en": "Technology & Kit Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "ABF Västerås",
+      "logo": "/ibk-assets/abf.png",
+      "role": {
+       "en": "Venue Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     }
+    ]
+   }
+  },
+  {
+   "id": "meet-us",
+   "type": "meet-us",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Workshops & demos near you",
+     "sv": ""
+    },
+    "title": {
+     "en": "Meet Us At",
+     "sv": ""
+    },
+    "studentsLabel": {
+     "en": "Students Registered",
+     "sv": ""
+    },
+    "schoolsLabel": {
+     "en": "Schools Registered",
+     "sv": ""
+    },
+    "ideasLabel": {
+     "en": "Ideas Submitted",
+     "sv": ""
+    },
+    "morning": {
+     "en": "Morning",
+     "sv": ""
+    },
+    "afternoon": {
+     "en": "Afternoon",
+     "sv": ""
+    },
+    "kinds": {
+     "demo": {
+      "en": "Demo",
+      "sv": ""
+     },
+     "workshop": {
+      "en": "Workshop",
+      "sv": ""
+     },
+     "hackathon": {
+      "en": "Young Inno Hack",
+      "sv": ""
+     },
+     "association": {
+      "en": "Association",
+      "sv": ""
+     }
+    }
+   }
+  },
+  {
+   "id": "programme",
+   "type": "programme",
+   "visible": true,
+   "data": {
+    "banner": "/vxo.jpeg",
+    "card": {
+     "theme": "hack",
+     "icon": "Lightbulb",
+     "title": {
+      "en": "RoboHack",
+      "sv": ""
+     },
+     "tagline": {
+      "en": "BUILD. CODE. CREATE. SOLVE.",
+      "sv": "BYGG. KODA. SKAPA. LÖS."
+     },
+     "intro": [
+      {
+       "en": "A hands-on innovation challenge bringing together students, developers and young innovators to solve real-world problems using AI, coding, robotics and technology.",
+       "sv": "En praktisk innovationsutmaning som samlar elever, utvecklare och unga innovatörer för att lösa verkliga problem med AI, programmering, robotik och teknik."
+      },
+      {
+       "en": "21–22 November 2026 · Linnaeus University, Växjö",
+       "sv": "21–22 november 2026 · Linnéuniversitetet, Växjö"
+      },
+      {
+       "en": "Tracks: Robotics · Code · Hack",
+       "sv": "Spår: Robotik · Kod · Hack"
+      }
+     ],
+     "steps": [
+      {
+       "icon": "Compass",
+       "title": {
+        "en": "Choose Track",
+        "sv": "Välj spår"
+       },
+       "subtitle": {
+        "en": "Pick Robotics, Code or Hack.",
+        "sv": "Välj Robotik, Kod eller Hack."
+       },
+       "date": {
+        "en": "",
+        "sv": ""
+       },
+       "highlight": false
+      },
+      {
+       "icon": "Target",
+       "title": {
+        "en": "Select or Receive Challenge",
+        "sv": "Välj eller få en utmaning"
+       },
+       "subtitle": {
+        "en": "Bring your own problem, or receive one from a company, university or the organisers.",
+        "sv": "Kom med ett eget problem, eller få ett från ett företag, ett universitet eller arrangörerna."
+       },
+       "date": {
+        "en": "",
+        "sv": ""
+       },
+       "highlight": false
+      },
+      {
+       "icon": "Users",
+       "title": {
+        "en": "Form Team",
+        "sv": "Bilda lag"
+       },
+       "subtitle": {
+        "en": "Team up with mentors and split the roles.",
+        "sv": "Bilda lag med mentorer och fördela rollerna."
+       },
+       "date": {
+        "en": "",
+        "sv": ""
+       },
+       "highlight": false
+      },
+      {
+       "icon": "Hammer",
+       "title": {
+        "en": "Build",
+        "sv": "Bygg"
+       },
+       "subtitle": {
+        "en": "Turn the idea into a working prototype.",
+        "sv": "Gör idén till en fungerande prototyp."
+       },
+       "date": {
+        "en": "",
+        "sv": ""
+       },
+       "highlight": false
+      },
+      {
+       "icon": "FlaskConical",
+       "title": {
+        "en": "Test",
+        "sv": "Testa"
+       },
+       "subtitle": {
+        "en": "Try it against the challenge and improve it.",
+        "sv": "Prova lösningen mot utmaningen och förbättra den."
+       },
+       "date": {
+        "en": "",
+        "sv": ""
+       },
+       "highlight": false
+      },
+      {
+       "icon": "Mic",
+       "title": {
+        "en": "Pitch",
+        "sv": "Pitcha"
+       },
+       "subtitle": {
+        "en": "Present the problem, your solution and a demo.",
+        "sv": "Presentera problemet, er lösning och en demo."
+       },
+       "date": {
+        "en": "",
+        "sv": ""
+       },
+       "highlight": false
+      },
+      {
+       "icon": "Scale",
+       "title": {
+        "en": "Judging",
+        "sv": "Bedömning"
+       },
+       "subtitle": {
+        "en": "The jury reviews every team.",
+        "sv": "Juryn bedömer varje lag."
+       },
+       "date": {
+        "en": "",
+        "sv": ""
+       },
+       "highlight": false
+      },
+      {
+       "icon": "Trophy",
+       "title": {
+        "en": "Final Showcase",
+        "sv": "Final och utställning"
+       },
+       "subtitle": {
+        "en": "Teams show their solutions to the audience.",
+        "sv": "Lagen visar upp sina lösningar för publiken."
+       },
+       "date": {
+        "en": "21–22 November 2026",
+        "sv": "21–22 november 2026"
+       },
+       "highlight": true
+      }
+     ],
+     "callout": {
+      "en": "RoboHack 2026 runs 21–22 November 2026 at Linnaeus University, Växjö. No coding experience needed.",
+      "sv": "RoboHack 2026 hålls 21–22 november 2026 på Linnéuniversitetet, Växjö. Inga programmeringskunskaper krävs."
+     },
+     "cta": {
+      "label": {
+       "en": "SEE THE TRACKS",
+       "sv": "SE SPÅREN"
+      },
+      "href": "/vxo#tracks"
+     }
+    }
+   }
+  },
+  {
+   "id": "winners",
+   "type": "winners",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Results",
+     "sv": "Resultat"
+    },
+    "title": {
+     "en": "{name}: winners",
+     "sv": "Vinnare: {name}"
+    },
+    "first": {
+     "en": "1st",
+     "sv": "1:a"
+    },
+    "second": {
+     "en": "2nd",
+     "sv": "2:a"
+    },
+    "third": {
+     "en": "3rd",
+     "sv": "3:e"
+    }
+   }
+  },
+  {
+   "id": "about",
+   "type": "about",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "YNG RoboHack",
+     "sv": ""
+    },
+    "title": {
+     "en": "We are a youth innovation platform",
+     "sv": "Vi är en innovationsplattform för unga"
+    },
+    "intro": {
+     "en": "We connect young people with schools, universities, companies and mentors to help them:",
+     "sv": "Vi kopplar ihop unga med skolor, universitet, företag och mentorer för att hjälpa dem att:"
+    },
+    "flow": [
+     {
+      "en": "Explore problems",
+      "sv": "Utforska problem"
+     },
+     {
+      "en": "Develop ideas",
+      "sv": "Utveckla idéer"
+     },
+     {
+      "en": "Learn STEM",
+      "sv": "Lära sig STEM"
+     },
+     {
+      "en": "Build prototypes",
+      "sv": "Bygga prototyper"
+     },
+     {
+      "en": "Test solutions",
+      "sv": "Testa lösningar"
+     },
+     {
+      "en": "Present their future",
+      "sv": "Presentera sin framtid"
+     }
+    ]
+   }
+  },
+  {
+   "id": "problem",
+   "type": "problem",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Your idea",
+     "sv": "Din idé"
+    },
+    "title": {
+     "en": "Bring the problem. Build the future.",
+     "sv": "Kom med problemet. Bygg framtiden."
+    },
+    "question": {
+     "en": "What would you change in your school, community or everyday life?",
+     "sv": "Vad skulle du vilja ändra i din skola, ditt samhälle eller din vardag?"
+    },
+    "body": [
+     {
+      "en": "Young people are surrounded by problems worth solving, but they are rarely asked for their ideas.",
+      "sv": "Unga är omgivna av problem som är värda att lösa, men de blir sällan tillfrågade om sina idéer."
+     },
+     {
+      "en": "At YNG RoboHack, you bring the problem statement. We help you:",
+      "sv": "På YNG RoboHack kommer du med problemformuleringen. Vi hjälper dig att:"
+     }
+    ],
+    "flow": [
+     {
+      "en": "Identify the problem",
+      "sv": "Identifiera problemet"
+     },
+     {
+      "en": "Explore ideas",
+      "sv": "Utforska idéer"
+     },
+     {
+      "en": "Learn STEM & Robotics",
+      "sv": "Lära dig STEM och robotik"
+     },
+     {
+      "en": "Build a prototype",
+      "sv": "Bygga en prototyp"
+     },
+     {
+      "en": "Test it",
+      "sv": "Testa den"
+     },
+     {
+      "en": "Present your solution",
+      "sv": "Presentera din lösning"
+     }
+    ],
+    "cards": [
+     {
+      "icon": "Eye",
+      "title": {
+       "en": "See",
+       "sv": "Se"
+      },
+      "description": {
+       "en": "Identify a problem.",
+       "sv": "Identifiera ett problem."
+      }
+     },
+     {
+      "icon": "Lightbulb",
+      "title": {
+       "en": "Imagine",
+       "sv": "Föreställ dig"
+      },
+      "description": {
+       "en": "Develop your idea.",
+       "sv": "Utveckla din idé."
+      }
+     },
+     {
+      "icon": "BookOpen",
+      "title": {
+       "en": "Learn",
+       "sv": "Lär"
+      },
+      "description": {
+       "en": "Explore robotics, coding and STEM.",
+       "sv": "Utforska robotik, programmering och STEM."
+      }
+     },
+     {
+      "icon": "Hammer",
+      "title": {
+       "en": "Build",
+       "sv": "Bygg"
+      },
+      "description": {
+       "en": "Create your prototype.",
+       "sv": "Skapa din prototyp."
+      }
+     },
+     {
+      "icon": "FlaskConical",
+      "title": {
+       "en": "Test",
+       "sv": "Testa"
+      },
+      "description": {
+       "en": "Improve your solution.",
+       "sv": "Förbättra din lösning."
+      }
+     },
+     {
+      "icon": "Megaphone",
+      "title": {
+       "en": "Share",
+       "sv": "Dela"
+      },
+      "description": {
+       "en": "Present it to mentors, companies and communities.",
+       "sv": "Presentera den för mentorer, företag och samhället."
+      }
+     }
+    ],
+    "ideasTitle": {
+     "en": "Your idea could be about",
+     "sv": "Din idé kan handla om"
+    },
+    "ideas": [
+     {
+      "en": "Education and the future classroom",
+      "sv": "Utbildning och framtidens klassrum"
+     },
+     {
+      "en": "Sustainability and climate",
+      "sv": "Hållbarhet och klimat"
+     },
+     {
+      "en": "Accessibility and inclusion",
+      "sv": "Tillgänglighet och inkludering"
+     },
+     {
+      "en": "Girls in STEM",
+      "sv": "Tjejer inom STEM"
+     },
+     {
+      "en": "Smart schools and communities",
+      "sv": "Smarta skolor och samhällen"
+     },
+     {
+      "en": "Health and wellbeing",
+      "sv": "Hälsa och välmående"
+     },
+     {
+      "en": "Robotics in everyday life",
+      "sv": "Robotik i vardagen"
+     }
+    ],
+    "closing": [
+     {
+      "en": "You don't need to know how to code or build a robot before you join.",
+      "sv": "Du behöver inte kunna programmera eller bygga en robot innan du är med."
+     },
+     {
+      "en": "Bring your curiosity and the problem you want to solve. We will help you build the future.",
+      "sv": "Ta med din nyfikenhet och problemet du vill lösa. Vi hjälper dig att bygga framtiden."
+     }
+    ],
+    "button": {
+     "label": {
+      "en": "Bring Your Idea",
+      "sv": "Kom med din idé"
+     },
+     "href": "/vxo/register?tab=submit-idea"
+    }
+   }
+  },
+  {
+   "id": "event",
+   "type": "event",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "RoboHack 2026",
+     "sv": ""
+    },
+    "title": {
+     "en": "Build. Code. Create. Solve.",
+     "sv": "Bygg. Koda. Skapa. Lös."
+    },
+    "intro": {
+     "en": "A hands-on innovation challenge bringing together students, developers and young innovators to solve real-world problems using AI, coding, robotics and technology.",
+     "sv": "En praktisk innovationsutmaning som samlar elever, utvecklare och unga innovatörer för att lösa verkliga problem med AI, programmering, robotik och teknik."
+    },
+    "name": {
+     "en": "RoboHack 2026",
+     "sv": ""
+    },
+    "venue": {
+     "en": "Linnaeus University, Växjö",
+     "sv": "Linnéuniversitetet, Växjö"
+    },
+    "dates": {
+     "en": "21–22 November 2026",
+     "sv": "21–22 november 2026"
+    },
+    "registerButton": {
+     "label": {
+      "en": "Register now",
+      "sv": "Anmäl dig nu"
+     },
+     "href": "/vxo/register?tab=hackathon"
+    },
+    "partnerButton": {
+     "label": {
+      "en": "Become a Partner",
+      "sv": "Bli partner"
+     },
+     "href": "/vxo/register?tab=partner"
+    },
+    "poweredByLabel": {
+     "en": "Powered by",
+     "sv": "Arrangeras av"
+    },
+    "poweredBy": "INIAC × LNU AI Society"
+   }
+  },
+  {
+   "id": "tracks",
+   "type": "tracks",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Växjö · YNG RoboHack",
+     "sv": ""
+    },
+    "title": {
+     "en": "One event — three tracks",
+     "sv": "Ett evenemang — tre spår"
+    },
+    "interestsLabel": {
+     "en": "For participants interested in",
+     "sv": "För dig som är intresserad av"
+    },
+    "joinLabel": {
+     "en": "Join {track}",
+     "sv": "Välj {track}"
+    },
+    "joinHref": "/vxo/register?tab=hackathon",
+    "tracks": [
+     {
+      "icon": "Bot",
+      "title": {
+       "en": "Robotics",
+       "sv": "Robotik"
+      },
+      "tagline": {
+       "en": "Build & Control",
+       "sv": "Bygg och styr"
+      },
+      "description": {
+       "en": "Design, build or program robotic solutions addressing practical challenges.",
+       "sv": "Designa, bygg eller programmera robotlösningar som tar sig an praktiska utmaningar."
+      },
+      "interests": [
+       {
+        "en": "Robotics",
+        "sv": "Robotik"
+       },
+       {
+        "en": "Sensors",
+        "sv": "Sensorer"
+       },
+       {
+        "en": "ESP32",
+        "sv": ""
+       },
+       {
+        "en": "Automation",
+        "sv": ""
+       },
+       {
+        "en": "IoT",
+        "sv": ""
+       }
+      ]
+     },
+     {
+      "icon": "Code2",
+      "title": {
+       "en": "Code",
+       "sv": "Kod"
+      },
+      "tagline": {
+       "en": "Code & Create",
+       "sv": "Koda och skapa"
+      },
+      "description": {
+       "en": "Develop software, AI applications or digital solutions for real problems.",
+       "sv": "Utveckla mjukvara, AI-applikationer eller digitala lösningar för verkliga problem."
+      },
+      "interests": [
+       {
+        "en": "AI",
+        "sv": ""
+       },
+       {
+        "en": "Web",
+        "sv": "Webb"
+       },
+       {
+        "en": "Apps",
+        "sv": "Appar"
+       },
+       {
+        "en": "Data",
+        "sv": ""
+       },
+       {
+        "en": "Software",
+        "sv": "Mjukvara"
+       }
+      ]
+     },
+     {
+      "icon": "Rocket",
+      "title": {
+       "en": "Hack",
+       "sv": ""
+      },
+      "tagline": {
+       "en": "Solve & Innovate",
+       "sv": "Lös och innovera"
+      },
+      "description": {
+       "en": "Take a real problem from a company, university or society and turn it into a practical solution.",
+       "sv": "Ta ett verkligt problem från ett företag, ett universitet eller samhället och gör det till en praktisk lösning."
+      },
+      "interests": [
+       {
+        "en": "Innovation",
+        "sv": ""
+       },
+       {
+        "en": "Entrepreneurship",
+        "sv": "Entreprenörskap"
+       },
+       {
+        "en": "Sustainability",
+        "sv": "Hållbarhet"
+       },
+       {
+        "en": "Product Design",
+        "sv": "Produktdesign"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "challenges",
+   "type": "challenges",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Challenges",
+     "sv": "Utmaningar"
+    },
+    "title": {
+     "en": "How can we make STEM exciting, accessible and relevant for every young person?",
+     "sv": "Hur kan vi göra STEM spännande, tillgängligt och relevant för alla unga?"
+    },
+    "intro": {
+     "en": "Our challenges focus on robotics, education and inclusion, helping children and young people move from curiosity to creating real solutions.",
+     "sv": "Våra utmaningar handlar om robotik, utbildning och inkludering, och hjälper barn och unga att gå från nyfikenhet till att skapa verkliga lösningar."
+    },
+    "examplesLabel": {
+     "en": "Examples",
+     "sv": "Exempel"
+    },
+    "items": [
+     {
+      "title": {
+       "en": "Robotics for Young Learners",
+       "sv": "Robotik för unga elever"
+      },
+      "question": {
+       "en": "How can we make robotics simple, playful and engaging for children aged roughly 8–12?",
+       "sv": "Hur kan vi göra robotik enkelt, lekfullt och engagerande för barn i ungefär 8–12 års ålder?"
+      },
+      "examples": [
+       {
+        "en": "Build a robot that helps children learn science or mathematics.",
+        "sv": "Bygg en robot som hjälper barn att lära sig naturvetenskap eller matematik."
+       },
+       {
+        "en": "Create a beginner-friendly robotics activity for classrooms.",
+        "sv": "Skapa en nybörjarvänlig robotikaktivitet för klassrummet."
+       },
+       {
+        "en": "Design a robotics game that teaches problem-solving.",
+        "sv": "Designa ett robotspel som lär ut problemlösning."
+       },
+       {
+        "en": "Make robotics understandable without requiring previous coding experience.",
+        "sv": "Gör robotik begripligt utan krav på tidigare programmeringserfarenhet."
+       }
+      ]
+     },
+     {
+      "title": {
+       "en": "Future STEM Classroom",
+       "sv": "Framtidens STEM-klassrum"
+      },
+      "question": {
+       "en": "What should hands-on STEM education look like in the future?",
+       "sv": "Hur ska praktisk STEM-undervisning se ut i framtiden?"
+      },
+      "examples": [
+       {
+        "en": "Robotics integrated with science, mathematics and sustainability.",
+        "sv": "Robotik integrerat med naturvetenskap, matematik och hållbarhet."
+       },
+       {
+        "en": "AI-assisted learning activities.",
+        "sv": "AI-stödda lärandeaktiviteter."
+       },
+       {
+        "en": "Affordable classroom robotics.",
+        "sv": "Prisvärd robotik för klassrummet."
+       },
+       {
+        "en": "Team-based STEM challenges instead of traditional lectures.",
+        "sv": "Lagbaserade STEM-utmaningar i stället för traditionella föreläsningar."
+       },
+       {
+        "en": "Tools teachers can easily use without being robotics experts.",
+        "sv": "Verktyg som lärare enkelt kan använda utan att vara robotikexperter."
+       }
+      ]
+     },
+     {
+      "title": {
+       "en": "STEM for Everyone",
+       "sv": "STEM för alla"
+      },
+      "question": {
+       "en": "How do we make robotics and technology accessible regardless of background, school or previous experience?",
+       "sv": "Hur gör vi robotik och teknik tillgängligt oavsett bakgrund, skola eller tidigare erfarenhet?"
+      },
+      "examples": [
+       {
+        "en": "Low-cost robotics kits.",
+        "sv": "Robotikkit till låg kostnad."
+       },
+       {
+        "en": "Accessible learning for children with different abilities.",
+        "sv": "Tillgängligt lärande för barn med olika förutsättningar."
+       },
+       {
+        "en": "Multilingual STEM learning.",
+        "sv": "Flerspråkigt STEM-lärande."
+       },
+       {
+        "en": "Activities that work in schools with limited technology resources.",
+        "sv": "Aktiviteter som fungerar i skolor med begränsade tekniska resurser."
+       },
+       {
+        "en": "Community-based robotics clubs.",
+        "sv": "Lokala robotikklubbar."
+       }
+      ]
+     },
+     {
+      "title": {
+       "en": "Robotics for a Better World",
+       "sv": "Robotik för en bättre värld"
+      },
+      "question": {
+       "en": "Let young people solve problems they can actually understand.",
+       "sv": "Låt unga lösa problem som de faktiskt kan förstå."
+      },
+      "examples": [
+       {
+        "en": "Waste sorting robot.",
+        "sv": "Robot som sorterar avfall."
+       },
+       {
+        "en": "Energy-saving classroom.",
+        "sv": "Energisnålt klassrum."
+       },
+       {
+        "en": "Smart school garden.",
+        "sv": "Smart skolträdgård."
+       },
+       {
+        "en": "Robot supporting elderly people.",
+        "sv": "Robot som stöttar äldre."
+       },
+       {
+        "en": "Safer school environment.",
+        "sv": "Tryggare skolmiljö."
+       },
+       {
+        "en": "Sustainable transport.",
+        "sv": "Hållbara transporter."
+       },
+       {
+        "en": "Helping people with disabilities.",
+        "sv": "Hjälp till personer med funktionsnedsättning."
+       }
+      ]
+     },
+     {
+      "title": {
+       "en": "Future Cities & Schools",
+       "sv": "Framtidens städer och skolor"
+      },
+      "question": {
+       "en": "How could our schools and cities become smarter?",
+       "sv": "Hur kan våra skolor och städer bli smartare?"
+      },
+      "examples": []
+     }
+    ],
+    "closing": {
+     "en": "Don't just teach children technology. Give them a reason to use it.",
+     "sv": "Lär inte bara barn teknik. Ge dem en anledning att använda den."
+    },
+    "flow": [
+     {
+      "en": "Explore",
+      "sv": "Utforska"
+     },
+     {
+      "en": "Build",
+      "sv": "Bygg"
+     },
+     {
+      "en": "Experiment",
+      "sv": "Experimentera"
+     },
+     {
+      "en": "Fail",
+      "sv": "Misslyckas"
+     },
+     {
+      "en": "Learn",
+      "sv": "Lär"
+     },
+     {
+      "en": "Create",
+      "sv": "Skapa"
+     },
+     {
+      "en": "Inspire",
+      "sv": "Inspirera"
+     }
+    ]
+   }
+  },
+  {
+   "id": "programmes",
+   "type": "programmes",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Two programmes",
+     "sv": "Två program"
+    },
+    "title": {
+     "en": "Find your path",
+     "sv": "Hitta din väg"
+    },
+    "items": [
+     {
+      "name": {
+       "en": "Robo Kidovation",
+       "sv": ""
+      },
+      "audience": {
+       "en": "For younger innovators · Grades approximately 3–9",
+       "sv": "För yngre innovatörer · Ungefär årskurs 3–9"
+      },
+      "description": {
+       "en": "Hands-on robotics and STEM activities where students learn by building, experimenting and solving real problems.",
+       "sv": "Praktiska robotik- och STEM-aktiviteter där elever lär sig genom att bygga, experimentera och lösa verkliga problem."
+      },
+      "flow": [
+       {
+        "en": "Learn",
+        "sv": "Lär"
+       },
+       {
+        "en": "Build",
+        "sv": "Bygg"
+       },
+       {
+        "en": "Compete",
+        "sv": "Tävla"
+       },
+       {
+        "en": "Innovate",
+        "sv": "Innovera"
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "YNG RoboHack",
+       "sv": ""
+      },
+      "audience": {
+       "en": "For youth & young adults",
+       "sv": "För unga och unga vuxna"
+      },
+      "description": {
+       "en": "Students bring ideas or choose real-world problems and build solutions through robotics, software, AI and engineering.",
+       "sv": "Elever kommer med idéer eller väljer verkliga problem och bygger lösningar med robotik, mjukvara, AI och teknik."
+      },
+      "flow": [
+       {
+        "en": "Problem",
+        "sv": ""
+       },
+       {
+        "en": "Team",
+        "sv": "Lag"
+       },
+       {
+        "en": "Prototype",
+        "sv": "Prototyp"
+       },
+       {
+        "en": "Pitch",
+        "sv": ""
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "partners-ask",
+   "type": "partners-ask",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "For companies & partners",
+     "sv": "För företag och partner"
+    },
+    "title": {
+     "en": "Don't just sponsor the future. Help young people build it.",
+     "sv": "Sponsra inte bara framtiden. Hjälp unga att bygga den."
+    },
+    "button": {
+     "label": {
+      "en": "Become a Partner",
+      "sv": "Bli partner"
+     },
+     "href": "/vxo/register?tab=partner"
+    },
+    "intro": {
+     "en": "Companies can participate by:",
+     "sv": "Företag kan delta genom att:"
+    },
+    "ways": [
+     {
+      "en": "Bringing real-world problem statements",
+      "sv": "Bidra med verkliga problemformuleringar"
+     },
+     {
+      "en": "Providing mentors",
+      "sv": "Ställa upp med mentorer"
+     },
+     {
+      "en": "Hosting workshops",
+      "sv": "Hålla workshoppar"
+     },
+     {
+      "en": "Supporting technology or equipment",
+      "sv": "Bidra med teknik eller utrustning"
+     },
+     {
+      "en": "Sponsoring challenges",
+      "sv": "Sponsra utmaningar"
+     },
+     {
+      "en": "Supporting girls in STEM",
+      "sv": "Stötta tjejer inom STEM"
+     },
+     {
+      "en": "Helping validate promising ideas",
+      "sv": "Hjälpa till att validera lovande idéer"
+     }
+    ]
+   }
+  },
+  {
+   "id": "details",
+   "type": "details",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Växjö",
+     "sv": ""
+    },
+    "title": {
+     "en": "Event details",
+     "sv": "Praktisk info"
+    },
+    "rows": [
+     {
+      "label": {
+       "en": "Dates",
+       "sv": "Datum"
+      },
+      "value": {
+       "en": "21–22 November 2026",
+       "sv": "21–22 november 2026"
+      }
+     },
+     {
+      "label": {
+       "en": "Venue",
+       "sv": "Plats"
+      },
+      "value": {
+       "en": "Linnaeus University, Växjö",
+       "sv": "Linnéuniversitetet, Växjö"
+      }
+     },
+     {
+      "label": {
+       "en": "Tracks",
+       "sv": "Spår"
+      },
+      "value": {
+       "en": "Robotics · Code · Hack",
+       "sv": "Robotik · Kod · Hack"
+      }
+     },
+     {
+      "label": {
+       "en": "Who can join",
+       "sv": "Vem kan delta"
+      },
+      "value": {
+       "en": "Students, developers and young innovators",
+       "sv": "Elever, utvecklare och unga innovatörer"
+      }
+     },
+     {
+      "label": {
+       "en": "Team size",
+       "sv": "Lagstorlek"
+      },
+      "value": {
+       "en": "",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "Powered by",
+       "sv": "Arrangeras av"
+      },
+      "value": {
+       "en": "INIAC × LNU AI Society",
+       "sv": ""
+      }
+     }
+    ],
+    "tbc": {
+     "en": "TBC",
+     "sv": "Meddelas senare"
+    }
+   }
+  },
+  {
+   "id": "vote",
+   "type": "vote",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "COMMUNITY VOTING ARENA // {city}",
+     "sv": ""
+    },
+    "title": {
+     "en": "Vote for an Idea of Young Minds",
+     "sv": ""
+    },
+    "intro": {
+     "en": "Explore innovations submitted by students across schools and vote to propel the best ideas to {finals}!",
+     "sv": ""
+    },
+    "closedTitle": {
+     "en": "Ideas of Young Minds",
+     "sv": "Unga idéer"
+    },
+    "closedIntro": {
+     "en": "Public voting has closed. These are the published ideas with their final votes.",
+     "sv": "Den öppna omröstningen har stängt. Här är de publicerade idéerna med sina slutliga röster."
+    },
+    "votingClosed": {
+     "en": "Voting closed",
+     "sv": "Omröstningen är stängd"
+    },
+    "submitButton": {
+     "en": "+ Submit Idea",
+     "sv": ""
+    },
+    "allIdeasButton": {
+     "en": "All Ideas Arena",
+     "sv": ""
+    },
+    "categoryLabel": {
+     "en": "Category:",
+     "sv": ""
+    },
+    "allCategories": {
+     "en": "All Segregations",
+     "sv": ""
+    },
+    "filterAll": {
+     "en": "All Ideas",
+     "sv": "Alla idéer"
+    },
+    "filterKid": {
+     "en": "Kid InnoHack",
+     "sv": ""
+    },
+    "filterYoung": {
+     "en": "Young InnoHack",
+     "sv": ""
+    },
+    "problemLabel": {
+     "en": "Problem",
+     "sv": ""
+    },
+    "solutionLabel": {
+     "en": "Solution",
+     "sv": "Lösning"
+    },
+    "loading": {
+     "en": "Loading young minds' ideas...",
+     "sv": ""
+    },
+    "emptyTitle": {
+     "en": "No ideas in this segregation yet",
+     "sv": ""
+    },
+    "emptyText": {
+     "en": "Be the first school student to submit an idea in this category!",
+     "sv": ""
+    },
+    "emptyButton": {
+     "en": "Submit Student Idea",
+     "sv": ""
+    },
+    "noPhoto": {
+     "en": "Concept Blueprint",
+     "sv": ""
+    },
+    "defaultCategory": {
+     "en": "Innovation",
+     "sv": ""
+    },
+    "votes": {
+     "en": "{n} votes",
+     "sv": ""
+    },
+    "defaultDescription": {
+     "en": "Student concept submission.",
+     "sv": ""
+    },
+    "voiceNote": {
+     "en": "Voice Note Pitch",
+     "sv": ""
+    },
+    "playing": {
+     "en": "Playing pitch audio...",
+     "sv": ""
+    },
+    "listen": {
+     "en": "Listen",
+     "sv": ""
+    },
+    "pause": {
+     "en": "Pause",
+     "sv": ""
+    },
+    "voteButton": {
+     "en": "Vote for this Idea",
+     "sv": ""
+    },
+    "voted": {
+     "en": "Voted",
+     "sv": ""
+    },
+    "copyLink": {
+     "en": "Copy campaign link",
+     "sv": ""
+    },
+    "bannerEyebrow": {
+     "en": "TOP 10 LEADERBOARD & FULL ARENA",
+     "sv": ""
+    },
+    "bannerTitle": {
+     "en": "Want to see all {count} student innovations?",
+     "sv": ""
+    },
+    "bannerText": {
+     "en": "Head to the full public voting arena to view the ranked leaderboard, search by school, and support young innovators.",
+     "sv": ""
+    },
+    "bannerButton": {
+     "en": "View All Ideas & Leaderboard",
+     "sv": ""
+    }
+   }
+  },
+  {
+   "id": "join",
+   "type": "join",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Get involved",
+     "sv": "Var med"
+    },
+    "title": {
+     "en": "Build something real",
+     "sv": "Bygg något verkligt"
+    },
+    "intro": {
+     "en": "Choose how you want to take part. Each option opens its form.",
+     "sv": "Välj hur du vill vara med. Varje val öppnar sitt formulär."
+    },
+    "cards": [
+     {
+      "emoji": "💡",
+      "title": {
+       "en": "Bring Your Idea",
+       "sv": "Kom med din idé"
+      },
+      "desc": {
+       "en": "Text, drawing, voice note or video, then public voting",
+       "sv": "Text, skiss, röstmeddelande eller video, sedan röstning"
+      },
+      "href": "/vxo/register?tab=submit-idea"
+     },
+     {
+      "emoji": "🏆",
+      "title": {
+       "en": "Join the RoboHack",
+       "sv": "Var med i RoboHack"
+      },
+      "desc": {
+       "en": "Register your team for 21–22 November 2026",
+       "sv": "Anmäl ert lag till 21–22 november 2026"
+      },
+      "href": "/vxo/register?tab=hackathon"
+     },
+     {
+      "emoji": "🙋",
+      "title": {
+       "en": "Volunteer",
+       "sv": "Volontär"
+      },
+      "desc": {
+       "en": "Help run YNG RoboHack Växjö",
+       "sv": "Hjälp till på YNG RoboHack Växjö"
+      },
+      "href": "/vxo/register?tab=volunteer"
+     },
+     {
+      "emoji": "🏢",
+      "title": {
+       "en": "Become a Partner",
+       "sv": "Bli partner"
+      },
+      "desc": {
+       "en": "Problem statements, mentors, workshops or equipment",
+       "sv": "Problemformuleringar, mentorer, workshoppar eller utrustning"
+      },
+      "href": "/vxo/register?tab=partner"
+     }
+    ],
+    "openForm": {
+     "en": "Open form",
+     "sv": "Öppna formuläret"
+    },
+    "ideas": {
+     "visible": true,
+     "emoji": "⭐",
+     "title": {
+      "en": "Ideas & Vote",
+      "sv": "Idéer och röstning"
+     },
+     "desc": {
+      "en": "See the ideas and vote for your favourite",
+      "sv": "Se idéerna och rösta på din favorit"
+     },
+     "button": {
+      "en": "Vote",
+      "sv": "Rösta"
+     },
+     "href": "/vxo/ideas"
+    }
+   }
+  },
+  {
+   "id": "jury",
+   "type": "people",
+   "visible": true,
+   "title": {
+    "en": "Jury",
+    "sv": "Jury"
+   },
+   "intro": {
+    "en": "",
+    "sv": ""
+   },
+   "emptyText": {
+    "en": "The jury will be announced soon.",
+    "sv": "Juryn presenteras snart."
+   },
+   "people": []
+  },
+  {
+   "id": "speakers",
+   "type": "people",
+   "visible": true,
+   "title": {
+    "en": "Speakers",
+    "sv": "Talare"
+   },
+   "intro": {
+    "en": "",
+    "sv": ""
+   },
+   "emptyText": {
+    "en": "Speakers will be announced soon.",
+    "sv": "Talarna presenteras snart."
+   },
+   "people": []
+  },
+  {
+   "id": "volunteer",
+   "type": "volunteer",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "VOLUNTEERS // YNG ROBOHACK VÄXJÖ",
+     "sv": "VOLONTÄRER // YNG ROBOHACK VÄXJÖ"
+    },
+    "title": {
+     "en": "Volunteer at YNG RoboHack Växjö",
+     "sv": "Bli volontär på YNG RoboHack Växjö"
+    },
+    "body": {
+     "en": "Help us run RoboHack 2026 at Linnaeus University, Växjö on 21–22 November 2026. Pick your role and your time.",
+     "sv": "Hjälp oss att genomföra RoboHack 2026 på Linnéuniversitetet, Växjö den 21–22 november 2026. Välj din roll och din tid."
+    },
+    "button": {
+     "label": {
+      "en": "REGISTER AS A VOLUNTEER",
+      "sv": "ANMÄL DIG SOM VOLONTÄR"
+     },
+     "href": "/vxo/register?tab=volunteer"
+    }
+   }
+  },
+  {
+   "id": "footer",
+   "type": "footer",
+   "visible": true,
+   "data": {
+    "title": {
+     "en": "YNG ROBOHACK VÄXJÖ 2026",
+     "sv": ""
+    },
+    "description": {
+     "en": "A youth innovation platform where curiosity becomes STEM learning, ideas become prototypes, and young people become future innovators.",
+     "sv": "En innovationsplattform för unga där nyfikenhet blir STEM-lärande, idéer blir prototyper och unga blir framtidens innovatörer."
+    },
+    "location": {
+     "en": "VÄXJÖ, SWEDEN",
+     "sv": ""
+    },
+    "audience": {
+     "en": "ROBOTICS · CODE · HACK",
+     "sv": ""
+    },
+    "programmeTitle": {
+     "en": "ROBOHACK",
+     "sv": ""
+    },
+    "programmeLinks": [
+     {
+      "label": {
+       "en": "Home",
+       "sv": "Hem"
+      },
+      "href": "/vxo"
+     },
+     {
+      "label": {
+       "en": "Three tracks",
+       "sv": "Tre spår"
+      },
+      "href": "/vxo#tracks"
+     },
+     {
+      "label": {
+       "en": "The journey",
+       "sv": "Resan"
+      },
+      "href": "/vxo#journey"
+     },
+     {
+      "label": {
+       "en": "Challenges",
+       "sv": "Utmaningar"
+      },
+      "href": "/vxo#challenges"
+     },
+     {
+      "label": {
+       "en": "Ideas & Vote",
+       "sv": "Idéer och röstning"
+      },
+      "href": "/vxo/ideas"
+     },
+     {
+      "label": {
+       "en": "Event details",
+       "sv": "Praktisk info"
+      },
+      "href": "/vxo#details"
+     }
+    ],
+    "orgTitle": {
+     "en": "ORGANIZATION & CONTACT",
+     "sv": "ORGANISATION OCH KONTAKT"
+    },
+    "orgLinks": [
+     {
+      "label": {
+       "en": "For companies & partners",
+       "sv": "För företag och partner"
+      },
+      "href": "/vxo#partners"
+     },
+     {
+      "label": {
+       "en": "About the platform",
+       "sv": "Om plattformen"
+      },
+      "href": "/vxo#about"
+     }
+    ],
+    "email": "contact@iniac.se",
+    "orgLines": [
+     {
+      "en": "INIAC × LNU AI Society",
+      "sv": ""
+     },
+     {
+      "en": "Växjö, Sweden",
+      "sv": ""
+     }
+    ],
+    "registerTitle": {
+     "en": "REGISTER",
+     "sv": ""
+    },
+    "registerText": {
+     "en": "Registration is open for RoboHack 2026 at Linnaeus University, Växjö, 21–22 November 2026.",
+     "sv": "Anmälan är öppen till RoboHack 2026 på Linnéuniversitetet, Växjö, 21–22 november 2026."
+    },
+    "register": {
+     "label": {
+      "en": "JOIN ROBOHACK",
+      "sv": "VAR MED I ROBOHACK"
+     },
+     "href": "/vxo/register?tab=hackathon"
+    },
+    "copyright": {
+     "en": "© 2026 YNG ROBOHACK VÄXJÖ · INIAC",
+     "sv": ""
+    },
+    "complianceLine": {
+     "en": "LOW-VOLTAGE 6V HARDWARE · GDPR-COMPLIANT STUDENT PRIVACY",
+     "sv": ""
+    }
+   }
+  }
+ ]
+}

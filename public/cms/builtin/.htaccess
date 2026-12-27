@@ -1,0 +1,7 @@
+# Each site's built-in home sections (written by `npm run cms:builtin`), read by the Site CMS in the INIAC Admin
+# Panel on another domain. The content is public (it is in the site's own JavaScript); nothing private is here.
+<IfModule mod_headers.c>
+  Header set Access-Control-Allow-Origin "*"
+  # Always revalidated, so the Site CMS sees a deploy's new built-in content at once
+  Header set Cache-Control "no-cache"
+</IfModule>

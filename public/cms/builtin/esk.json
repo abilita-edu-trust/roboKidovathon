@@ -1,0 +1,1763 @@
+{
+ "site": "esk",
+ "sections": [
+  {
+   "id": "header",
+   "type": "header",
+   "visible": true,
+   "data": {
+    "brand": {
+     "en": "ESKILSTUNA FUTURE INNOVATORS",
+     "sv": ""
+    },
+    "brandChip": {
+     "en": "2026",
+     "sv": ""
+    },
+    "links": [
+     {
+      "label": {
+       "en": "Home",
+       "sv": "Hem"
+      },
+      "href": "/esk"
+     },
+     {
+      "label": {
+       "en": "RoboKidovation",
+       "sv": ""
+      },
+      "href": "/esk#teams-final-day"
+     },
+     {
+      "label": {
+       "en": "Ideas & Vote",
+       "sv": "Idéer och röstning"
+      },
+      "href": "/esk/ideas"
+     },
+     {
+      "label": {
+       "en": "Register",
+       "sv": "Registrering"
+      },
+      "href": "/esk/register"
+     },
+     {
+      "label": {
+       "en": "Details",
+       "sv": "Praktisk info"
+      },
+      "href": "/esk#details"
+     },
+     {
+      "label": {
+       "en": "Contact",
+       "sv": "Kontakt"
+      },
+      "href": "/esk#contact-us"
+     }
+    ],
+    "registerLabel": {
+     "en": "REGISTER SCHOOL, ASSOCIATION OR TEAM",
+     "sv": "REGISTRERA SKOLA, FÖRENING ELLER LAG"
+    },
+    "registerShort": {
+     "en": "REGISTER",
+     "sv": "REGISTRERA"
+    },
+    "season": {
+     "en": "Eskilstuna, Sweden · 2026 Season",
+     "sv": "Eskilstuna, Sverige · Säsong 2026"
+    }
+   }
+  },
+  {
+   "id": "hero",
+   "type": "hero",
+   "visible": true,
+   "data": {
+    "badge": {
+     "en": "FINALS: 2 DECEMBER 2026 · IES ESKILSTUNA, SWEDEN",
+     "sv": ""
+    },
+    "lines": [
+     {
+      "en": "Build ideas.",
+      "sv": "Bygg idéer."
+     },
+     {
+      "en": "Test them.",
+      "sv": "Testa dem."
+     },
+     {
+      "en": "Take them further.",
+      "sv": "Ta dem vidare."
+     }
+    ],
+    "intro": {
+     "en": "Eskilstuna Future Innovators — hands-on STEM robotics with RoboKidovation, for schools, associations and independent teams — RoboKido Junior, Senior and GYM, and grades 1–2 as participants.",
+     "sv": "Eskilstuna Future Innovators — praktisk STEM-robotik med RoboKidovation, för skolor, föreningar och fristående lag — RoboKido Junior, Senior och GYM, och årskurs 1–2 som deltagare."
+    },
+    "events": [],
+    "primary": {
+     "label": {
+      "en": "REGISTER SCHOOL, ASSOCIATION OR TEAM",
+      "sv": "REGISTRERA SKOLA, FÖRENING ELLER LAG"
+     },
+     "href": "/esk/register"
+    },
+    "secondary": {
+     "label": {
+      "en": "EXPLORE ROBOKIDOVATION",
+      "sv": "UTFORSKA ROBOKIDOVATION"
+     },
+     "href": "/esk#teams-final-day"
+    },
+    "facts": [
+     {
+      "label": {
+       "en": "REG OPENS",
+       "sv": ""
+      },
+      "value": {
+       "en": "12 OCTOBER 2026",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "SCHOOL DEMO",
+       "sv": ""
+      },
+      "value": {
+       "en": "16 OCTOBER 2026",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "FINALS DATE",
+       "sv": ""
+      },
+      "value": {
+       "en": "2 DECEMBER 2026",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "VENUE",
+       "sv": ""
+      },
+      "value": {
+       "en": "IES ESKILSTUNA",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "NEXT STAGE",
+       "sv": ""
+      },
+      "value": {
+       "en": "MAY 2027",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "FLIGHT TICKETS",
+       "sv": ""
+      },
+      "value": {
+       "en": "TOP 1–2 TEAMS*",
+       "sv": ""
+      }
+     }
+    ],
+    "image": "/site/arena_court_hd.jpg",
+    "video": "",
+    "promo": {
+     "visible": false,
+     "image": "",
+     "alt": {
+      "en": "",
+      "sv": ""
+     },
+     "href": ""
+    }
+   }
+  },
+  {
+   "id": "partners",
+   "type": "partners",
+   "visible": true,
+   "data": {
+    "logos": [
+     {
+      "name": "Indisk BarnKlubb (IBK) Västerås",
+      "logo": "/ibk logo.png",
+      "role": {
+       "en": "Co-host",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "INIAC",
+      "logo": "/iniac logo.png",
+      "role": {
+       "en": "Programme & Pedagogy Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "SkillSkolan",
+      "logo": "/skillskolan logo.png",
+      "role": {
+       "en": "Education Delivery Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "Blix",
+      "logo": "/blix a thon logo.png",
+      "role": {
+       "en": "Technology & Kit Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "ABF Västerås",
+      "logo": "/ibk-assets/abf.png",
+      "role": {
+       "en": "Venue Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     }
+    ]
+   }
+  },
+  {
+   "id": "meet-us",
+   "type": "meet-us",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Workshops & demos near you",
+     "sv": ""
+    },
+    "title": {
+     "en": "Meet Us At",
+     "sv": ""
+    },
+    "studentsLabel": {
+     "en": "Students Registered",
+     "sv": ""
+    },
+    "schoolsLabel": {
+     "en": "Schools Registered",
+     "sv": ""
+    },
+    "ideasLabel": {
+     "en": "Ideas Submitted",
+     "sv": ""
+    },
+    "morning": {
+     "en": "Morning",
+     "sv": ""
+    },
+    "afternoon": {
+     "en": "Afternoon",
+     "sv": ""
+    },
+    "kinds": {
+     "demo": {
+      "en": "Demo",
+      "sv": ""
+     },
+     "workshop": {
+      "en": "Workshop",
+      "sv": ""
+     },
+     "hackathon": {
+      "en": "Young Inno Hack",
+      "sv": ""
+     },
+     "association": {
+      "en": "Association",
+      "sv": ""
+     }
+    }
+   }
+  },
+  {
+   "id": "journey",
+   "type": "journey",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "NAVIGATE YOUR COMPETITION JOURNEY",
+     "sv": ""
+    },
+    "title": {
+     "en": "Designed for Students, Parents & Teachers",
+     "sv": ""
+    },
+    "intro": {
+     "en": "Whether you want to build robots, enroll your child, or bring hands-on STEM into your classroom, follow these clear visual steps to get started immediately.",
+     "sv": ""
+    },
+    "programmes": [],
+    "rulesButton": {
+     "label": {
+      "en": "Rules",
+      "sv": ""
+     },
+     "href": "/esk#teams-final-day"
+    },
+    "stepLabel": {
+     "en": "Step {n} of {total}",
+     "sv": ""
+    },
+    "dates": [
+     {
+      "label": {
+       "en": "Registration opens",
+       "sv": ""
+      },
+      "value": {
+       "en": "12 October 2026",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "School demo",
+       "sv": ""
+      },
+      "value": {
+       "en": "16 October 2026",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "Finals",
+       "sv": ""
+      },
+      "value": {
+       "en": "2 December 2026 (IES Eskilstuna)",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "International stage",
+       "sv": ""
+      },
+      "value": {
+       "en": "May 2027*",
+       "sv": ""
+      }
+     }
+    ],
+    "note": {
+     "en": "* Flight ticket possibility for 1–2 teams (subject to rules & confirmation)",
+     "sv": ""
+    },
+    "audiences": [
+     {
+      "icon": "GraduationCap",
+      "label": {
+       "en": "For Students",
+       "sv": ""
+      },
+      "tagline": {
+       "en": "Invent, Build Robots & Compete",
+       "sv": ""
+      },
+      "summary": {
+       "en": "Join hands-on robotics, program autonomous rovers, or submit your bold ideas for the future.",
+       "sv": ""
+      },
+      "eligibility": {
+       "en": "Grades 1–9 & Gymnasium (Individuals, School Teams & Independent Squads)",
+       "sv": ""
+      },
+      "cta": {
+       "label": {
+        "en": "Register a Student or Team",
+        "sv": ""
+       },
+       "href": "/esk/register?tab=workshop"
+      },
+      "altCta": {
+       "label": {
+        "en": "Submit Your Innovation Idea",
+        "sv": ""
+       },
+       "href": "/esk/register?tab=submit-idea"
+      },
+      "steps": [
+       {
+        "title": {
+         "en": "Discover the Competition",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Explore the Robo-Sprint and Robo-Precision challenges and pick your category.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Explore Tracks",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Check Your Category",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Junior (Grades 3–6), Senior (Grades 7–9), Gymnasium, or Grades 1–2 participant session.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Eligibility",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Register Online",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Sign up as a team or submit an idea with voice notes, sketches, or video pitches.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Online Intake",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Hands-On Build & Practice",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Assemble official hardware kits and practice on regulation 244 × 122 cm arena mats.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Preparation",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Grand Finals & Elevation",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Compete in the Final on 2 December 2026 at IES Eskilstuna. Top 1–2 teams may qualify for flight tickets to the international stage (May 2027)*.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Arena Showdown",
+         "sv": ""
+        }
+       }
+      ]
+     },
+     {
+      "icon": "Users",
+      "label": {
+       "en": "For Parents",
+       "sv": ""
+      },
+      "tagline": {
+       "en": "Empower Practical STEM Skills",
+       "sv": ""
+      },
+      "summary": {
+       "en": "Give your child real-world engineering, teamwork, and problem-solving experience with official mentors.",
+       "sv": ""
+      },
+      "eligibility": {
+       "en": "All students aged 7–19. Independent family & neighbourhood teams welcome.",
+       "sv": ""
+      },
+      "cta": {
+       "label": {
+        "en": "Register Your Child / Team",
+        "sv": ""
+       },
+       "href": "/esk/register?tab=workshop"
+      },
+      "altCta": {
+       "label": {
+        "en": "Submit an Idea",
+        "sv": ""
+       },
+       "href": "/esk/register?tab=submit-idea"
+      },
+      "steps": [
+       {
+        "title": {
+         "en": "Discover the Programme",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Structured 20-hour STEM robotics curriculum and open innovation challenges.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Hands-On STEM",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Understand Requirements",
+         "sv": ""
+        },
+        "desc": {
+         "en": "No prior robotics experience needed. All kits, tools, and training materials are supplied.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Zero Barrier",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Register Easily",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Complete the quick registration form and receive an official confirmation token.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Instant Token",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Guided Mentorship",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Children learn mechanics, motors, sensors, and coding in supportive, friendly sessions.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Mentorship",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Finals Day Celebration",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Attend the Final on 2 December 2026 at IES Eskilstuna and celebrate student achievements.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Family Friendly",
+         "sv": ""
+        }
+       }
+      ]
+     },
+     {
+      "icon": "School",
+      "label": {
+       "en": "For Teachers & Schools",
+       "sv": ""
+      },
+      "tagline": {
+       "en": "Bring STEM & Robotics to Your Class",
+       "sv": ""
+      },
+      "summary": {
+       "en": "Lgr22 curriculum-aligned robotics demos and 20-hour STEM workshops delivered straight to your school.",
+       "sv": ""
+      },
+      "eligibility": {
+       "en": "Primary, Middle, and Secondary schools, and educational associations across Sweden.",
+       "sv": ""
+      },
+      "cta": {
+       "label": {
+        "en": "Book School Demo or Workshop",
+        "sv": ""
+       },
+       "href": "/esk/register?tab=demo"
+      },
+      "altCta": {
+       "label": {
+        "en": "Register Association / Class",
+        "sv": ""
+       },
+       "href": "/esk/register?tab=association"
+      },
+      "steps": [
+       {
+        "title": {
+         "en": "Discover School Pathways",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Auditorium demos, hands-on classroom workshops, and in-school qualifiers.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Lgr22 Aligned",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Review Curriculum Fit",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Integrates with Technology and Physics syllabus requirements without altering lesson plans.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Turnkey Solution",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Request a Session",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Pick your preferred school dates and schedule a coordinator call.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "Flexible Dates",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Equipment & Delivery",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Kits, mats, and certified instructors arrive at your school. Zero school budget required.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "All Provided",
+         "sv": ""
+        }
+       },
+       {
+        "title": {
+         "en": "Represent Your School",
+         "sv": ""
+        },
+        "desc": {
+         "en": "Up to 4 teams per school or association qualify for the Final on 2 December 2026 at IES Eskilstuna.",
+         "sv": ""
+        },
+        "badge": {
+         "en": "School Glory",
+         "sv": ""
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "programme",
+   "type": "programme",
+   "visible": true,
+   "data": {
+    "banner": "/esk.jpeg",
+    "card": {
+     "theme": "robo",
+     "icon": "Bot",
+     "title": {
+      "en": "RoboKidovation",
+      "sv": ""
+     },
+     "tagline": {
+      "en": "LEARN. TEST. IMPROVE. COMPETE.",
+      "sv": "LÄR. TESTA. FÖRBÄTTRA. TÄVLA."
+     },
+     "intro": [
+      {
+       "en": "Hands-on robotics challenge for teams from schools and associations.",
+       "sv": "Praktisk robotikutmaning för lag från skolor och föreningar."
+      },
+      {
+       "en": "No previous experience needed.",
+       "sv": "Inga förkunskaper krävs."
+      },
+      {
+       "en": "Junior: grades 3–6 · Senior: grades 7–9 · GYM: programmable bot.",
+       "sv": "Junior: åk 3–6 · Senior: åk 7–9 · GYM: programmerbar robot."
+      }
+     ],
+     "steps": [
+      {
+       "icon": "Presentation",
+       "title": {
+        "en": "Registration opens",
+        "sv": "Anmälan öppnar"
+       },
+       "subtitle": {
+        "en": "For schools, associations and independent teams",
+        "sv": "För skolor, föreningar och fristående lag"
+       },
+       "date": {
+        "en": "12 October 2026",
+        "sv": "12 oktober 2026"
+       },
+       "highlight": false
+      },
+      {
+       "icon": "Cpu",
+       "title": {
+        "en": "School demo",
+        "sv": "Skoldemo"
+       },
+       "subtitle": {
+        "en": "See the robots and try the challenges",
+        "sv": "Se robotarna och prova utmaningar"
+       },
+       "date": {
+        "en": "16 October 2026",
+        "sv": "16 oktober 2026"
+       },
+       "highlight": false
+      },
+      {
+       "icon": "Users",
+       "title": {
+        "en": "Hands-on workshops",
+        "sv": "Workshoppar"
+       },
+       "subtitle": {
+        "en": "Teams form at the first workshop",
+        "sv": "Lagen bildas på första workshoppen"
+       },
+       "date": {
+        "en": "October–November 2026",
+        "sv": "oktober–november 2026"
+       },
+       "highlight": false
+      },
+      {
+       "icon": "Trophy",
+       "title": {
+        "en": "Competition final",
+        "sv": "Final"
+       },
+       "subtitle": {
+        "en": "Arena tournament at IES Eskilstuna",
+        "sv": "Arenatävling på IES Eskilstuna"
+       },
+       "date": {
+        "en": "2 December 2026",
+        "sv": "2 december 2026"
+       },
+       "highlight": true
+      },
+      {
+       "icon": "Rocket",
+       "title": {
+        "en": "International stage",
+        "sv": "Internationellt steg"
+       },
+       "subtitle": {
+        "en": "Flight tickets possible for 1–2 teams*",
+        "sv": "Flygbiljetter möjliga för 1–2 lag*"
+       },
+       "date": {
+        "en": "May 2027",
+        "sv": "maj 2027"
+       },
+       "highlight": true
+      }
+     ],
+     "callout": {
+      "en": "Up to 4 teams from each participating school or association qualify for the final on 2 December 2026 at IES Eskilstuna.",
+      "sv": "Upp till 4 lag från varje deltagande skola eller förening går vidare till finalen den 2 december 2026 på IES Eskilstuna."
+     },
+     "cta": {
+      "label": {
+       "en": "EXPLORE ROBOKIDOVATION",
+       "sv": "UTFORSKA ROBOKIDOVATION"
+      },
+      "href": "/esk#teams-final-day"
+     }
+    }
+   }
+  },
+  {
+   "id": "teams",
+   "type": "teams",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "RoboKidovation 2026",
+     "sv": ""
+    },
+    "title": {
+     "en": "Categories, teams & final day",
+     "sv": "Kategorier, lag & finaldag"
+    },
+    "postersTitle": {
+     "en": "Build & Play, Junior Robo Sprint and Senior Robo Sprint",
+     "sv": "Build & Play, Junior Robo Sprint och Senior Robo Sprint"
+    },
+    "posters": [],
+    "codingLabel": {
+     "en": "Coding",
+     "sv": "Programmering"
+    },
+    "skillsLabel": {
+     "en": "Workshop skills",
+     "sv": "Workshopfärdigheter"
+    },
+    "categories": [
+     {
+      "name": {
+       "en": "RoboKido Junior",
+       "sv": ""
+      },
+      "colour": "Junior",
+      "level": {
+       "en": "Basic",
+       "sv": "Grundnivå"
+      },
+      "grades": {
+       "en": "Grades 3–6",
+       "sv": "Årskurs 3–6"
+      },
+      "focus": {
+       "en": "Building, motors, joystick/control, teamwork",
+       "sv": "Bygga, motorer, joystick/styrning, lagarbete"
+      },
+      "coding": {
+       "en": "Not required",
+       "sv": "Krävs inte"
+      },
+      "skills": [
+       {
+        "en": "Motor control",
+        "sv": "Motorstyrning"
+       },
+       {
+        "en": "chassis/building",
+        "sv": "chassi/bygge"
+       },
+       {
+        "en": "joystick",
+        "sv": ""
+       },
+       {
+        "en": "testing",
+        "sv": "testning"
+       },
+       {
+        "en": "simple obstacle tasks",
+        "sv": "enkla hinderuppgifter"
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "RoboKido Senior",
+       "sv": ""
+      },
+      "colour": "Senior",
+      "level": {
+       "en": "Advanced",
+       "sv": "Avancerad"
+      },
+      "grades": {
+       "en": "Grades 7–9",
+       "sv": "Årskurs 7–9"
+      },
+      "focus": {
+       "en": "Sensors, mechanisms, problem-solving, basic automation",
+       "sv": "Sensorer, mekanismer, problemlösning, enkel automation"
+      },
+      "coding": {
+       "en": "Intro/basic coding",
+       "sv": "Introduktion/grundläggande programmering"
+      },
+      "skills": [
+       {
+        "en": "Motors",
+        "sv": "Motorer"
+       },
+       {
+        "en": "sensors",
+        "sv": "sensorer"
+       },
+       {
+        "en": "basic ESP32 logic",
+        "sv": "grundläggande ESP32-logik"
+       },
+       {
+        "en": "testing",
+        "sv": "testning"
+       },
+       {
+        "en": "simple autonomous functions",
+        "sv": "enkla autonoma funktioner"
+       }
+      ]
+     },
+     {
+      "name": {
+       "en": "RoboKido GYM",
+       "sv": ""
+      },
+      "colour": "GYM",
+      "level": {
+       "en": "Programmable bot",
+       "sv": "Programmerbar robot"
+      },
+      "grades": {
+       "en": "Gymnasium",
+       "sv": "Gymnasiet"
+      },
+      "focus": {
+       "en": "Programmable/autonomous robot",
+       "sv": "Programmerbar/autonom robot"
+      },
+      "coding": {
+       "en": "Required",
+       "sv": "Krävs"
+      },
+      "skills": [
+       {
+        "en": "ESP32 programming",
+        "sv": "ESP32-programmering"
+       },
+       {
+        "en": "sensors",
+        "sv": "sensorer"
+       },
+       {
+        "en": "motor control",
+        "sv": "motorstyrning"
+       },
+       {
+        "en": "line/maze concepts",
+        "sv": "linje-/labyrintkoncept"
+       },
+       {
+        "en": "debugging and autonomous robot development",
+        "sv": "felsökning och utveckling av autonom robot"
+       }
+      ]
+     }
+    ],
+    "teamsTitle": {
+     "en": "Teams",
+     "sv": "Lag"
+    },
+    "teamFacts": [
+     {
+      "icon": "Users",
+      "value": {
+       "en": "4–5 per team",
+       "sv": "4–5 per lag"
+      },
+      "text": {
+       "en": "Sign up as a team, or on your own and we place you in one.",
+       "sv": "Anmäl ett lag, eller dig själv så placerar vi dig i ett."
+      }
+     },
+     {
+      "icon": "CalendarDays",
+      "value": {
+       "en": "Teams form in Nov, week 1",
+       "sv": "Lagen bildas nov v. 1"
+      },
+      "text": {
+       "en": "At the first workshop, balanced by age, experience and gender.",
+       "sv": "På första workshoppen, balanserade efter ålder, erfarenhet och kön."
+      }
+     },
+     {
+      "icon": "RefreshCw",
+      "value": {
+       "en": "Everyone rotates roles",
+       "sv": "Alla roterar roller"
+      },
+      "text": {
+       "en": "No one does all the technical work.",
+       "sv": "Ingen gör allt tekniskt arbete."
+      }
+     },
+     {
+      "icon": "Code2",
+      "value": {
+       "en": "No coding needed to start",
+       "sv": "Ingen kod krävs för att börja"
+      },
+      "text": {
+       "en": "Juniors need none; older teams get intro support.",
+       "sv": "Junior behöver ingen; äldre lag får introduktion."
+      }
+     },
+     {
+      "icon": "UserCheck",
+      "value": {
+       "en": "Come to the workshops",
+       "sv": "Kom till workshopparna"
+      },
+      "text": {
+       "en": "Attending them keeps your team in the final.",
+       "sv": "Att delta håller laget kvar i finalen."
+      }
+     }
+    ],
+    "rolesTitle": {
+     "en": "Roles you rotate through",
+     "sv": "Roller ni roterar mellan"
+    },
+    "roles": [
+     {
+      "icon": "Wrench",
+      "label": {
+       "en": "Builder",
+       "sv": "Byggare"
+      }
+     },
+     {
+      "icon": "Gamepad2",
+      "label": {
+       "en": "Controller",
+       "sv": "Förare"
+      }
+     },
+     {
+      "icon": "Code2",
+      "label": {
+       "en": "Programmer",
+       "sv": "Programmerare"
+      }
+     },
+     {
+      "icon": "PenTool",
+      "label": {
+       "en": "Designer / tester",
+       "sv": "Designer / testare"
+      }
+     },
+     {
+      "icon": "Mic",
+      "label": {
+       "en": "Presenter",
+       "sv": "Presentatör"
+      }
+     }
+    ],
+    "rulesLabel": {
+     "en": "Read all {count} team rules",
+     "sv": "Läs alla {count} lagregler"
+    },
+    "rules": [
+     {
+      "en": "Each team should have 4–5 participants.",
+      "sv": "Varje lag bör ha 4–5 deltagare."
+     },
+     {
+      "en": "Students can register either as a full team or as an individual participant. Individual registrations will be grouped with other participants by the organizers.",
+      "sv": "Elever kan anmäla sig som ett helt lag eller som enskild deltagare. Enskilda anmälningar placeras i lag med andra deltagare av arrangörerna."
+     },
+     {
+      "en": "Teams will be formed during the first workshop in the first week of November.",
+      "sv": "Lagen bildas under den första workshoppen i första veckan i november."
+     },
+     {
+      "en": "Where possible, teams should be balanced by age/grade level, experience and gender. Students from different schools can be placed in the same team if needed.",
+      "sv": "Om möjligt ska lagen vara balanserade efter ålder/årskurs, erfarenhet och kön. Elever från olika skolor kan placeras i samma lag vid behov."
+     },
+     {
+      "en": "Every team should choose a team name and assign simple rotating roles such as builder, controller, programmer, designer/tester and presenter.",
+      "sv": "Varje lag väljer ett lagnamn och fördelar enkla roterande roller som byggare, förare, programmerare, designer/testare och presentatör."
+     },
+     {
+      "en": "One student should not do all the technical work. Team members should be encouraged to rotate roles during workshops.",
+      "sv": "En elev ska inte göra allt tekniskt arbete. Lagmedlemmarna uppmuntras att rotera roller under workshopparna."
+     },
+     {
+      "en": "For Junior teams, coding experience is not required. For higher categories, previous coding experience is also not mandatory; introductory support will be provided.",
+      "sv": "För Junior-lag krävs ingen programmeringserfarenhet. Inte heller i de högre kategorierna krävs tidigare erfarenhet; introducerande stöd ges."
+     },
+     {
+      "en": "Teams should attend the scheduled preparation workshops to remain eligible for the final challenge.",
+      "sv": "Lagen ska delta i de schemalagda förberedande workshopparna för att få delta i finalutmaningen."
+     },
+     {
+      "en": "If someone drops out, the organizers may move or add participants to keep teams at a workable size.",
+      "sv": "Om någon hoppar av kan arrangörerna flytta eller lägga till deltagare så att lagen behåller en fungerande storlek."
+     },
+     {
+      "en": "Final team composition should normally be fixed after the first or second workshop, so students have enough time to work together before the competition.",
+      "sv": "Lagets slutliga sammansättning bör normalt vara klar efter första eller andra workshoppen, så att eleverna hinner arbeta tillsammans före tävlingen."
+     }
+    ],
+    "beforeTitle": {
+     "en": "Before the final",
+     "sv": "Före finalen"
+    },
+    "prep": [
+     {
+      "value": {
+       "en": "3 h",
+       "sv": ""
+      },
+      "label": {
+       "en": "Guided preparation",
+       "sv": "Handledd förberedelse"
+      }
+     },
+     {
+      "value": {
+       "en": "2 × 90",
+       "sv": ""
+      },
+      "label": {
+       "en": "Minute workshops",
+       "sv": "Minuters workshoppar"
+      }
+     },
+     {
+      "value": {
+       "en": "Pick",
+       "sv": "Välj"
+      },
+      "label": {
+       "en": "Your workshop slot",
+       "sv": "Din workshoptid"
+      }
+     }
+    ],
+    "prepText": {
+     "en": "Several workshop slots open, so each team picks times that suit them.",
+     "sv": "Flera workshoptider öppnas, så varje lag väljer tider som passar."
+    },
+    "secret": {
+     "en": "Workshops teach the skills. The final problem stays secret until competition day.",
+     "sv": "Workshopparna lär ut färdigheterna. Finaluppgiften hålls hemlig till tävlingsdagen."
+    },
+    "finalTitle": {
+     "en": "Final-day format",
+     "sv": "Finaldagens upplägg"
+    },
+    "finalBadge": {
+     "en": "T − 3 h",
+     "sv": ""
+    },
+    "finalIntro": {
+     "en": "The challenge is revealed on competition day. Teams have 3 hours from check-in to submission.",
+     "sv": "Uppgiften avslöjas på tävlingsdagen. Lagen har 3 timmar från incheckning till inlämning."
+    },
+    "finalSteps": [
+     {
+      "icon": "ClipboardCheck",
+      "time": {
+       "en": "Check-in",
+       "sv": "Incheckning"
+      },
+      "label": {
+       "en": "Teams check in → kits are handed over → official problem statement announced",
+       "sv": "Lagen checkar in → kit delas ut → den officiella uppgiften presenteras"
+      },
+      "minutes": 0
+     },
+     {
+      "icon": "BookOpen",
+      "time": {
+       "en": "15 min",
+       "sv": ""
+      },
+      "label": {
+       "en": "Read the rules + team planning",
+       "sv": "Läs reglerna + planering i laget"
+      },
+      "minutes": 15
+     },
+     {
+      "icon": "Wrench",
+      "time": {
+       "en": "2 h",
+       "sv": ""
+      },
+      "label": {
+       "en": "Design, build, code and test",
+       "sv": "Designa, bygg, programmera och testa"
+      },
+      "minutes": 120
+     },
+     {
+      "icon": "Gauge",
+      "time": {
+       "en": "30 min",
+       "sv": ""
+      },
+      "label": {
+       "en": "Final testing / inspection",
+       "sv": "Sluttestning / inspektion"
+      },
+      "minutes": 30
+     },
+     {
+      "icon": "Flag",
+      "time": {
+       "en": "15 min",
+       "sv": ""
+      },
+      "label": {
+       "en": "Robot submitted to the competition area",
+       "sv": "Roboten lämnas in till tävlingsområdet"
+      },
+      "minutes": 15
+     }
+    ]
+   }
+  },
+  {
+   "id": "details",
+   "type": "details",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Eskilstuna",
+     "sv": ""
+    },
+    "title": {
+     "en": "Event details",
+     "sv": "Praktisk info"
+    },
+    "rows": [
+     {
+      "label": {
+       "en": "Key Dates",
+       "sv": "Viktiga datum"
+      },
+      "value": {
+       "en": "Registration opens: 12 October 2026 · School Demo: 16 October 2026 · Finals: 2 December 2026",
+       "sv": "Anmälan öppnar: 12 oktober 2026 · Skoldemo: 16 oktober 2026 · Final: 2 december 2026"
+      }
+     },
+     {
+      "label": {
+       "en": "Venue",
+       "sv": "Plats"
+      },
+      "value": {
+       "en": "IES Eskilstuna (Internationella Engelska Skolan Eskilstuna)",
+       "sv": ""
+      }
+     },
+     {
+      "label": {
+       "en": "Programme",
+       "sv": "Program"
+      },
+      "value": {
+       "en": "RoboKidovation STEM Robotics",
+       "sv": "RoboKidovation STEM-robotik"
+      }
+     },
+     {
+      "label": {
+       "en": "Categories",
+       "sv": "Kategorier"
+      },
+      "value": {
+       "en": "Junior (Gr 3–6) · Senior (Gr 7–9) · GYM",
+       "sv": "Junior (åk 3–6) · Senior (åk 7–9) · GYM"
+      }
+     },
+     {
+      "label": {
+       "en": "Who can join",
+       "sv": "Vem kan delta"
+      },
+      "value": {
+       "en": "Grades 1–9 & Gymnasium (Grades 1–2 as participants)",
+       "sv": "Årskurs 1–9 och gymnasiet (åk 1–2 som deltagare)"
+      }
+     },
+     {
+      "label": {
+       "en": "International Stage",
+       "sv": "Internationellt steg"
+      },
+      "value": {
+       "en": "May 2027 — Possibility of flight tickets for 1–2 winning teams (subject to official rules & confirmation)",
+       "sv": "Maj 2027 — Möjlighet till flygbiljetter för 1–2 vinnande lag (villkorat officiella regler och bekräftelse)"
+      }
+     }
+    ],
+    "tbc": {
+     "en": "TBC",
+     "sv": "Meddelas senare"
+    }
+   }
+  },
+  {
+   "id": "vote",
+   "type": "vote",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "COMMUNITY VOTING ARENA // {city}",
+     "sv": ""
+    },
+    "title": {
+     "en": "Vote for an Idea of Young Minds",
+     "sv": ""
+    },
+    "intro": {
+     "en": "Explore innovations submitted by students across schools and vote to propel the best ideas to {finals}!",
+     "sv": ""
+    },
+    "closedTitle": {
+     "en": "Ideas of Young Minds",
+     "sv": "Unga idéer"
+    },
+    "closedIntro": {
+     "en": "Public voting has closed. These are the published ideas with their final votes.",
+     "sv": "Den öppna omröstningen har stängt. Här är de publicerade idéerna med sina slutliga röster."
+    },
+    "votingClosed": {
+     "en": "Voting closed",
+     "sv": "Omröstningen är stängd"
+    },
+    "submitButton": {
+     "en": "+ Submit Idea",
+     "sv": ""
+    },
+    "allIdeasButton": {
+     "en": "All Ideas Arena",
+     "sv": ""
+    },
+    "categoryLabel": {
+     "en": "Category:",
+     "sv": ""
+    },
+    "allCategories": {
+     "en": "All Segregations",
+     "sv": ""
+    },
+    "filterAll": {
+     "en": "All Ideas",
+     "sv": "Alla idéer"
+    },
+    "filterKid": {
+     "en": "Kid InnoHack",
+     "sv": ""
+    },
+    "filterYoung": {
+     "en": "Young InnoHack",
+     "sv": ""
+    },
+    "problemLabel": {
+     "en": "Problem",
+     "sv": ""
+    },
+    "solutionLabel": {
+     "en": "Solution",
+     "sv": "Lösning"
+    },
+    "loading": {
+     "en": "Loading young minds' ideas...",
+     "sv": ""
+    },
+    "emptyTitle": {
+     "en": "No ideas in this segregation yet",
+     "sv": ""
+    },
+    "emptyText": {
+     "en": "Be the first school student to submit an idea in this category!",
+     "sv": ""
+    },
+    "emptyButton": {
+     "en": "Submit Student Idea",
+     "sv": ""
+    },
+    "noPhoto": {
+     "en": "Concept Blueprint",
+     "sv": ""
+    },
+    "defaultCategory": {
+     "en": "Innovation",
+     "sv": ""
+    },
+    "votes": {
+     "en": "{n} votes",
+     "sv": ""
+    },
+    "defaultDescription": {
+     "en": "Student concept submission.",
+     "sv": ""
+    },
+    "voiceNote": {
+     "en": "Voice Note Pitch",
+     "sv": ""
+    },
+    "playing": {
+     "en": "Playing pitch audio...",
+     "sv": ""
+    },
+    "listen": {
+     "en": "Listen",
+     "sv": ""
+    },
+    "pause": {
+     "en": "Pause",
+     "sv": ""
+    },
+    "voteButton": {
+     "en": "Vote for this Idea",
+     "sv": ""
+    },
+    "voted": {
+     "en": "Voted",
+     "sv": ""
+    },
+    "copyLink": {
+     "en": "Copy campaign link",
+     "sv": ""
+    },
+    "bannerEyebrow": {
+     "en": "TOP 10 LEADERBOARD & FULL ARENA",
+     "sv": ""
+    },
+    "bannerTitle": {
+     "en": "Want to see all {count} student innovations?",
+     "sv": ""
+    },
+    "bannerText": {
+     "en": "Head to the full public voting arena to view the ranked leaderboard, search by school, and support young innovators.",
+     "sv": ""
+    },
+    "bannerButton": {
+     "en": "View All Ideas & Leaderboard",
+     "sv": ""
+    }
+   }
+  },
+  {
+   "id": "join",
+   "type": "join",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Get involved",
+     "sv": "Var med"
+    },
+    "title": {
+     "en": "Build something real",
+     "sv": "Bygg något verkligt"
+    },
+    "intro": {
+     "en": "Choose how you want to take part. Each option opens its form.",
+     "sv": "Välj hur du vill vara med. Varje val öppnar sitt formulär."
+    },
+    "cards": [
+     {
+      "emoji": "🤖",
+      "title": {
+       "en": "School Workshop",
+       "sv": "Skolworkshop"
+      },
+      "desc": {
+       "en": "Hands-on robotics workshop at your school",
+       "sv": "Praktisk robotikworkshop på er skola"
+      },
+      "href": "/esk/register?tab=workshop"
+     },
+     {
+      "emoji": "📢",
+      "title": {
+       "en": "School Demo",
+       "sv": "Skoldemo"
+      },
+      "desc": {
+       "en": "A live robotics demo for your school",
+       "sv": "En robotikdemo live på er skola"
+      },
+      "href": "/esk/register?tab=demo"
+     },
+     {
+      "emoji": "🤝",
+      "title": {
+       "en": "Group / Association",
+       "sv": "Grupp / förening"
+      },
+      "desc": {
+       "en": "Associations, clubs and community groups",
+       "sv": "Föreningar, klubbar och grupper"
+      },
+      "href": "/esk/register?tab=association"
+     },
+     {
+      "emoji": "💡",
+      "title": {
+       "en": "Bring Your Idea",
+       "sv": "Kom med din idé"
+      },
+      "desc": {
+       "en": "Text, drawing, voice note or video, then public voting",
+       "sv": "Text, skiss, röstmeddelande eller video, sedan röstning"
+      },
+      "href": "/esk/register?tab=submit-idea"
+     },
+     {
+      "emoji": "🙋",
+      "title": {
+       "en": "Volunteer",
+       "sv": "Volontär"
+      },
+      "desc": {
+       "en": "Help run the events",
+       "sv": "Hjälp till på evenemangen"
+      },
+      "href": "/esk/register?tab=volunteer"
+     },
+     {
+      "emoji": "🏢",
+      "title": {
+       "en": "Become a Partner",
+       "sv": "Bli partner"
+      },
+      "desc": {
+       "en": "Problem statements, mentors, workshops or equipment",
+       "sv": "Problemformuleringar, mentorer, workshoppar eller utrustning"
+      },
+      "href": "/esk/register?tab=partner"
+     }
+    ],
+    "openForm": {
+     "en": "Open form",
+     "sv": "Öppna formuläret"
+    },
+    "ideas": {
+     "visible": true,
+     "emoji": "⭐",
+     "title": {
+      "en": "Ideas & Vote",
+      "sv": "Idéer och röstning"
+     },
+     "desc": {
+      "en": "See the ideas and vote for your favourite",
+      "sv": "Se idéerna och rösta på din favorit"
+     },
+     "button": {
+      "en": "Vote",
+      "sv": "Rösta"
+     },
+     "href": "/esk/ideas"
+    }
+   }
+  },
+  {
+   "id": "jury",
+   "type": "people",
+   "visible": true,
+   "title": {
+    "en": "Jury",
+    "sv": "Jury"
+   },
+   "intro": {
+    "en": "",
+    "sv": ""
+   },
+   "emptyText": {
+    "en": "The jury will be announced soon.",
+    "sv": "Juryn presenteras snart."
+   },
+   "people": []
+  },
+  {
+   "id": "speakers",
+   "type": "people",
+   "visible": true,
+   "title": {
+    "en": "Speakers",
+    "sv": "Talare"
+   },
+   "intro": {
+    "en": "",
+    "sv": ""
+   },
+   "emptyText": {
+    "en": "Speakers will be announced soon.",
+    "sv": "Talarna presenteras snart."
+   },
+   "people": []
+  },
+  {
+   "id": "volunteer",
+   "type": "volunteer",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "VOLUNTEERS // ESKILSTUNA 2026",
+     "sv": "VOLONTÄRER // ESKILSTUNA 2026"
+    },
+    "title": {
+     "en": "Volunteer with Eskilstuna Future Innovators",
+     "sv": "Bli volontär hos Eskilstuna Future Innovators"
+    },
+    "body": {
+     "en": "Help us run robotics workshops, demos and the RoboKidovation final in Eskilstuna. Pick your role, your time and the events you want to support.",
+     "sv": "Hjälp oss att genomföra robotikworkshoppar, demos och RoboKidovation-finalen i Eskilstuna. Välj din roll, din tid och de evenemang du vill stötta."
+    },
+    "button": {
+     "label": {
+      "en": "REGISTER AS A VOLUNTEER",
+      "sv": "ANMÄL DIG SOM VOLONTÄR"
+     },
+     "href": "/esk/register?tab=volunteer"
+    }
+   }
+  },
+  {
+   "id": "footer",
+   "type": "footer",
+   "visible": true,
+   "data": {
+    "title": {
+     "en": "ESKILSTUNA FUTURE INNOVATORS 2026",
+     "sv": ""
+    },
+    "description": {
+     "en": "Hands-on STEM programme and RoboKidovation robotics competition for schools, associations and independent teams in Eskilstuna.",
+     "sv": "Praktiskt STEM-program och RoboKidovation-robotiktävling för skolor, föreningar och fristående lag i Eskilstuna."
+    },
+    "location": {
+     "en": "ESKILSTUNA, SWEDEN",
+     "sv": ""
+    },
+    "audience": {
+     "en": "GRADES 1–9 & GYMNASIUM",
+     "sv": ""
+    },
+    "programmeTitle": {
+     "en": "PROGRAMME",
+     "sv": "PROGRAM"
+    },
+    "programmeLinks": [
+     {
+      "label": {
+       "en": "Home",
+       "sv": "Hem"
+      },
+      "href": "/esk"
+     },
+     {
+      "label": {
+       "en": "RoboKidovation",
+       "sv": ""
+      },
+      "href": "/esk#teams-final-day"
+     },
+     {
+      "label": {
+       "en": "Event details",
+       "sv": "Praktisk info"
+      },
+      "href": "/esk#details"
+     },
+     {
+      "label": {
+       "en": "Ideas & Vote",
+       "sv": "Idéer och röstning"
+      },
+      "href": "/esk/ideas"
+     },
+     {
+      "label": {
+       "en": "Register",
+       "sv": "Registrering"
+      },
+      "href": "/esk/register"
+     }
+    ],
+    "orgTitle": {
+     "en": "ORGANIZATION & CONTACT",
+     "sv": "ORGANISATION OCH KONTAKT"
+    },
+    "orgLinks": [
+     {
+      "label": {
+       "en": "Ways to take part",
+       "sv": "Sätt att vara med"
+      },
+      "href": "/esk#join"
+     }
+    ],
+    "email": "contact@iniac.se",
+    "orgLines": [
+     {
+      "en": "INIAC",
+      "sv": ""
+     },
+     {
+      "en": "Eskilstuna, Sweden",
+      "sv": ""
+     }
+    ],
+    "registerTitle": {
+     "en": "REGISTER",
+     "sv": ""
+    },
+    "registerText": {
+     "en": "Registration is open for schools, associations and independent teams in Eskilstuna ahead of the 2 December 2026 final at IES Eskilstuna.",
+     "sv": "Anmälan är öppen för skolor, föreningar och fristående lag i Eskilstuna inför finalen den 2 december 2026 på IES Eskilstuna."
+    },
+    "register": {
+     "label": {
+      "en": "REGISTER SCHOOL, ASSOCIATION OR TEAM",
+      "sv": "REGISTRERA SKOLA, FÖRENING ELLER LAG"
+     },
+     "href": "/esk/register"
+    },
+    "copyright": {
+     "en": "© 2026 ESKILSTUNA FUTURE INNOVATORS · INIAC",
+     "sv": ""
+    },
+    "complianceLine": {
+     "en": "LOW-VOLTAGE 6V HARDWARE · GDPR-COMPLIANT STUDENT PRIVACY",
+     "sv": ""
+    }
+   }
+  }
+ ]
+}
