@@ -130,7 +130,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           {/* Desktop Navigation Links */}
           <nav
-            className={`hidden lg:flex items-center gap-1 p-1 transition-all duration-300 ${
+            className={`hidden xl:flex items-center gap-1 p-1 transition-all duration-300 ${
               isDarkHeader
                 ? 'bg-black/30 border border-white/20 backdrop-blur-sm'
                 : 'bg-slate-100 border border-slate-200'
@@ -169,7 +169,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </nav>
 
           {/* Action Button & Language Toggle (Right) */}
-          <div className="hidden sm:flex items-center gap-2.5">
+          <div className="hidden xl:flex items-center gap-2.5">
             {/* Future Innovators regions (vfi and Riga only). Next to the full menu it only fits on very wide screens;
                 below that it is in the mobile menu, and the menus link the other region (Riga 2027, Sweden 2026). */}
             <div className="hidden min-[1800px]:block">
@@ -231,8 +231,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             </motion.a>
           </div>
 
-          {/* Mobile Right Controls: Fast Language Button + Hamburger */}
-          <div className="flex sm:hidden items-center gap-2">
+          {/* Phones, tablets and small laptops (below 1280 px): language button + menu. The full desktop menu,
+              language switch and button only fit from 1280 px. */}
+          <div className="flex xl:hidden items-center gap-2">
             <button
               type="button"
               onClick={toggleLanguage}
@@ -268,7 +269,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
               transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-              className="lg:hidden overflow-hidden bg-white border-b border-slate-200 shadow-2xl max-h-[calc(100vh-80px)] overflow-y-auto text-[#0A1930]"
+              className="xl:hidden overflow-hidden bg-white border-b border-slate-200 shadow-2xl max-h-[calc(100vh-80px)] overflow-y-auto text-[#0A1930]"
             >
               <div className="px-6 py-6 space-y-4">
                 <RegionSwitch className="w-fit" />
