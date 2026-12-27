@@ -1,0 +1,231 @@
+{
+ "checks": [
+  {
+   "site": "riga",
+   "check": "no Swedish venues, dates, prices or curriculum in Riga's own information (en)",
+   "ok": true,
+   "detail": "0 before (), 0 after"
+  },
+  {
+   "site": "riga",
+   "check": "no Swedish venues, dates, prices or curriculum in Riga's own information (lv)",
+   "ok": true,
+   "detail": "0 before (), 0 after"
+  },
+  {
+   "site": "riga",
+   "check": "no \"12–13 February\" hackathon date",
+   "ok": true,
+   "detail": "9 before, 0 after"
+  },
+  {
+   "site": "riga",
+   "check": "6 February 2027 at the International School of Riga kept",
+   "ok": true
+  },
+  {
+   "site": "riga",
+   "check": "University Grand Finale under discussion",
+   "ok": true
+  },
+  {
+   "site": "riga",
+   "check": "Riga 2027 right after the hero, then the programme, with the Swedish journey and opportunities",
+   "ok": true,
+   "detail": "header,hero,riga-2027,partners,experience,season-2026,opportunities,meet-us,journey,winners,teams,vote,jury,speakers,volunteer,footer"
+  },
+  {
+   "site": "riga",
+   "check": "partner strip: INIAC and SkillSkolan only, exactly as saved (no Blix, no IBK)",
+   "ok": true,
+   "detail": "INIAC (Programme & Pedagogy Partner), SkillSkolan (Education Delivery Partner)"
+  },
+  {
+   "site": "riga",
+   "check": "Blix not named anywhere on Riga (EN, LV)",
+   "ok": true,
+   "detail": "1 before"
+  },
+  {
+   "site": "riga",
+   "check": "menu and footer: Events opens /riga/events, Sweden 2026 opens /riga#season-2026; Young InnoHack and Register kept",
+   "ok": true,
+   "detail": "Home /riga · RoboKidovation /riga#journey-robokidovation · Young InnoHack /riga#journey-innohack · Events /riga/events · Sweden 2026 /riga#season-2026 · Register /riga/register · Contact /riga#contact-us"
+  },
+  {
+   "site": "riga",
+   "check": "the editors' Young Future InnoHack programme kept (title, audiences), only its dates changed",
+   "ok": true,
+   "detail": "3 audiences"
+  },
+  {
+   "site": "riga",
+   "check": "every enquiry route opens Riga’s own form",
+   "ok": true,
+   "detail": "/riga/register?tab=workshop /riga/register?tab=partner /riga/register?tab=partner /riga/register?tab=mentor"
+  },
+  {
+   "site": "riga",
+   "check": "the Swedish journey is labelled as Sweden",
+   "ok": true,
+   "detail": "Future Innovators 2026 in Sweden"
+  },
+  {
+   "site": "riga",
+   "check": "Riga's own RoboKidovation timeline kept (ISR sessions 20 and 27 January, 3 February 2027)",
+   "ok": true
+  },
+  {
+   "site": "vfi",
+   "check": "programme sections exactly as before (journey, experience, teams, fees, vote, …)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "site": "vfi",
+   "check": "the 2026 season, Riga 2027 and the opportunities right after the hero",
+   "ok": true,
+   "detail": "header,hero,season-2026,riga-2027,opportunities,partners,experience,journey,winners,teams,vote,jury,speakers,volunteer,read-more,footer"
+  },
+  {
+   "site": "vfi",
+   "check": "hero: 2026 season completed, four events",
+   "ok": true,
+   "detail": "FUTURE INNOVATORS · SWEDEN 2026 · SEASON COMPLETED"
+  },
+  {
+   "site": "vfi",
+   "check": "the editors' own footer kept (contact@robokidovation.se)",
+   "ok": true,
+   "detail": "contact@robokidovation.se"
+  },
+  {
+   "site": "vfi",
+   "check": "partner strip and footer description exactly as saved",
+   "ok": true
+  },
+  {
+   "site": "vfi",
+   "check": "the menu as saved plus Riga 2027 (/#riga-2027); register button books a workshop or demo",
+   "ok": true,
+   "detail": "Home · RoboKidovation  · Future InnoHack · Riga 2027 · Events · Register · About · Contact"
+  },
+  {
+   "site": "vfi",
+   "check": "hero fact boxes exactly as saved (four, English and Swedish)",
+   "ok": true,
+   "detail": "4 boxes"
+  },
+  {
+   "site": "vfi",
+   "check": "no photo or video public until approved",
+   "ok": true,
+   "detail": "1 item(s), none approved"
+  }
+ ],
+ "report": {
+  "riga": {
+   "before": [
+    "header",
+    "hero",
+    "riga-2027",
+    "partners",
+    "experience",
+    "season-2026",
+    "opportunities",
+    "meet-us",
+    "journey",
+    "winners",
+    "teams",
+    "vote",
+    "jury",
+    "speakers",
+    "volunteer",
+    "footer"
+   ],
+   "after": [
+    "header",
+    "hero",
+    "riga-2027",
+    "partners",
+    "experience",
+    "season-2026",
+    "opportunities",
+    "meet-us",
+    "journey",
+    "winners",
+    "teams",
+    "vote",
+    "jury",
+    "speakers",
+    "volunteer",
+    "footer"
+   ]
+  },
+  "rigaEnglishInLatvian": [
+   "header.brand: RIGA FUTURE INNOVATORS ",
+   "header.links[1].label: RoboKidovation",
+   "header.links[2].label: Young InnoHack",
+   "hero.events[0].title: RoboKIDovation",
+   "hero.facts[1].value: 20H STEM",
+   "riga-2027.title: Riga Future Innovators 2027",
+   "experience.cards[0].title: RoboKidovation",
+   "experience.cards[1].title: Young InnoHack",
+   "experience.venues[0].name: International School of Riga",
+   "experience.stripLeft: // RIGA FUTURE INNOVATORS 2027",
+   "meet-us.kinds.hackathon: Young Inno Hack",
+   "journey.programmes[0].title: RoboKidovation",
+   "journey.programmes[1].title: Young Future InnoHack",
+   "journey.dates[2].label: Young InnoHack",
+   "teams.eyebrow: RoboKidovation 2027",
+   "teams.categories[0].name: RoboKido Junior",
+   "teams.categories[1].name: RoboKido Senior",
+   "teams.categories[2].name: RoboKido GYM",
+   "vote.filterKid: Kid InnoHack",
+   "vote.filterYoung: Young InnoHack",
+   "footer.title: RIGA FUTURE INNOVATORS 2027",
+   "footer.programmeLinks[1].label: RoboKidovation",
+   "footer.programmeLinks[2].label: Young InnoHack",
+   "footer.orgLines[0]: INIAC",
+   "footer.copyright: © 2026 RIGA FUTURE INNOVATORS · INIAC"
+  ],
+  "vfi": {
+   "before": [
+    "header",
+    "hero",
+    "season-2026",
+    "riga-2027",
+    "opportunities",
+    "partners",
+    "experience",
+    "journey",
+    "winners",
+    "teams",
+    "vote",
+    "jury",
+    "speakers",
+    "volunteer",
+    "read-more",
+    "footer"
+   ],
+   "after": [
+    "header",
+    "hero",
+    "season-2026",
+    "riga-2027",
+    "opportunities",
+    "partners",
+    "experience",
+    "journey",
+    "winners",
+    "teams",
+    "vote",
+    "jury",
+    "speakers",
+    "volunteer",
+    "read-more",
+    "footer"
+   ]
+  }
+ }
+}

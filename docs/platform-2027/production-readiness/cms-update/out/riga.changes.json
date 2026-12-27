@@ -1,0 +1,5012 @@
+[
+ {
+  "step": "header",
+  "changes": [
+   {
+    "path": "brandChip.en",
+    "field": "Badge next to the name · EN",
+    "before": "2026",
+    "after": "2027",
+    "media": false
+   },
+   {
+    "path": "links[2].label.en",
+    "field": "Links 3 (InnoHack) › Label · EN",
+    "before": "Young InnoHack",
+    "after": "InnoHack",
+    "media": false
+   },
+   {
+    "path": "links[3].href",
+    "field": "Links 4 (Events) › Link",
+    "before": "/riga#choose-experience",
+    "after": "/riga/events",
+    "media": false
+   },
+   {
+    "path": "links[4].label.en",
+    "field": "Links 5 (Sweden 2026) › Label · EN",
+    "before": "Register",
+    "after": "Sweden 2026",
+    "media": false
+   },
+   {
+    "path": "links[4].label.lv",
+    "field": "Links 5 (Sweden 2026) › Label · LV",
+    "before": "Reģistrācija",
+    "after": "Zviedrija 2026",
+    "media": false
+   },
+   {
+    "path": "links[4].href",
+    "field": "Links 5 (Sweden 2026) › Link",
+    "before": "/riga/register",
+    "after": "/riga#season-2026",
+    "media": false
+   },
+   {
+    "path": "registerLabel.en",
+    "field": "Register button · EN",
+    "before": "REGISTER SCHOOL, ASSOCIATION OR TEAM",
+    "after": "REGISTER YOUR SCHOOL",
+    "media": false
+   },
+   {
+    "path": "registerLabel.lv",
+    "field": "Register button · LV",
+    "before": "REĢISTRĒT SKOLU, BIEDRĪBU VAI KOMANDU",
+    "after": "REĢISTRĒT SKOLU",
+    "media": false
+   },
+   {
+    "path": "season.en",
+    "field": "Line under the menu (phone) · EN",
+    "before": "Riga, Latvia · 2026–27 Season",
+    "after": "Riga, Latvia · 2027 programme",
+    "media": false
+   },
+   {
+    "path": "season.lv",
+    "field": "Line under the menu (phone) · LV",
+    "before": "Rīga, Latvija · 2026.–2027. gada sezona",
+    "after": "Rīga, Latvija · 2027. gada programma",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "hero",
+  "changes": [
+   {
+    "path": "badge.en",
+    "field": "Badge · EN",
+    "before": "RIGA, LATVIA · FEBRUARY 2027",
+    "after": "RIGA, LATVIA · 2027",
+    "media": false
+   },
+   {
+    "path": "badge.lv",
+    "field": "Badge · LV",
+    "before": "RĪGA, LATVIJA · 2027. GADA FEBRUĀRIS",
+    "after": "RĪGA, LATVIJA · 2027",
+    "media": false
+   },
+   {
+    "path": "intro.en",
+    "field": "Intro · EN",
+    "before": "Two events. One mission. Inspiring the next generation of builders, creators and innovators.",
+    "after": "Three programmes for schools in Riga: robotics, ideas and innovation. Built on Future Innovators, which held three finals in Sweden in 2026.",
+    "media": false
+   },
+   {
+    "path": "intro.lv",
+    "field": "Intro · LV",
+    "before": "Divi pasākumi. Viena misija. Iedvesmojam nākamo konstruktoru, radītāju un inovatoru paaudzi.",
+    "after": "Trīs programmas Rīgas skolām: robotika, idejas un inovācijas. Balstītas uz Future Innovators, kas 2026. gadā Zviedrijā aizvadīja trīs finālus.",
+    "media": false
+   },
+   {
+    "path": "events[0].date.en",
+    "field": "Event cards 1 (RoboKidovation) › Date · EN",
+    "before": "6 FEBRUARY",
+    "after": "6 FEBRUARY 2027 · PLANNED",
+    "media": false
+   },
+   {
+    "path": "events[0].date.lv",
+    "field": "Event cards 1 (RoboKidovation) › Date · LV",
+    "before": "6. FEBRUĀRIS",
+    "after": "2027. GADA 6. FEBRUĀRIS · PLĀNOTS",
+    "media": false
+   },
+   {
+    "path": "events[0].kind.en",
+    "field": "Event cards 1 (RoboKidovation) › Event type · EN",
+    "before": "Build robots. Learn to code. Compete with your team.",
+    "after": "School-level event · International School of Riga",
+    "media": false
+   },
+   {
+    "path": "events[0].kind.lv",
+    "field": "Event cards 1 (RoboKidovation) › Event type · LV",
+    "before": "Būvē robotus. Mācies programmēt. Sacenties kopā ar savu komandu.",
+    "after": "Skolu līmeņa pasākums · Rīgas Starptautiskā skola",
+    "media": false
+   },
+   {
+    "path": "events[0].audience.en",
+    "field": "Event cards 1 (RoboKidovation) › Audience · EN",
+    "before": "(Grades 3–9)",
+    "after": "Grades 3–9",
+    "media": false
+   },
+   {
+    "path": "events[0].audience.lv",
+    "field": "Event cards 1 (RoboKidovation) › Audience · LV",
+    "before": "(3.–9. klase)",
+    "after": "3.–9. klase",
+    "media": false
+   },
+   {
+    "path": "events[1].date.en",
+    "field": "Event cards 2 (School workshops) › Date · EN",
+    "before": "12–13 FEBRUARY\nDATES TO BE CONFIRMED",
+    "after": "BOOK NOW",
+    "media": false
+   },
+   {
+    "path": "events[1].date.lv",
+    "field": "Event cards 2 (School workshops) › Date · LV",
+    "before": "12.–13. FEBRUĀRIS\nDATUMI TIKS PRECIZĒTI",
+    "after": "PIESAKIES TAGAD",
+    "media": false
+   },
+   {
+    "path": "events[1].title.en",
+    "field": "Event cards 2 (School workshops) › Title · EN",
+    "before": "Young Future InnoHack",
+    "after": "School workshops",
+    "media": false
+   },
+   {
+    "path": "events[1].title.lv",
+    "field": "Event cards 2 (School workshops) › Title · LV",
+    "before": "",
+    "after": "Skolu darbnīcas",
+    "media": false
+   },
+   {
+    "path": "events[1].kind.en",
+    "field": "Event cards 2 (School workshops) › Event type · EN",
+    "before": "Solve real problems. Build solutions. Pitch your ideas.",
+    "after": "Robotics workshops and demos at your school",
+    "media": false
+   },
+   {
+    "path": "events[1].kind.lv",
+    "field": "Event cards 2 (School workshops) › Event type · LV",
+    "before": "Risini reālas problēmas. Radi risinājumus. Prezentē savas idejas.",
+    "after": "Robotikas darbnīcas un demonstrācijas jūsu skolā",
+    "media": false
+   },
+   {
+    "path": "events[1].audience.en",
+    "field": "Event cards 2 (School workshops) › Audience · EN",
+    "before": "(Gymnasium · University · Professionals)",
+    "after": "Riga schools",
+    "media": false
+   },
+   {
+    "path": "events[1].audience.lv",
+    "field": "Event cards 2 (School workshops) › Audience · LV",
+    "before": "(Ģimnāzisti · studenti · profesionāļi)",
+    "after": "Rīgas skolas",
+    "media": false
+   },
+   {
+    "path": "events[1].href",
+    "field": "Event cards 2 (School workshops) › Link",
+    "before": "/riga/register?tab=hackathon",
+    "after": "/riga/register?tab=workshop",
+    "media": false
+   },
+   {
+    "path": "events[2].date.en",
+    "field": "Event cards 3 (University Grand Finale) › Date · EN",
+    "before": "—",
+    "after": "UNDER DISCUSSION",
+    "media": false
+   },
+   {
+    "path": "events[2].date.lv",
+    "field": "Event cards 3 (University Grand Finale) › Date · LV",
+    "before": "—",
+    "after": "TIEK APSPRIESTS",
+    "media": false
+   },
+   {
+    "path": "events[2].title.en",
+    "field": "Event cards 3 (University Grand Finale) › Title · EN",
+    "before": "—",
+    "after": "University Grand Finale",
+    "media": false
+   },
+   {
+    "path": "events[2].title.lv",
+    "field": "Event cards 3 (University Grand Finale) › Title · LV",
+    "before": "—",
+    "after": "Universitātes lielais fināls",
+    "media": false
+   },
+   {
+    "path": "events[2].kind.en",
+    "field": "Event cards 3 (University Grand Finale) › Event type · EN",
+    "before": "—",
+    "after": "Kid InnoHack and Young InnoHack",
+    "media": false
+   },
+   {
+    "path": "events[2].kind.lv",
+    "field": "Event cards 3 (University Grand Finale) › Event type · LV",
+    "before": "—",
+    "after": "Kid InnoHack un Young InnoHack",
+    "media": false
+   },
+   {
+    "path": "events[2].audience.en",
+    "field": "Event cards 3 (University Grand Finale) › Audience · EN",
+    "before": "—",
+    "after": "Date and venue to be confirmed",
+    "media": false
+   },
+   {
+    "path": "events[2].audience.lv",
+    "field": "Event cards 3 (University Grand Finale) › Audience · LV",
+    "before": "—",
+    "after": "Datums un vieta tiks precizēti",
+    "media": false
+   },
+   {
+    "path": "events[2].href",
+    "field": "Event cards 3 (University Grand Finale) › Link",
+    "before": "—",
+    "after": "/riga#riga-2027",
+    "media": false
+   },
+   {
+    "path": "primary.label.en",
+    "field": "Main button › Label · EN",
+    "before": "Explore Both Programmes",
+    "after": "Register your school",
+    "media": false
+   },
+   {
+    "path": "primary.label.lv",
+    "field": "Main button › Label · LV",
+    "before": "Iepazīsti abas programmas",
+    "after": "Reģistrēt savu skolu",
+    "media": false
+   },
+   {
+    "path": "primary.href",
+    "field": "Main button › Link",
+    "before": "/riga#choose-experience",
+    "after": "/riga/register",
+    "media": false
+   },
+   {
+    "path": "facts[3].label.en",
+    "field": "Fact boxes 4 (SCHOOL-LEVEL EVENT (PLANNED)) › Label · EN",
+    "before": "FINAL DATE",
+    "after": "SCHOOL-LEVEL EVENT (PLANNED)",
+    "media": false
+   },
+   {
+    "path": "facts[3].label.lv",
+    "field": "Fact boxes 4 (SCHOOL-LEVEL EVENT (PLANNED)) › Label · LV",
+    "before": "FINĀLA DATUMS",
+    "after": "SKOLU LĪMEŅA PASĀKUMS (PLĀNOTS)",
+    "media": false
+   },
+   {
+    "path": "facts[3].value.en",
+    "field": "Fact boxes 4 (SCHOOL-LEVEL EVENT (PLANNED)) › Value · EN",
+    "before": "6 FEBRUARY 2027",
+    "after": "6 FEBRUARY 2027 · ISR",
+    "media": false
+   },
+   {
+    "path": "facts[3].value.lv",
+    "field": "Fact boxes 4 (SCHOOL-LEVEL EVENT (PLANNED)) › Value · LV",
+    "before": "2027. GADA 6. FEBRUĀRIS",
+    "after": "2027. GADA 6. FEBRUĀRIS · ISR",
+    "media": false
+   },
+   {
+    "path": "facts[4].label.en",
+    "field": "Fact boxes 5 (UNIVERSITY GRAND FINALE) › Label · EN",
+    "before": "—",
+    "after": "UNIVERSITY GRAND FINALE",
+    "media": false
+   },
+   {
+    "path": "facts[4].label.lv",
+    "field": "Fact boxes 5 (UNIVERSITY GRAND FINALE) › Label · LV",
+    "before": "—",
+    "after": "UNIVERSITĀTES LIELAIS FINĀLS",
+    "media": false
+   },
+   {
+    "path": "facts[4].value.en",
+    "field": "Fact boxes 5 (UNIVERSITY GRAND FINALE) › Value · EN",
+    "before": "—",
+    "after": "UNDER DISCUSSION",
+    "media": false
+   },
+   {
+    "path": "facts[4].value.lv",
+    "field": "Fact boxes 5 (UNIVERSITY GRAND FINALE) › Value · LV",
+    "before": "—",
+    "after": "TIEK APSPRIESTS",
+    "media": false
+   },
+   {
+    "path": "secondary.label.en",
+    "field": "Second button › Label · EN",
+    "before": "—",
+    "after": "OUR SWEDISH JOURNEY 2026",
+    "media": false
+   },
+   {
+    "path": "secondary.label.lv",
+    "field": "Second button › Label · LV",
+    "before": "—",
+    "after": "MŪSU CEĻŠ ZVIEDRIJĀ 2026",
+    "media": false
+   },
+   {
+    "path": "secondary.href",
+    "field": "Second button › Link",
+    "before": "—",
+    "after": "/riga#season-2026",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "partners",
+  "changes": [
+   {
+    "path": "logos[1].role.en",
+    "field": "Logos 2 (SkillSkolan) › Role · EN",
+    "before": "Education Delivery Partner",
+    "after": "Education & Technology Partner",
+    "media": false
+   },
+   {
+    "path": "logos[1].role.lv",
+    "field": "Logos 2 (SkillSkolan) › Role · LV",
+    "before": "Izglītības nodrošināšanas partneris",
+    "after": "Izglītības un tehnoloģiju partneris",
+    "media": false
+   },
+   {
+    "path": "logos[2].name",
+    "field": "Logos 3 (Blix) › Name",
+    "before": "Blix",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "logos[2].logo",
+    "field": "Logos 3 (Blix) › Logo",
+    "before": "/blix a thon logo.png",
+    "after": "—",
+    "media": true
+   },
+   {
+    "path": "logos[2].role.en",
+    "field": "Logos 3 (Blix) › Role · EN",
+    "before": "Technology & Kit Partner",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "logos[2].role.lv",
+    "field": "Logos 3 (Blix) › Role · LV",
+    "before": "Tehnoloģiju un komplektu partneris",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "logos[2].href",
+    "field": "Logos 3 (Blix) › Link",
+    "before": "https://iniac.se",
+    "after": "—",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "experience",
+  "changes": [
+   {
+    "path": "cards[1].title.en",
+    "field": "Cards 2 (Future InnoHack) › Title · EN",
+    "before": "Young InnoHack",
+    "after": "Future InnoHack",
+    "media": false
+   },
+   {
+    "path": "cards[1].tagline.lv",
+    "field": "Cards 2 (Future InnoHack) › Tagline · LV",
+    "before": "IDEJAS ŠODIEN. GAIŠĀKA RĪTDIENA.",
+    "after": "IDEJAS ŠODIEN. GAIŠĀKA NĀKOTNE.",
+    "media": false
+   },
+   {
+    "path": "cards[1].intro[0].en",
+    "field": "Cards 2 (Future InnoHack) › Intro 1 (An innovation programme with two tracks.) · EN",
+    "before": "An innovation challenge solving real-world problems.",
+    "after": "An innovation programme with two tracks.",
+    "media": false
+   },
+   {
+    "path": "cards[1].intro[0].lv",
+    "field": "Cards 2 (Future InnoHack) › Intro 1 (An innovation programme with two tracks.) · LV",
+    "before": "Inovāciju izaicinājums reālu problēmu risināšanai.",
+    "after": "Inovāciju programma ar diviem virzieniem.",
+    "media": false
+   },
+   {
+    "path": "cards[1].intro[1].en",
+    "field": "Cards 2 (Future InnoHack) › Intro 2 (Kid InnoHack: grades 3–9, in teams of four. Dates to be announced.) · EN",
+    "before": "Develop a concept and pitch to the jury.",
+    "after": "Kid InnoHack: grades 3–9, in teams of four. Dates to be announced.",
+    "media": false
+   },
+   {
+    "path": "cards[1].intro[1].lv",
+    "field": "Cards 2 (Future InnoHack) › Intro 2 (Kid InnoHack: grades 3–9, in teams of four. Dates to be announced.) · LV",
+    "before": "Izstrādā koncepciju un prezentē to žūrijai.",
+    "after": "Kid InnoHack: 3.–9. klase, četru dalībnieku komandās. Datumi tiks paziņoti.",
+    "media": false
+   },
+   {
+    "path": "cards[1].intro[2].en",
+    "field": "Cards 2 (Future InnoHack) › Intro 3 (Young InnoHack: gymnasium, university and professionals. A University …) · EN",
+    "before": "Gymnasium · University · Professionals",
+    "after": "Young InnoHack: gymnasium, university and professionals. A University Grand Finale is under discussion.",
+    "media": false
+   },
+   {
+    "path": "cards[1].intro[2].lv",
+    "field": "Cards 2 (Future InnoHack) › Intro 3 (Young InnoHack: gymnasium, university and professionals. A University …) · LV",
+    "before": "Ģimnāzisti · studenti · profesionāļi",
+    "after": "Young InnoHack: ģimnāzisti, studenti un profesionāļi. Tiek apspriests Universitātes lielais fināls.",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[0].icon",
+    "field": "Cards 2 (Young InnoHack) › Steps 1 (Registration) › Icon",
+    "before": "ClipboardCheck",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[0].title.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 1 (Registration) › Title · EN",
+    "before": "Registration",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[0].title.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 1 (Registration) › Title · LV",
+    "before": "Reģistrācija",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[0].subtitle.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 1 (Registration) › Subtitle · EN",
+    "before": "Sign up on your own or as a team",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[0].subtitle.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 1 (Registration) › Subtitle · LV",
+    "before": "Piesakies individuāli vai kā komanda",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[0].date.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 1 (Registration) › Date · EN",
+    "before": "",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[0].date.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 1 (Registration) › Date · LV",
+    "before": "",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[0].highlight",
+    "field": "Cards 2 (Young InnoHack) › Steps 1 (Registration) › Highlight this step",
+    "before": "false",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[0].stepType",
+    "field": "Cards 2 (Young InnoHack) › Steps 1 (Registration) › Row type (break: a pause; milestone: a highlighted date; tentative: date not confirmed)",
+    "before": "step",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[1].icon",
+    "field": "Cards 2 (Young InnoHack) › Steps 2 (Team Formation) › Icon",
+    "before": "UserPlus",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[1].title.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 2 (Team Formation) › Title · EN",
+    "before": "Team Formation",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[1].title.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 2 (Team Formation) › Title · LV",
+    "before": "Komandu veidošana",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[1].subtitle.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 2 (Team Formation) › Subtitle · EN",
+    "before": "Form mixed teams",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[1].subtitle.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 2 (Team Formation) › Subtitle · LV",
+    "before": "Izveido jauktas komandas",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[1].date.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 2 (Team Formation) › Date · EN",
+    "before": "",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[1].date.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 2 (Team Formation) › Date · LV",
+    "before": "",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[1].highlight",
+    "field": "Cards 2 (Young InnoHack) › Steps 2 (Team Formation) › Highlight this step",
+    "before": "false",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[1].stepType",
+    "field": "Cards 2 (Young InnoHack) › Steps 2 (Team Formation) › Row type (break: a pause; milestone: a highlighted date; tentative: date not confirmed)",
+    "before": "step",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[2].icon",
+    "field": "Cards 2 (Young InnoHack) › Steps 3 (Mentoring) › Icon",
+    "before": "Handshake",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[2].title.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 3 (Mentoring) › Title · EN",
+    "before": "Mentoring",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[2].title.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 3 (Mentoring) › Title · LV",
+    "before": "Mentorings",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[2].subtitle.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 3 (Mentoring) › Subtitle · EN",
+    "before": "Develop your idea with mentors",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[2].subtitle.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 3 (Mentoring) › Subtitle · LV",
+    "before": "Attīsti savu ideju kopā ar mentoriem",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[2].date.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 3 (Mentoring) › Date · EN",
+    "before": "",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[2].date.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 3 (Mentoring) › Date · LV",
+    "before": "",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[2].highlight",
+    "field": "Cards 2 (Young InnoHack) › Steps 3 (Mentoring) › Highlight this step",
+    "before": "false",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[2].stepType",
+    "field": "Cards 2 (Young InnoHack) › Steps 3 (Mentoring) › Row type (break: a pause; milestone: a highlighted date; tentative: date not confirmed)",
+    "before": "step",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[3].icon",
+    "field": "Cards 2 (Young InnoHack) › Steps 4 (Challenge Preparation) › Icon",
+    "before": "Target",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[3].title.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 4 (Challenge Preparation) › Title · EN",
+    "before": "Challenge Preparation",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[3].title.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 4 (Challenge Preparation) › Title · LV",
+    "before": "Sagatavošanās izaicinājumam",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[3].subtitle.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 4 (Challenge Preparation) › Subtitle · EN",
+    "before": "Refine your solution and your pitch",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[3].subtitle.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 4 (Challenge Preparation) › Subtitle · LV",
+    "before": "Pilnveido savu risinājumu un prezentāciju",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[3].date.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 4 (Challenge Preparation) › Date · EN",
+    "before": "",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[3].date.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 4 (Challenge Preparation) › Date · LV",
+    "before": "",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[3].highlight",
+    "field": "Cards 2 (Young InnoHack) › Steps 4 (Challenge Preparation) › Highlight this step",
+    "before": "false",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[3].stepType",
+    "field": "Cards 2 (Young InnoHack) › Steps 4 (Challenge Preparation) › Row type (break: a pause; milestone: a highlighted date; tentative: date not confirmed)",
+    "before": "step",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[4].icon",
+    "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Icon",
+    "before": "Rocket",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[4].title.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Title · EN",
+    "before": "Hackathon",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[4].title.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Title · LV",
+    "before": "Hakatons",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[4].subtitle.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Subtitle · EN",
+    "before": "Dates to be confirmed",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[4].subtitle.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Subtitle · LV",
+    "before": "Datumi tiks precizēti",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[4].date.en",
+    "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Date · EN",
+    "before": "12–13 February 2027",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[4].date.lv",
+    "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Date · LV",
+    "before": "2027. gada 12.–13. februāris",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[4].highlight",
+    "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Highlight this step",
+    "before": "true",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps[4].stepType",
+    "field": "Cards 2 (Young InnoHack) › Steps 5 (Hackathon) › Row type (break: a pause; milestone: a highlighted date; tentative: date not confirmed)",
+    "before": "tentative",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "cards[1].callout.en",
+    "field": "Cards 2 (Future InnoHack) › Callout · EN",
+    "before": "Students work on real-world challenges around science, technology, sustainability and innovation. The final presentations take place on **Friday–Saturday 12–13 February 2027** (dates to be confirmed).",
+    "after": "A **University Grand Finale** in Riga is under discussion. Dates and venue will be announced.",
+    "media": false
+   },
+   {
+    "path": "cards[1].callout.lv",
+    "field": "Cards 2 (Future InnoHack) › Callout · LV",
+    "before": "Skolēni strādā pie reāliem izaicinājumiem zinātnes, tehnoloģiju, ilgtspējas un inovāciju jomā. Noslēguma prezentācijas notiks **piektdien–sestdien, 2027. gada 12.–13. februārī** (datumi tiks precizēti).",
+    "after": "Tiek apspriests **Universitātes lielais fināls** Rīgā. Datumi un norises vieta tiks paziņoti.",
+    "media": false
+   },
+   {
+    "path": "cards[1].cta.label.en",
+    "field": "Cards 2 (Future InnoHack) › Main button › Label · EN",
+    "before": "EXPLORE TRACK",
+    "after": "SEE THE STEPS",
+    "media": false
+   },
+   {
+    "path": "cards[1].cta.label.lv",
+    "field": "Cards 2 (Future InnoHack) › Main button › Label · LV",
+    "before": "IEPAZĪT VIRZIENU",
+    "after": "SKATĪT SOĻUS",
+    "media": false
+   },
+   {
+    "path": "cards[1].steps",
+    "field": "Cards 2 (Future InnoHack) › Steps",
+    "before": "—",
+    "after": "(none)",
+    "media": false
+   },
+   {
+    "path": "venues[0].label.en",
+    "field": "Venues 1 (International School of Riga (ISR)) › Label · EN",
+    "before": "RoboKidovation Final Venue",
+    "after": "RoboKidovation · school-level event (planned)",
+    "media": false
+   },
+   {
+    "path": "venues[0].label.lv",
+    "field": "Venues 1 (International School of Riga (ISR)) › Label · LV",
+    "before": "RoboKidovation fināla norises vieta",
+    "after": "RoboKidovation · skolu līmeņa pasākums (plānots)",
+    "media": false
+   },
+   {
+    "path": "venues[0].name.en",
+    "field": "Venues 1 (International School of Riga (ISR)) › Name · EN",
+    "before": "International School of Riga",
+    "after": "International School of Riga (ISR)",
+    "media": false
+   },
+   {
+    "path": "venues[0].name.lv",
+    "field": "Venues 1 (International School of Riga (ISR)) › Name · LV",
+    "before": "",
+    "after": "Rīgas Starptautiskā skola (ISR)",
+    "media": false
+   },
+   {
+    "path": "venues[0].detail.en",
+    "field": "Venues 1 (International School of Riga (ISR)) › Detail · EN",
+    "before": "ISR · Final on Saturday 6 February 2027",
+    "after": "6 February 2027 · planned",
+    "media": false
+   },
+   {
+    "path": "venues[0].detail.lv",
+    "field": "Venues 1 (International School of Riga (ISR)) › Detail · LV",
+    "before": "ISR · fināls sestdien, 2027. gada 6. februārī",
+    "after": "2027. gada 6. februāris · plānots",
+    "media": false
+   },
+   {
+    "path": "venues[1].label.en",
+    "field": "Venues 2 (To be confirmed) › Label · EN",
+    "before": "Young Inno Hack Opening AW",
+    "after": "Future InnoHack · University Grand Finale",
+    "media": false
+   },
+   {
+    "path": "venues[1].label.lv",
+    "field": "Venues 2 (To be confirmed) › Label · LV",
+    "before": "Young Inno Hack atklāšana (After Work)",
+    "after": "Future InnoHack · Universitātes lielais fināls",
+    "media": false
+   },
+   {
+    "path": "venues[1].name.en",
+    "field": "Venues 2 (To be confirmed) › Name · EN",
+    "before": "TBD",
+    "after": "To be confirmed",
+    "media": false
+   },
+   {
+    "path": "venues[1].name.lv",
+    "field": "Venues 2 (To be confirmed) › Name · LV",
+    "before": "Tiks paziņots",
+    "after": "Tiks precizēts",
+    "media": false
+   },
+   {
+    "path": "venues[1].detail.en",
+    "field": "Venues 2 (To be confirmed) › Detail · EN",
+    "before": "Opening After Work · venue to be announced",
+    "after": "University Grand Finale under discussion",
+    "media": false
+   },
+   {
+    "path": "venues[1].detail.lv",
+    "field": "Venues 2 (To be confirmed) › Detail · LV",
+    "before": "Atklāšanas pasākums pēc darba laika · norises vieta tiks paziņota",
+    "after": "Universitātes lielais fināls tiek apspriests",
+    "media": false
+   },
+   {
+    "path": "venues[2].label.en",
+    "field": "Venues 3 (TBC) › Label · EN",
+    "before": "Young Inno Hack Final Venue",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "venues[2].label.lv",
+    "field": "Venues 3 (TBC) › Label · LV",
+    "before": "Young Inno Hack fināla norises vieta",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "venues[2].name.en",
+    "field": "Venues 3 (TBC) › Name · EN",
+    "before": "TBC",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "venues[2].name.lv",
+    "field": "Venues 3 (TBC) › Name · LV",
+    "before": "Tiks precizēta",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "venues[2].detail.en",
+    "field": "Venues 3 (TBC) › Detail · EN",
+    "before": "Venue to be confirmed",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "venues[2].detail.lv",
+    "field": "Venues 3 (TBC) › Detail · LV",
+    "before": "Norises vieta tiks precizēta",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "venues[2].image",
+    "field": "Venues 3 (TBC) › Image",
+    "before": "",
+    "after": "—",
+    "media": true
+   },
+   {
+    "path": "venues[2].theme",
+    "field": "Venues 3 (TBC) › Colour",
+    "before": "hack",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "stripRight.en",
+    "field": "Strip right · EN",
+    "before": "RIGA | FINAL 6 FEBRUARY 2027 · HACKATHON 12–13 FEBRUARY (DATES TO BE CONFIRMED)",
+    "after": "RIGA, LATVIA | 2027",
+    "media": false
+   },
+   {
+    "path": "stripRight.lv",
+    "field": "Strip right · LV",
+    "before": "RĪGA | FINĀLS 2027. GADA 6. FEBRUĀRĪ · HAKATONS 12.–13. FEBRUĀRĪ (DATUMI TIKS PRECIZĒTI)",
+    "after": "RĪGA, LATVIJA | 2027",
+    "media": false
+   },
+   {
+    "path": "hackFinal.date.en",
+    "field": "Hack final › Date · EN",
+    "before": "—",
+    "after": "Under discussion",
+    "media": false
+   },
+   {
+    "path": "hackFinal.date.lv",
+    "field": "Hack final › Date · LV",
+    "before": "—",
+    "after": "Tiek apspriests",
+    "media": false
+   },
+   {
+    "path": "hackFinal.venue.en",
+    "field": "Hack final › Venue · EN",
+    "before": "—",
+    "after": "University Grand Finale · Riga",
+    "media": false
+   },
+   {
+    "path": "hackFinal.venue.lv",
+    "field": "Hack final › Venue · LV",
+    "before": "—",
+    "after": "Universitātes lielais fināls · Rīga",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "meet-us",
+  "changes": [
+   {
+    "path": "kinds.hackathon.en",
+    "field": "Kinds › Hackathon · EN",
+    "before": "Young Inno Hack",
+    "after": "Future InnoHack",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "journey",
+  "changes": [
+   {
+    "path": "programmes[0].dateLabel.en",
+    "field": "Programmes 1 (RoboKidovation) › Date · EN",
+    "before": "6 February 2027",
+    "after": "6 February 2027 · planned",
+    "media": false
+   },
+   {
+    "path": "programmes[0].dateLabel.lv",
+    "field": "Programmes 1 (RoboKidovation) › Date · LV",
+    "before": "2027. gada 6. februāris",
+    "after": "2027. gada 6. februāris · plānots",
+    "media": false
+   },
+   {
+    "path": "programmes[0].audiences[0].steps[4].description.en",
+    "field": "Programmes 1 (RoboKidovation) › Audiences 1 (Students) › Steps 5 (Compete at the final) › Description · EN",
+    "before": "Show your robot in Riga on 6 February 2027.",
+    "after": "Show your robot at the school-level event at the International School of Riga, planned for 6 February 2027.",
+    "media": false
+   },
+   {
+    "path": "programmes[0].audiences[0].steps[4].description.lv",
+    "field": "Programmes 1 (RoboKidovation) › Audiences 1 (Students) › Steps 5 (Compete at the final) › Description · LV",
+    "before": "Parādi savu robotu Rīgā 2027. gada 6. februārī.",
+    "after": "Parādi savu robotu skolu līmeņa pasākumā Rīgas Starptautiskajā skolā, kas plānots 2027. gada 6. februārī.",
+    "media": false
+   },
+   {
+    "path": "programmes[0].audiences[1].steps[4].description.en",
+    "field": "Programmes 1 (RoboKidovation) › Audiences 2 (Parents) › Steps 5 (Celebrate at the final) › Description · EN",
+    "before": "Cheer the team on in Riga on 6 February 2027.",
+    "after": "Cheer the team on at the International School of Riga, planned for 6 February 2027.",
+    "media": false
+   },
+   {
+    "path": "programmes[0].audiences[1].steps[4].description.lv",
+    "field": "Programmes 1 (RoboKidovation) › Audiences 2 (Parents) › Steps 5 (Celebrate at the final) › Description · LV",
+    "before": "Atbalsti komandu Rīgā 2027. gada 6. februārī.",
+    "after": "Atbalsti komandu Rīgas Starptautiskajā skolā – pasākums plānots 2027. gada 6. februārī.",
+    "media": false
+   },
+   {
+    "path": "programmes[0].audiences[2].steps[3].description.en",
+    "field": "Programmes 1 (RoboKidovation) › Audiences 3 (Teachers & Schools) › Steps 4 (Hold school qualifiers) › Description · EN",
+    "before": "Teams compete in school for a place in the final.",
+    "after": "Teams first compete in school; dates to be announced.",
+    "media": false
+   },
+   {
+    "path": "programmes[0].audiences[2].steps[3].description.lv",
+    "field": "Programmes 1 (RoboKidovation) › Audiences 3 (Teachers & Schools) › Steps 4 (Hold school qualifiers) › Description · LV",
+    "before": "Komandas skolā sacenšas par vietu finālā.",
+    "after": "Vispirms komandas sacenšas skolā; datumi tiks paziņoti.",
+    "media": false
+   },
+   {
+    "path": "programmes[0].audiences[2].steps[4].description.en",
+    "field": "Programmes 1 (RoboKidovation) › Audiences 3 (Teachers & Schools) › Steps 5 (Send teams to the final) › Description · EN",
+    "before": "Up to 4 teams per school compete at the final in Riga on 6 February 2027.",
+    "after": "Your best teams compete at the International School of Riga, planned for 6 February 2027.",
+    "media": false
+   },
+   {
+    "path": "programmes[0].audiences[2].steps[4].description.lv",
+    "field": "Programmes 1 (RoboKidovation) › Audiences 3 (Teachers & Schools) › Steps 5 (Send teams to the final) › Description · LV",
+    "before": "Līdz 4 komandām no katras skolas sacenšas finālā Rīgā 2027. gada 6. februārī.",
+    "after": "Jūsu labākās komandas sacenšas Rīgas Starptautiskajā skolā – pasākums plānots 2027. gada 6. februārī.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Title · EN",
+    "before": "Young Future InnoHack",
+    "after": "Future InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].subtitle.en",
+    "field": "Programmes 2 (Future InnoHack) › Subtitle · EN",
+    "before": "Innovation hackathon · Gymnasium to professionals",
+    "after": "Two tracks. One opportunity to turn ideas into solutions.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].subtitle.lv",
+    "field": "Programmes 2 (Future InnoHack) › Subtitle · LV",
+    "before": "Inovāciju hakatons · no ģimnāzistiem līdz profesionāļiem",
+    "after": "Divi virzieni. Viena iespēja pārvērst idejas risinājumos.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].dateLabel.en",
+    "field": "Programmes 2 (Future InnoHack) › Date · EN",
+    "before": "12–13 February 2027 · dates to be confirmed",
+    "after": "Dates to be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].dateLabel.lv",
+    "field": "Programmes 2 (Future InnoHack) › Date · LV",
+    "before": "2027. gada 12.–13. februāris · datumi tiks precizēti",
+    "after": "Datumi tiks paziņoti",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].id",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Id",
+    "before": "gymnasium",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].icon",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Icon",
+    "before": "Lightbulb",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].label.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Label · EN",
+    "before": "Gymnasium",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].label.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Label · LV",
+    "before": "Ģimnāzija",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].heading.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Heading · EN",
+    "before": "Turn ideas into solutions",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].heading.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Heading · LV",
+    "before": "Pārvērt idejas risinājumos",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Description · EN",
+    "before": "Form a team, pick a real-world challenge and develop a solution you pitch to mentors and judges.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Description · LV",
+    "before": "Izveido komandu, izvēlies reālu izaicinājumu un izstrādā risinājumu, ko prezentēsi mentoriem un žūrijai.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[0].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 1 (Form your team) › Title · EN",
+    "before": "Form your team",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[0].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 1 (Form your team) › Title · LV",
+    "before": "Izveido komandu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[0].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 1 (Form your team) › Description · EN",
+    "before": "Team up with classmates, or join alone and meet new teammates.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[0].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 1 (Form your team) › Description · LV",
+    "before": "Apvienojies ar klasesbiedriem vai piesakies viens un iepazīsti jaunus komandas biedrus.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[1].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 2 (Choose a challenge) › Title · EN",
+    "before": "Choose a challenge",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[1].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 2 (Choose a challenge) › Title · LV",
+    "before": "Izvēlies izaicinājumu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[1].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 2 (Choose a challenge) › Description · EN",
+    "before": "Pick a challenge from schools, companies or the city.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[1].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 2 (Choose a challenge) › Description · LV",
+    "before": "Izvēlies izaicinājumu, ko piedāvā skolas, uzņēmumi vai pilsēta.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[2].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 3 (Brainstorm and plan) › Title · EN",
+    "before": "Brainstorm and plan",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[2].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 3 (Brainstorm and plan) › Title · LV",
+    "before": "Ģenerē idejas un plāno",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[2].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 3 (Brainstorm and plan) › Description · EN",
+    "before": "Explore the problem and sketch possible solutions.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[2].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 3 (Brainstorm and plan) › Description · LV",
+    "before": "Izpēti problēmu un ieskicē iespējamos risinājumus.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[3].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 4 (Build a prototype) › Title · EN",
+    "before": "Build a prototype",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[3].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 4 (Build a prototype) › Title · LV",
+    "before": "Izveido prototipu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[3].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 4 (Build a prototype) › Description · EN",
+    "before": "Develop your idea with help from mentors.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[3].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 4 (Build a prototype) › Description · LV",
+    "before": "Attīsti savu ideju ar mentoru palīdzību.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[4].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 5 (Pitch to the judges) › Title · EN",
+    "before": "Pitch to the judges",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[4].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 5 (Pitch to the judges) › Title · LV",
+    "before": "Prezentē žūrijai",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[4].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 5 (Pitch to the judges) › Description · EN",
+    "before": "Present your solution on 12–13 February 2027 (dates to be confirmed).",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].steps[4].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Steps 5 (Pitch to the judges) › Description · LV",
+    "before": "Prezentē savu risinājumu 2027. gada 12.–13. februārī (datumi tiks precizēti).",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].image",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Image",
+    "before": "https://qixtptnyiojeoehtzmal.supabase.co/storage/v1/object/public/site-media/vfi/1793087414631-es3fm3.png",
+    "after": "—",
+    "media": true
+   },
+   {
+    "path": "programmes[1].audiences[0].imageAlt.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Image description (alt text) · EN",
+    "before": "Upper-secondary students brainstorming ideas on sticky notes around a table",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].imageAlt.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Image description (alt text) · LV",
+    "before": "Vidusskolēni pie galda ģenerē idejas uz līmlapiņām",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].imagePosition",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Image focus (the part kept in view when cropped)",
+    "before": "center",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].benefitsHeading.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Benefits heading · EN",
+    "before": "Why participate?",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].benefitsHeading.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Benefits heading · LV",
+    "before": "Kāpēc piedalīties?",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].benefits[0].en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Benefits 1 (Solve real-world challenges) · EN",
+    "before": "Solve real-world challenges",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].benefits[0].lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Benefits 1 (Solve real-world challenges) · LV",
+    "before": "Risini reālus izaicinājumus",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].benefits[1].en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Benefits 2 (Gain experience working in teams) · EN",
+    "before": "Gain experience working in teams",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].benefits[1].lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Benefits 2 (Gain experience working in teams) · LV",
+    "before": "Gūsti pieredzi darbā komandā",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].benefits[2].en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Benefits 3 (Present ideas to mentors and judges) · EN",
+    "before": "Present ideas to mentors and judges",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].benefits[2].lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Benefits 3 (Present ideas to mentors and judges) · LV",
+    "before": "Prezentē idejas mentoriem un žūrijai",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].cta.label.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Main button › Label · EN",
+    "before": "Register for the hackathon",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].cta.label.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Main button › Label · LV",
+    "before": "Reģistrēties hakatonam",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[0].cta.href",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 1 (Gymnasium) › Main button › Link",
+    "before": "/riga/register?tab=hackathon",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].id",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Id",
+    "before": "university",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].icon",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Icon",
+    "before": "Code2",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].label.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Label · EN",
+    "before": "University",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].label.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Label · LV",
+    "before": "Augstskola",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].heading.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Heading · EN",
+    "before": "Build and ship a digital solution",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].heading.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Heading · LV",
+    "before": "Izveido un palaid digitālu risinājumu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Description · EN",
+    "before": "Code, design and prototype an app or service for a real challenge, together with mentors from industry.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Description · LV",
+    "before": "Programmē, projektē un izveido lietotnes vai pakalpojuma prototipu reālam izaicinājumam kopā ar nozares mentoriem.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[0].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 1 (Register your team) › Title · EN",
+    "before": "Register your team",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[0].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 1 (Register your team) › Title · LV",
+    "before": "Reģistrē savu komandu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[0].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 1 (Register your team) › Description · EN",
+    "before": "Sign up as a team or on your own.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[0].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 1 (Register your team) › Description · LV",
+    "before": "Piesakies kā komanda vai individuāli.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[1].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 2 (Pick a challenge) › Title · EN",
+    "before": "Pick a challenge",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[1].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 2 (Pick a challenge) › Title · LV",
+    "before": "Izvēlies izaicinājumu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[1].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 2 (Pick a challenge) › Description · EN",
+    "before": "Choose a problem set by companies and organisations.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[1].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 2 (Pick a challenge) › Description · LV",
+    "before": "Izvēlies problēmu, ko izvirzījuši uzņēmumi un organizācijas.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[2].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 3 (Design the solution) › Title · EN",
+    "before": "Design the solution",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[2].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 3 (Design the solution) › Title · LV",
+    "before": "Izstrādā risinājuma dizainu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[2].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 3 (Design the solution) › Description · EN",
+    "before": "Map users, needs and the features that matter most.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[2].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 3 (Design the solution) › Description · LV",
+    "before": "Apzini lietotājus, viņu vajadzības un svarīgākās funkcijas.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[3].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 4 (Code a prototype) › Title · EN",
+    "before": "Code a prototype",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[3].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 4 (Code a prototype) › Title · LV",
+    "before": "Ieprogrammē prototipu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[3].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 4 (Code a prototype) › Description · EN",
+    "before": "Build a working demo with feedback from mentors.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[3].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 4 (Code a prototype) › Description · LV",
+    "before": "Izveido strādājošu demonstrāciju, saņemot mentoru atgriezenisko saiti.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[4].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 5 (Demo and pitch) › Title · EN",
+    "before": "Demo and pitch",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[4].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 5 (Demo and pitch) › Title · LV",
+    "before": "Demonstrācija un prezentācija",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[4].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 5 (Demo and pitch) › Description · EN",
+    "before": "Show your prototype to the jury on 12–13 February 2027 (dates to be confirmed).",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].steps[4].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Steps 5 (Demo and pitch) › Description · LV",
+    "before": "Parādi savu prototipu žūrijai 2027. gada 12.–13. februārī (datumi tiks precizēti).",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].image",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Image",
+    "before": "https://qixtptnyiojeoehtzmal.supabase.co/storage/v1/object/public/site-media/vfi/1793087457614-vkynhn.png",
+    "after": "—",
+    "media": true
+   },
+   {
+    "path": "programmes[1].audiences[1].imageAlt.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Image description (alt text) · EN",
+    "before": "University students coding and prototyping an app together on laptops",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].imageAlt.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Image description (alt text) · LV",
+    "before": "Studenti klēpjdatoros kopā programmē un veido lietotnes prototipu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].imagePosition",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Image focus (the part kept in view when cropped)",
+    "before": "center",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].benefitsHeading.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Benefits heading · EN",
+    "before": "Why participate?",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].benefitsHeading.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Benefits heading · LV",
+    "before": "Kāpēc piedalīties?",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].benefits[0].en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Benefits 1 (Develop practical portfolio projects) · EN",
+    "before": "Develop practical portfolio projects",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].benefits[0].lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Benefits 1 (Develop practical portfolio projects) · LV",
+    "before": "Izstrādā praktiskus projektus savam portfolio",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].benefits[1].en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Benefits 2 (Collaborate with companies and mentors) · EN",
+    "before": "Collaborate with companies and mentors",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].benefits[1].lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Benefits 2 (Collaborate with companies and mentors) · LV",
+    "before": "Sadarbojies ar uzņēmumiem un mentoriem",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].benefits[2].en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Benefits 3 (Build and demonstrate innovative solutions) · EN",
+    "before": "Build and demonstrate innovative solutions",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].benefits[2].lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Benefits 3 (Build and demonstrate innovative solutions) · LV",
+    "before": "Radi un demonstrē inovatīvus risinājumus",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].cta.label.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Main button › Label · EN",
+    "before": "Register as a university team",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].cta.label.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Main button › Label · LV",
+    "before": "Reģistrēties kā studentu komanda",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[1].cta.href",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 2 (University) › Main button › Link",
+    "before": "/riga/register?tab=hackathon",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].id",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Id",
+    "before": "professionals",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].icon",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Icon",
+    "before": "Handshake",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].label.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Label · EN",
+    "before": "Professionals",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].label.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Label · LV",
+    "before": "Profesionāļi",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].heading.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Heading · EN",
+    "before": "Mentor the next generation",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].heading.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Heading · LV",
+    "before": "Esi mentors nākamajai paaudzei",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Description · EN",
+    "before": "Share your expertise: set a challenge, coach teams during the hackathon or join the jury.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Description · LV",
+    "before": "Dalies savā pieredzē: izvirzi izaicinājumu, konsultē komandas hakatona laikā vai pievienojies žūrijai.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[0].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 1 (Choose your role) › Title · EN",
+    "before": "Choose your role",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[0].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 1 (Choose your role) › Title · LV",
+    "before": "Izvēlies savu lomu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[0].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 1 (Choose your role) › Description · EN",
+    "before": "Mentor, challenge owner or judge.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[0].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 1 (Choose your role) › Description · LV",
+    "before": "Mentors, izaicinājuma autors vai žūrijas loceklis.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[1].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 2 (Share a challenge) › Title · EN",
+    "before": "Share a challenge",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[1].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 2 (Share a challenge) › Title · LV",
+    "before": "Piedāvā izaicinājumu",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[1].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 2 (Share a challenge) › Description · EN",
+    "before": "Bring a real problem from your organisation.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[1].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 2 (Share a challenge) › Description · LV",
+    "before": "Atnes reālu problēmu no savas organizācijas.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[2].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 3 (Meet the teams) › Title · EN",
+    "before": "Meet the teams",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[2].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 3 (Meet the teams) › Title · LV",
+    "before": "Iepazīsti komandas",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[2].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 3 (Meet the teams) › Description · EN",
+    "before": "Get to know the participants and their ideas.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[2].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 3 (Meet the teams) › Description · LV",
+    "before": "Iepazīsti dalībniekus un viņu idejas.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[3].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 4 (Coach and give feedback) › Title · EN",
+    "before": "Coach and give feedback",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[3].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 4 (Coach and give feedback) › Title · LV",
+    "before": "Konsultē un sniedz atgriezenisko saiti",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[3].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 4 (Coach and give feedback) › Description · EN",
+    "before": "Help teams sharpen their solutions during the event.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[3].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 4 (Coach and give feedback) › Description · LV",
+    "before": "Palīdzi komandām pilnveidot risinājumus pasākuma laikā.",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[4].title.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 5 (Evaluate the pitches) › Title · EN",
+    "before": "Evaluate the pitches",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[4].title.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 5 (Evaluate the pitches) › Title · LV",
+    "before": "Novērtē prezentācijas",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[4].description.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 5 (Evaluate the pitches) › Description · EN",
+    "before": "Judge the final presentations on 12–13 February 2027 (dates to be confirmed).",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].steps[4].description.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Steps 5 (Evaluate the pitches) › Description · LV",
+    "before": "Vērtē noslēguma prezentācijas 2027. gada 12.–13. februārī (datumi tiks precizēti).",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].image",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Image",
+    "before": "https://qixtptnyiojeoehtzmal.supabase.co/storage/v1/object/public/site-media/vfi/1793087761013-caupxc.png",
+    "after": "—",
+    "media": true
+   },
+   {
+    "path": "programmes[1].audiences[2].imageAlt.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Image description (alt text) · EN",
+    "before": "An industry mentor giving feedback to a student team during a pitch",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].imageAlt.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Image description (alt text) · LV",
+    "before": "Nozares mentors prezentācijas laikā sniedz atgriezenisko saiti studentu komandai",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].imagePosition",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Image focus (the part kept in view when cropped)",
+    "before": "center",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].benefitsHeading.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Benefits heading · EN",
+    "before": "Why participate?",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].benefitsHeading.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Benefits heading · LV",
+    "before": "Kāpēc piedalīties?",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].benefits[0].en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Benefits 1 (Mentor emerging talent) · EN",
+    "before": "Mentor emerging talent",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].benefits[0].lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Benefits 1 (Mentor emerging talent) · LV",
+    "before": "Atbalsti jaunos talantus kā mentors",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].benefits[1].en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Benefits 2 (Contribute industry challenges) · EN",
+    "before": "Contribute industry challenges",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].benefits[1].lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Benefits 2 (Contribute industry challenges) · LV",
+    "before": "Piedāvā nozares izaicinājumus",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].benefits[2].en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Benefits 3 (Discover new ideas and collaboration opportunities) · EN",
+    "before": "Discover new ideas and collaboration opportunities",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].benefits[2].lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Benefits 3 (Discover new ideas and collaboration opportunities) · LV",
+    "before": "Atklāj jaunas idejas un sadarbības iespējas",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].cta.label.en",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Main button › Label · EN",
+    "before": "Become a mentor",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].cta.label.lv",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Main button › Label · LV",
+    "before": "Kļūsti par mentoru",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences[2].cta.href",
+    "field": "Programmes 2 (Young Future InnoHack) › Audiences 3 (Professionals) › Main button › Link",
+    "before": "/riga/register?tab=mentor",
+    "after": "—",
+    "media": false
+   },
+   {
+    "path": "programmes[1].audiences",
+    "field": "Programmes 2 (Future InnoHack) › Audiences",
+    "before": "—",
+    "after": "(none)",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].id",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Id",
+    "before": "—",
+    "after": "kid",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Label · EN",
+    "before": "—",
+    "after": "Kid InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Label · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].eligibility.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Eligibility · EN",
+    "before": "—",
+    "after": "Grades 3–9",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].eligibility.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Eligibility · LV",
+    "before": "—",
+    "after": "3.–9. klase",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].summary.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Summary · EN",
+    "before": "—",
+    "after": "For grades 3–9. Sign up on your own or with up to three friends. We form teams of four, each team gets a challenge, and mentors help you build and present your solution. Dates, places and cost in Riga will be announced.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].summary.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Summary · LV",
+    "before": "—",
+    "after": "No 3. līdz 9. klasei. Piesakies viens pats vai kopā ar līdz trim draugiem. Mēs izveidojam četru dalībnieku komandas, katra komanda saņem izaicinājumu, un mentori palīdz izveidot un prezentēt risinājumu. Datumi, vietu skaits un dalības maksa Rīgā tiks paziņoti.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].dateLabel.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Date · EN",
+    "before": "—",
+    "after": "Dates to be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].dateLabel.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Date · LV",
+    "before": "—",
+    "after": "Datumi tiks paziņoti",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].venue.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Venue · EN",
+    "before": "—",
+    "after": "Riga · venue to be confirmed",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].venue.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Venue · LV",
+    "before": "—",
+    "after": "Rīga · norises vieta tiks precizēta",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].highlights[0].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Points on the registration card 1 (Grades 3–9) · EN",
+    "before": "—",
+    "after": "Grades 3–9",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].highlights[0].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Points on the registration card 1 (Grades 3–9) · LV",
+    "before": "—",
+    "after": "3.–9. klase",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].highlights[1].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Points on the registration card 2 (Teams of four) · EN",
+    "before": "—",
+    "after": "Teams of four",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].highlights[1].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Points on the registration card 2 (Teams of four) · LV",
+    "before": "—",
+    "after": "Četru dalībnieku komandas",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].highlights[2].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Points on the registration card 3 (Mentors at every checkpoint) · EN",
+    "before": "—",
+    "after": "Mentors at every checkpoint",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].highlights[2].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Points on the registration card 3 (Mentors at every checkpoint) · LV",
+    "before": "—",
+    "after": "Mentori katrā kontrolpunktā",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].image",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Image",
+    "before": "—",
+    "after": "",
+    "media": true
+   },
+   {
+    "path": "programmes[1].tracks[0].imageAlt.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Image description (alt text) · EN",
+    "before": "—",
+    "after": "Children presenting their idea",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].imageAlt.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Image description (alt text) · LV",
+    "before": "—",
+    "after": "Bērni prezentē savu ideju",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].registrationOpen",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Registration open",
+    "before": "—",
+    "after": "false",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].closedMessage.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Text while registration is closed · EN",
+    "before": "—",
+    "after": "Registration opens when the dates are announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].closedMessage.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Text while registration is closed · LV",
+    "before": "—",
+    "after": "Reģistrācija tiks atvērta, kad būs paziņoti datumi",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].id",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Id",
+    "before": "—",
+    "after": "kids",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].icon",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Icon",
+    "before": "—",
+    "after": "Lightbulb",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Label · EN",
+    "before": "—",
+    "after": "Kid InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Label · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].heading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Heading · EN",
+    "before": "—",
+    "after": "Five sessions, one team, one solution",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].heading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Heading · LV",
+    "before": "—",
+    "after": "Piecas nodarbības, viena komanda, viens risinājums",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Description · EN",
+    "before": "—",
+    "after": "You don’t need an idea to sign up. The challenges are revealed at the kickoff, and your team solves one of them together.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Description · LV",
+    "before": "—",
+    "after": "Lai pieteiktos, ideja nav vajadzīga. Izaicinājumus atklāj sākuma pasākumā, un tava komanda kopā risina vienu no tiem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[0].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 1 (Kickoff) › Title · EN",
+    "before": "—",
+    "after": "Kickoff",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[0].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 1 (Kickoff) › Title · LV",
+    "before": "—",
+    "after": "Sākuma pasākums",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[0].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 1 (Kickoff) › Description · EN",
+    "before": "—",
+    "after": "Meet your team, get your challenge and learn NABC.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[0].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 1 (Kickoff) › Description · LV",
+    "before": "—",
+    "after": "Iepazīsti savu komandu, saņem izaicinājumu un apgūsti NABC.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[1].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 2 (Checkpoint 1) › Title · EN",
+    "before": "—",
+    "after": "Checkpoint 1",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[1].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 2 (Checkpoint 1) › Title · LV",
+    "before": "—",
+    "after": "1. kontrolpunkts",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[1].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 2 (Checkpoint 1) › Description · EN",
+    "before": "—",
+    "after": "Understand the problem and what the customer needs.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[1].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 2 (Checkpoint 1) › Description · LV",
+    "before": "—",
+    "after": "Izproti problēmu un to, kas vajadzīgs klientam.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[2].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 3 (Checkpoint 2) › Title · EN",
+    "before": "—",
+    "after": "Checkpoint 2",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[2].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 3 (Checkpoint 2) › Title · LV",
+    "before": "—",
+    "after": "2. kontrolpunkts",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[2].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 3 (Checkpoint 2) › Description · EN",
+    "before": "—",
+    "after": "Show a sketch or first prototype, the benefits and what already exists.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[2].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 3 (Checkpoint 2) › Description · LV",
+    "before": "—",
+    "after": "Parādi skici vai pirmo prototipu, ieguvumus un to, kas jau pastāv.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[3].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 4 (Checkpoint 3) › Title · EN",
+    "before": "—",
+    "after": "Checkpoint 3",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[3].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 4 (Checkpoint 3) › Title · LV",
+    "before": "—",
+    "after": "3. kontrolpunkts",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[3].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 4 (Checkpoint 3) › Description · EN",
+    "before": "—",
+    "after": "Practise your NABC pitch and get feedback from your mentor.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[3].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 4 (Checkpoint 3) › Description · LV",
+    "before": "—",
+    "after": "Trenē savu NABC prezentāciju un saņem mentora atsauksmes.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[4].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 5 (Final) › Title · EN",
+    "before": "—",
+    "after": "Final",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[4].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 5 (Final) › Title · LV",
+    "before": "—",
+    "after": "Fināls",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[4].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 5 (Final) › Description · EN",
+    "before": "—",
+    "after": "Finish, present, and celebrate at the closing ceremony and awards.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].steps[4].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Steps 5 (Final) › Description · LV",
+    "before": "—",
+    "after": "Pabeidz darbu, prezentē un svini noslēguma ceremonijā un apbalvošanā.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].imageAlt.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Image description (alt text) · EN",
+    "before": "—",
+    "after": "Children explaining their idea to a mentor",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].imageAlt.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Image description (alt text) · LV",
+    "before": "—",
+    "after": "Bērni skaidro savu ideju mentoram",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefits[0].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits 1 (Work in a real team) · EN",
+    "before": "—",
+    "after": "Work in a real team",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefits[0].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits 1 (Work in a real team) · LV",
+    "before": "—",
+    "after": "Strādā īstā komandā",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefits[1].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits 2 (Learn to explain an idea with NABC) · EN",
+    "before": "—",
+    "after": "Learn to explain an idea with NABC",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefits[1].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits 2 (Learn to explain an idea with NABC) · LV",
+    "before": "—",
+    "after": "Iemācies izskaidrot ideju ar NABC",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefits[2].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits 3 (Get help from mentors) · EN",
+    "before": "—",
+    "after": "Get help from mentors",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefits[2].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits 3 (Get help from mentors) · LV",
+    "before": "—",
+    "after": "Saņem mentoru palīdzību",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefits[3].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits 4 (Present your idea at the final) · EN",
+    "before": "—",
+    "after": "Present your idea at the final",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefits[3].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits 4 (Present your idea at the final) · LV",
+    "before": "—",
+    "after": "Prezentē savu ideju finālā",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].cta.label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Main button › Label · EN",
+    "before": "—",
+    "after": "Register for Kid InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].cta.label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Main button › Label · LV",
+    "before": "—",
+    "after": "Reģistrēties Kid InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].cta.href",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Main button › Link",
+    "before": "—",
+    "after": "/riga/register?tab=kid-innohack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].secondaryCta.label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Second button (e.g. Become a Mentor; empty label hides it) › Label · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].secondaryCta.label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Second button (e.g. Become a Mentor; empty label hides it) › Label · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].secondaryCta.href",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Second button (e.g. Become a Mentor; empty label hides it) › Link",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].image",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Image",
+    "before": "—",
+    "after": "",
+    "media": true
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].imagePosition",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Image focus (the part kept in view when cropped)",
+    "before": "—",
+    "after": "center",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefitsHeading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits heading · EN",
+    "before": "—",
+    "after": "Why participate?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].audiences[0].benefitsHeading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Audiences 1 (Kid InnoHack) › Benefits heading · LV",
+    "before": "—",
+    "after": "Kāpēc piedalīties?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].scheduleHeading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Timeline heading · EN",
+    "before": "—",
+    "after": "Kid InnoHack programme",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].scheduleHeading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Timeline heading · LV",
+    "before": "—",
+    "after": "Kid InnoHack programma",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].schedule[0].date.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Timeline 1 (Item 1) › Date · EN",
+    "before": "—",
+    "after": "Dates to be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].schedule[0].date.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Timeline 1 (Item 1) › Date · LV",
+    "before": "—",
+    "after": "Datumi tiks paziņoti",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].schedule[0].activity.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Timeline 1 (Item 1) › Activity · EN",
+    "before": "—",
+    "after": "Kickoff, three checkpoints and a final",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].schedule[0].activity.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Timeline 1 (Item 1) › Activity · LV",
+    "before": "—",
+    "after": "Atklāšana, trīs starpposmi un fināls",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].schedule[0].detail.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Timeline 1 (Item 1) › Detail · EN",
+    "before": "—",
+    "after": "The Riga dates and venue will be announced here.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].schedule[0].detail.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Timeline 1 (Item 1) › Detail · LV",
+    "before": "—",
+    "after": "Rīgas datumi un norises vieta tiks paziņoti šeit.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].challengesHeading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Challenges heading · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].challengesHeading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Challenges heading · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].challengesNote.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Text while no challenge is shown · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].challengesNote.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Text while no challenge is shown · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].challenges",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Company challenges",
+    "before": "—",
+    "after": "(none)",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[0].label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 1 (Who) › Label · EN",
+    "before": "—",
+    "after": "Who",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[0].label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 1 (Who) › Label · LV",
+    "before": "—",
+    "after": "Kam",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[0].value.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 1 (Who) › Value · EN",
+    "before": "—",
+    "after": "Grades 3–9",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[0].value.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 1 (Who) › Value · LV",
+    "before": "—",
+    "after": "3.–9. klase",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[1].label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 2 (Teams) › Label · EN",
+    "before": "—",
+    "after": "Teams",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[1].label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 2 (Teams) › Label · LV",
+    "before": "—",
+    "after": "Komandas",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[1].value.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 2 (Teams) › Value · EN",
+    "before": "—",
+    "after": "Teams of four",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[1].value.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 2 (Teams) › Value · LV",
+    "before": "—",
+    "after": "Četru dalībnieku komandas",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[2].label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 3 (Dates) › Label · EN",
+    "before": "—",
+    "after": "Dates",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[2].label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 3 (Dates) › Label · LV",
+    "before": "—",
+    "after": "Datumi",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[2].value.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 3 (Dates) › Value · EN",
+    "before": "—",
+    "after": "To be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].facts[2].value.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Fact boxes 3 (Dates) › Value · LV",
+    "before": "—",
+    "after": "Tiks paziņots",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessionsHeading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions heading · EN",
+    "before": "—",
+    "after": "The programme",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessionsHeading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions heading · LV",
+    "before": "—",
+    "after": "Programma",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].key",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Key",
+    "before": "—",
+    "after": "s1",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].date.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Date · EN",
+    "before": "—",
+    "after": "Date to be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].date.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Date · LV",
+    "before": "—",
+    "after": "Datums tiks paziņots",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].weekday.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Weekday · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].weekday.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Weekday · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].time.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Time · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].time.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Time · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].place.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Place · EN",
+    "before": "—",
+    "after": "Riga",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].place.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Place · LV",
+    "before": "—",
+    "after": "Rīga",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].online",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Online",
+    "before": "—",
+    "after": "false",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Title · EN",
+    "before": "—",
+    "after": "Kickoff",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Title · LV",
+    "before": "—",
+    "after": "Atklāšana",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].detail.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Detail · EN",
+    "before": "—",
+    "after": "The challenges are released and the teams are formed. You learn NABC and start to understand your problem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[0].detail.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 1 (Kickoff) › Detail · LV",
+    "before": "—",
+    "after": "Tiek paziņoti izaicinājumi un izveidotas komandas. Jūs apgūstat NABC un sākat izprast savu problēmu.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].key",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Key",
+    "before": "—",
+    "after": "s2",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].date.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Date · EN",
+    "before": "—",
+    "after": "Date to be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].date.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Date · LV",
+    "before": "—",
+    "after": "Datums tiks paziņots",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].weekday.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Weekday · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].weekday.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Weekday · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].time.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Time · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].time.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Time · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].place.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Place · EN",
+    "before": "—",
+    "after": "Online",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].place.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Place · LV",
+    "before": "—",
+    "after": "Tiešsaistē",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].online",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Online",
+    "before": "—",
+    "after": "true",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Title · EN",
+    "before": "—",
+    "after": "Checkpoint 1",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Title · LV",
+    "before": "—",
+    "after": "Starpposms 1",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].detail.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Detail · EN",
+    "before": "—",
+    "after": "Understand the problem and what the customer needs.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[1].detail.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 2 (Checkpoint 1) › Detail · LV",
+    "before": "—",
+    "after": "Izprotiet problēmu un to, kas vajadzīgs klientam.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].key",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Key",
+    "before": "—",
+    "after": "s3",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].date.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Date · EN",
+    "before": "—",
+    "after": "Date to be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].date.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Date · LV",
+    "before": "—",
+    "after": "Datums tiks paziņots",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].weekday.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Weekday · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].weekday.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Weekday · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].time.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Time · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].time.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Time · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].place.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Place · EN",
+    "before": "—",
+    "after": "Online",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].place.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Place · LV",
+    "before": "—",
+    "after": "Tiešsaistē",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].online",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Online",
+    "before": "—",
+    "after": "true",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Title · EN",
+    "before": "—",
+    "after": "Checkpoint 2",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Title · LV",
+    "before": "—",
+    "after": "Starpposms 2",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].detail.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Detail · EN",
+    "before": "—",
+    "after": "Show a sketch or a first prototype, the benefits, and what already exists.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[2].detail.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 3 (Checkpoint 2) › Detail · LV",
+    "before": "—",
+    "after": "Parādiet skici vai pirmo prototipu, ieguvumus un to, kas jau pastāv.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].key",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Key",
+    "before": "—",
+    "after": "s4",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].date.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Date · EN",
+    "before": "—",
+    "after": "Date to be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].date.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Date · LV",
+    "before": "—",
+    "after": "Datums tiks paziņots",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].weekday.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Weekday · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].weekday.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Weekday · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].time.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Time · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].time.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Time · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].place.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Place · EN",
+    "before": "—",
+    "after": "Online",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].place.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Place · LV",
+    "before": "—",
+    "after": "Tiešsaistē",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].online",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Online",
+    "before": "—",
+    "after": "true",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Title · EN",
+    "before": "—",
+    "after": "Checkpoint 3",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Title · LV",
+    "before": "—",
+    "after": "Starpposms 3",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].detail.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Detail · EN",
+    "before": "—",
+    "after": "Practise your NABC pitch, get feedback from your mentor and get ready for the final.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[3].detail.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 4 (Checkpoint 3) › Detail · LV",
+    "before": "—",
+    "after": "Trenējiet savu NABC prezentāciju, saņemiet mentora atsauksmes un sagatavojieties finālam.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].key",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Key",
+    "before": "—",
+    "after": "s5",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].date.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Date · EN",
+    "before": "—",
+    "after": "Date to be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].date.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Date · LV",
+    "before": "—",
+    "after": "Datums tiks paziņots",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].weekday.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Weekday · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].weekday.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Weekday · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].time.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Time · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].time.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Time · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].place.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Place · EN",
+    "before": "—",
+    "after": "Riga",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].place.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Place · LV",
+    "before": "—",
+    "after": "Rīga",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].online",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Online",
+    "before": "—",
+    "after": "false",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Title · EN",
+    "before": "—",
+    "after": "Final",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Title · LV",
+    "before": "—",
+    "after": "Fināls",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].detail.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Detail · EN",
+    "before": "—",
+    "after": "Finish your prototype and presentation, present your idea, then the closing ceremony and awards.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].sessions[4].detail.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Sessions 5 (Final) › Detail · LV",
+    "before": "—",
+    "after": "Pabeidziet prototipu un prezentāciju, prezentējiet savu ideju, pēc tam – noslēguma ceremonija un apbalvošana.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.heading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Heading · EN",
+    "before": "—",
+    "after": "What is NABC?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.heading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Heading · LV",
+    "before": "—",
+    "after": "Kas ir NABC?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.intro.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Intro · EN",
+    "before": "—",
+    "after": "NABC is a simple way to explain an idea. Your team answers four questions, and together the answers become your pitch.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.intro.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Intro · LV",
+    "before": "—",
+    "after": "NABC ir vienkāršs veids, kā izskaidrot ideju. Jūsu komanda atbild uz četriem jautājumiem, un kopā atbildes kļūst par jūsu prezentāciju.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.exampleLabel.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Example label · EN",
+    "before": "—",
+    "after": "For example",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.exampleLabel.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Example label · LV",
+    "before": "—",
+    "after": "Piemēram",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[0].letter",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 1 (Item 1) › Letter",
+    "before": "—",
+    "after": "N",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[0].word.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 1 (Item 1) › Word · EN",
+    "before": "—",
+    "after": "Need",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[0].word.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 1 (Item 1) › Word · LV",
+    "before": "—",
+    "after": "Vajadzība",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[0].question.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 1 (Item 1) › Question · EN",
+    "before": "—",
+    "after": "Who has a problem, and why does it matter?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[0].question.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 1 (Item 1) › Question · LV",
+    "before": "—",
+    "after": "Kam ir problēma, un kāpēc tā ir svarīga?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[0].example.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 1 (Item 1) › Example · EN",
+    "before": "—",
+    "after": "Many pupils forget their PE kit at home.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[0].example.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 1 (Item 1) › Example · LV",
+    "before": "—",
+    "after": "Daudzi skolēni aizmirst sporta formu mājās.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[1].letter",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 2 (Item 2) › Letter",
+    "before": "—",
+    "after": "A",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[1].word.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 2 (Item 2) › Word · EN",
+    "before": "—",
+    "after": "Approach",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[1].word.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 2 (Item 2) › Word · LV",
+    "before": "—",
+    "after": "Pieeja",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[1].question.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 2 (Item 2) › Question · EN",
+    "before": "—",
+    "after": "What is your idea for solving it?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[1].question.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 2 (Item 2) › Question · LV",
+    "before": "—",
+    "after": "Kā jūs to atrisinātu?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[1].example.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 2 (Item 2) › Example · EN",
+    "before": "—",
+    "after": "A reminder that pings the evening before PE.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[1].example.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 2 (Item 2) › Example · LV",
+    "before": "—",
+    "after": "Atgādinājums, kas pienāk vakarā pirms sporta stundas.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[2].letter",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 3 (Item 3) › Letter",
+    "before": "—",
+    "after": "B",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[2].word.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 3 (Item 3) › Word · EN",
+    "before": "—",
+    "after": "Benefits",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[2].word.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 3 (Item 3) › Word · LV",
+    "before": "—",
+    "after": "Ieguvumi",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[2].question.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 3 (Item 3) › Question · EN",
+    "before": "—",
+    "after": "What gets better, and for whom?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[2].question.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 3 (Item 3) › Question · LV",
+    "before": "—",
+    "after": "Kas uzlabojas, un kam?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[2].example.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 3 (Item 3) › Example · EN",
+    "before": "—",
+    "after": "Nobody misses PE, and teachers save time.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[2].example.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 3 (Item 3) › Example · LV",
+    "before": "—",
+    "after": "Neviens nepalaiž garām sporta stundu, un skolotāji ietaupa laiku.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[3].letter",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 4 (Item 4) › Letter",
+    "before": "—",
+    "after": "C",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[3].word.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 4 (Item 4) › Word · EN",
+    "before": "—",
+    "after": "Competition",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[3].word.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 4 (Item 4) › Word · LV",
+    "before": "—",
+    "after": "Konkurence",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[3].question.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 4 (Item 4) › Question · EN",
+    "before": "—",
+    "after": "What already exists, and why is your idea better?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[3].question.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 4 (Item 4) › Question · LV",
+    "before": "—",
+    "after": "Kas jau pastāv, un kāpēc jūsu ideja ir labāka?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[3].example.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 4 (Item 4) › Example · EN",
+    "before": "—",
+    "after": "A note on the fridge is easy to miss. Ours comes at the right time.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[0].nabc.parts[3].example.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 1 (Kid InnoHack) › Nabc › Parts 4 (Item 4) › Example · LV",
+    "before": "—",
+    "after": "Zīmīti uz ledusskapja ir viegli nepamanīt. Mūsējais atgādinājums pienāk īstajā brīdī.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].id",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Id",
+    "before": "—",
+    "after": "young",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Label · EN",
+    "before": "—",
+    "after": "Young InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Label · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].eligibility.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Eligibility · EN",
+    "before": "—",
+    "after": "Gymnasium, University and Professionals",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].eligibility.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Eligibility · LV",
+    "before": "—",
+    "after": "Ģimnāzija, universitāte un profesionāļi",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].summary.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Summary · EN",
+    "before": "—",
+    "after": "For gymnasium and university students and professionals: a kickoff, teamwork with mentors, then a final where teams pitch to a jury. A University Grand Finale in Riga is under discussion; dates, venue and places will be announced.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].summary.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Summary · LV",
+    "before": "—",
+    "after": "Ģimnāzistiem, studentiem un profesionāļiem: atklāšana, komandas darbs ar mentoriem un fināls, kurā komandas prezentē risinājumu žūrijai. Tiek apspriests Universitātes lielais fināls Rīgā; datumi, norises vieta un vietu skaits tiks paziņoti.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].dateLabel.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Date · EN",
+    "before": "—",
+    "after": "University Grand Finale under discussion",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].dateLabel.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Date · LV",
+    "before": "—",
+    "after": "Universitātes lielais fināls tiek apspriests",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].venue.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Venue · EN",
+    "before": "—",
+    "after": "Riga · date and venue to be confirmed",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].venue.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Venue · LV",
+    "before": "—",
+    "after": "Rīga · datums un norises vieta tiks precizēti",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].highlights[0].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Points on the registration card 1 (Gymnasium, University and Professionals) · EN",
+    "before": "—",
+    "after": "Gymnasium, University and Professionals",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].highlights[0].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Points on the registration card 1 (Gymnasium, University and Professionals) · LV",
+    "before": "—",
+    "after": "Ģimnāzija, universitāte un profesionāļi",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].image",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Image",
+    "before": "—",
+    "after": "",
+    "media": true
+   },
+   {
+    "path": "programmes[1].tracks[1].imageAlt.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Image description (alt text) · EN",
+    "before": "—",
+    "after": "Students and professionals working on a challenge",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].imageAlt.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Image description (alt text) · LV",
+    "before": "—",
+    "after": "Studenti un profesionāļi strādā pie izaicinājuma",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].registrationOpen",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Registration open",
+    "before": "—",
+    "after": "false",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].closedMessage.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Text while registration is closed · EN",
+    "before": "—",
+    "after": "Registration opens when the dates are announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].closedMessage.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Text while registration is closed · LV",
+    "before": "—",
+    "after": "Reģistrācija tiks atvērta, kad būs paziņoti datumi",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].id",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Id",
+    "before": "—",
+    "after": "gymnasium",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].icon",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Icon",
+    "before": "—",
+    "after": "Lightbulb",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Label · EN",
+    "before": "—",
+    "after": "Gymnasium",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Label · LV",
+    "before": "—",
+    "after": "Ģimnāzija",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].heading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Heading · EN",
+    "before": "—",
+    "after": "Turn ideas into solutions",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].heading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Heading · LV",
+    "before": "—",
+    "after": "Pārvērt idejas risinājumos",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Description · EN",
+    "before": "—",
+    "after": "Register alone or with your team, pick two themes and build a solution you pitch to mentors and the jury.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Description · LV",
+    "before": "—",
+    "after": "Reģistrējies viens vai ar savu komandu, izvēlies divas tēmas un izveido risinājumu, ko prezentēsi mentoriem un žūrijai.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[0].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 1 (Choose how you take part) › Title · EN",
+    "before": "—",
+    "after": "Choose how you take part",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[0].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 1 (Choose how you take part) › Title · LV",
+    "before": "—",
+    "after": "Izvēlies, kā piedalīsies",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[0].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 1 (Choose how you take part) › Description · EN",
+    "before": "—",
+    "after": "How you can take part (on site or online) will be announced with the dates.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[0].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 1 (Choose how you take part) › Description · LV",
+    "before": "—",
+    "after": "Dalības veids (klātienē vai tiešsaistē) tiks paziņots kopā ar datumiem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[1].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 2 (Join a team) › Title · EN",
+    "before": "—",
+    "after": "Join a team",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[1].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 2 (Join a team) › Title · LV",
+    "before": "—",
+    "after": "Pievienojies komandai",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[1].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 2 (Join a team) › Description · EN",
+    "before": "—",
+    "after": "Register alone and get allocated to a team, create a team, or join one with its code.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[1].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 2 (Join a team) › Description · LV",
+    "before": "—",
+    "after": "Reģistrējies viens un tiec iedalīts komandā, izveido komandu vai pievienojies esošai komandai ar tās kodu.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[2].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 3 (Pick your themes) › Title · EN",
+    "before": "—",
+    "after": "Pick your themes",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[2].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 3 (Pick your themes) › Title · LV",
+    "before": "—",
+    "after": "Izvēlies tēmas",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[2].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 3 (Pick your themes) › Description · EN",
+    "before": "—",
+    "after": "Choose the themes you want to work on. The Riga themes will be announced with the dates.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[2].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 3 (Pick your themes) › Description · LV",
+    "before": "—",
+    "after": "Izvēlies tēmas, ar kurām vēlies strādāt. Rīgas tēmas tiks paziņotas kopā ar datumiem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[3].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 4 (Kick off and build) › Title · EN",
+    "before": "—",
+    "after": "Kick off and build",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[3].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 4 (Kick off and build) › Title · LV",
+    "before": "—",
+    "after": "Sāc un veido",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[3].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 4 (Kick off and build) › Description · EN",
+    "before": "—",
+    "after": "A kickoff, then teamwork with checkpoints and mentors.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[3].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 4 (Kick off and build) › Description · LV",
+    "before": "—",
+    "after": "Atklāšana, pēc tam komandas darbs ar starpposmiem un mentoriem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[4].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 5 (Pitch at the finale) › Title · EN",
+    "before": "—",
+    "after": "Pitch at the finale",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[4].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 5 (Pitch at the finale) › Title · LV",
+    "before": "—",
+    "after": "Prezentē finālā",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[4].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 5 (Pitch at the finale) › Description · EN",
+    "before": "—",
+    "after": "Pitch your solution to the jury at the final.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].steps[4].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Steps 5 (Pitch at the finale) › Description · LV",
+    "before": "—",
+    "after": "Prezentē savu risinājumu žūrijai finālā.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].imageAlt.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Image description (alt text) · EN",
+    "before": "—",
+    "after": "Upper-secondary students brainstorming ideas on sticky notes around a table",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].imageAlt.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Image description (alt text) · LV",
+    "before": "—",
+    "after": "Vidusskolēni pie galda ģenerē idejas uz līmlapiņām",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].benefits[0].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Benefits 1 (Solve real-world challenges) · EN",
+    "before": "—",
+    "after": "Solve real-world challenges",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].benefits[0].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Benefits 1 (Solve real-world challenges) · LV",
+    "before": "—",
+    "after": "Risini reālus izaicinājumus",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].benefits[1].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Benefits 2 (Gain experience working in teams) · EN",
+    "before": "—",
+    "after": "Gain experience working in teams",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].benefits[1].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Benefits 2 (Gain experience working in teams) · LV",
+    "before": "—",
+    "after": "Gūsti pieredzi darbā komandā",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].benefits[2].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Benefits 3 (Present ideas to mentors and judges) · EN",
+    "before": "—",
+    "after": "Present ideas to mentors and judges",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].benefits[2].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Benefits 3 (Present ideas to mentors and judges) · LV",
+    "before": "—",
+    "after": "Prezentē idejas mentoriem un žūrijai",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].cta.label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Main button › Label · EN",
+    "before": "—",
+    "after": "Register for Young InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].cta.label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Main button › Label · LV",
+    "before": "—",
+    "after": "Reģistrēties Young InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].cta.href",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Main button › Link",
+    "before": "—",
+    "after": "/riga/register?tab=young-innohack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].image",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Image",
+    "before": "—",
+    "after": "",
+    "media": true
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].imagePosition",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Image focus (the part kept in view when cropped)",
+    "before": "—",
+    "after": "center",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].benefitsHeading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Benefits heading · EN",
+    "before": "—",
+    "after": "Why participate?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].benefitsHeading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Benefits heading · LV",
+    "before": "—",
+    "after": "Kāpēc piedalīties?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].secondaryCta.label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Second button (e.g. Become a Mentor; empty label hides it) › Label · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].secondaryCta.label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Second button (e.g. Become a Mentor; empty label hides it) › Label · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[0].secondaryCta.href",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 1 (Gymnasium) › Second button (e.g. Become a Mentor; empty label hides it) › Link",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].id",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Id",
+    "before": "—",
+    "after": "university",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].icon",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Icon",
+    "before": "—",
+    "after": "Code2",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Label · EN",
+    "before": "—",
+    "after": "University",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Label · LV",
+    "before": "—",
+    "after": "Universitāte",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].heading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Heading · EN",
+    "before": "—",
+    "after": "Build and ship a digital solution",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].heading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Heading · LV",
+    "before": "—",
+    "after": "Izveido un palaid digitālu risinājumu",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Description · EN",
+    "before": "—",
+    "after": "Code, design and prototype an app or service for one of three themes, together with mentors from industry.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Description · LV",
+    "before": "—",
+    "after": "Programmē, projektē un veido prototipu lietotnei vai pakalpojumam vienā no trim tēmām kopā ar nozares mentoriem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[0].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 1 (Choose how you take part) › Title · EN",
+    "before": "—",
+    "after": "Choose how you take part",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[0].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 1 (Choose how you take part) › Title · LV",
+    "before": "—",
+    "after": "Izvēlies, kā piedalīsies",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[0].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 1 (Choose how you take part) › Description · EN",
+    "before": "—",
+    "after": "How you can take part (on site or online) will be announced with the dates.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[0].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 1 (Choose how you take part) › Description · LV",
+    "before": "—",
+    "after": "Dalības veids (klātienē vai tiešsaistē) tiks paziņots kopā ar datumiem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[1].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 2 (Join a team) › Title · EN",
+    "before": "—",
+    "after": "Join a team",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[1].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 2 (Join a team) › Title · LV",
+    "before": "—",
+    "after": "Pievienojies komandai",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[1].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 2 (Join a team) › Description · EN",
+    "before": "—",
+    "after": "Register alone and get allocated to a team, create a team, or join one with its code.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[1].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 2 (Join a team) › Description · LV",
+    "before": "—",
+    "after": "Reģistrējies viens un tiec iedalīts komandā, izveido komandu vai pievienojies esošai komandai ar tās kodu.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[2].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 3 (Pick your themes) › Title · EN",
+    "before": "—",
+    "after": "Pick your themes",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[2].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 3 (Pick your themes) › Title · LV",
+    "before": "—",
+    "after": "Izvēlies tēmas",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[2].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 3 (Pick your themes) › Description · EN",
+    "before": "—",
+    "after": "Choose the themes you want to work on. The Riga themes will be announced with the dates.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[2].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 3 (Pick your themes) › Description · LV",
+    "before": "—",
+    "after": "Izvēlies tēmas, ar kurām vēlies strādāt. Rīgas tēmas tiks paziņotas kopā ar datumiem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[3].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 4 (Kick off and build) › Title · EN",
+    "before": "—",
+    "after": "Kick off and build",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[3].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 4 (Kick off and build) › Title · LV",
+    "before": "—",
+    "after": "Sāc un veido",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[3].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 4 (Kick off and build) › Description · EN",
+    "before": "—",
+    "after": "A kickoff, then teamwork with checkpoints and mentors.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[3].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 4 (Kick off and build) › Description · LV",
+    "before": "—",
+    "after": "Atklāšana, pēc tam komandas darbs ar starpposmiem un mentoriem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[4].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 5 (Pitch at the finale) › Title · EN",
+    "before": "—",
+    "after": "Pitch at the finale",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[4].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 5 (Pitch at the finale) › Title · LV",
+    "before": "—",
+    "after": "Prezentē finālā",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[4].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 5 (Pitch at the finale) › Description · EN",
+    "before": "—",
+    "after": "Pitch your solution to the jury at the final.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].steps[4].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Steps 5 (Pitch at the finale) › Description · LV",
+    "before": "—",
+    "after": "Prezentē savu risinājumu žūrijai finālā.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].imageAlt.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Image description (alt text) · EN",
+    "before": "—",
+    "after": "University students coding and prototyping an app together on laptops",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].imageAlt.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Image description (alt text) · LV",
+    "before": "—",
+    "after": "Studenti klēpjdatoros kopā programmē un veido lietotnes prototipu",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].benefits[0].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Benefits 1 (Develop practical portfolio projects) · EN",
+    "before": "—",
+    "after": "Develop practical portfolio projects",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].benefits[0].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Benefits 1 (Develop practical portfolio projects) · LV",
+    "before": "—",
+    "after": "Izstrādā praktiskus projektus savam portfolio",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].benefits[1].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Benefits 2 (Collaborate with companies and mentors) · EN",
+    "before": "—",
+    "after": "Collaborate with companies and mentors",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].benefits[1].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Benefits 2 (Collaborate with companies and mentors) · LV",
+    "before": "—",
+    "after": "Sadarbojies ar uzņēmumiem un mentoriem",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].benefits[2].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Benefits 3 (Build and demonstrate innovative solutions) · EN",
+    "before": "—",
+    "after": "Build and demonstrate innovative solutions",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].benefits[2].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Benefits 3 (Build and demonstrate innovative solutions) · LV",
+    "before": "—",
+    "after": "Izveido un demonstrē inovatīvus risinājumus",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].cta.label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Main button › Label · EN",
+    "before": "—",
+    "after": "Register as a university team",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].cta.label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Main button › Label · LV",
+    "before": "—",
+    "after": "Reģistrēties kā universitātes komanda",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].cta.href",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Main button › Link",
+    "before": "—",
+    "after": "/riga/register?tab=young-innohack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].image",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Image",
+    "before": "—",
+    "after": "",
+    "media": true
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].imagePosition",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Image focus (the part kept in view when cropped)",
+    "before": "—",
+    "after": "center",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].benefitsHeading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Benefits heading · EN",
+    "before": "—",
+    "after": "Why participate?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].benefitsHeading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Benefits heading · LV",
+    "before": "—",
+    "after": "Kāpēc piedalīties?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].secondaryCta.label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Second button (e.g. Become a Mentor; empty label hides it) › Label · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].secondaryCta.label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Second button (e.g. Become a Mentor; empty label hides it) › Label · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[1].secondaryCta.href",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 2 (University) › Second button (e.g. Become a Mentor; empty label hides it) › Link",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].id",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Id",
+    "before": "—",
+    "after": "professionals",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].icon",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Icon",
+    "before": "—",
+    "after": "Handshake",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Label · EN",
+    "before": "—",
+    "after": "Professionals",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Label · LV",
+    "before": "—",
+    "after": "Profesionāļi",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].heading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Heading · EN",
+    "before": "—",
+    "after": "Take part or mentor",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].heading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Heading · LV",
+    "before": "—",
+    "after": "Piedalies vai kļūsti par mentoru",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Description · EN",
+    "before": "—",
+    "after": "Join a team and work on one of three themes yourself, or share your expertise as a mentor for the teams.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Description · LV",
+    "before": "—",
+    "after": "Pievienojies komandai un pats strādā pie vienas no trim tēmām vai dalies savā pieredzē kā komandu mentors.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[0].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 1 (Choose your role) › Title · EN",
+    "before": "—",
+    "after": "Choose your role",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[0].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 1 (Choose your role) › Title · LV",
+    "before": "—",
+    "after": "Izvēlies savu lomu",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[0].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 1 (Choose your role) › Description · EN",
+    "before": "—",
+    "after": "Take part in a team, or mentor the teams.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[0].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 1 (Choose your role) › Description · LV",
+    "before": "—",
+    "after": "Piedalies komandā vai kļūsti par komandu mentoru.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[1].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 2 (Join a team) › Title · EN",
+    "before": "—",
+    "after": "Join a team",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[1].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 2 (Join a team) › Title · LV",
+    "before": "—",
+    "after": "Pievienojies komandai",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[1].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 2 (Join a team) › Description · EN",
+    "before": "—",
+    "after": "Register alone and get allocated to a team, create a team, or join one with its code.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[1].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 2 (Join a team) › Description · LV",
+    "before": "—",
+    "after": "Reģistrējies viens un tiec iedalīts komandā, izveido komandu vai pievienojies esošai komandai ar tās kodu.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[2].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 3 (Pick your themes) › Title · EN",
+    "before": "—",
+    "after": "Pick your themes",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[2].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 3 (Pick your themes) › Title · LV",
+    "before": "—",
+    "after": "Izvēlies tēmas",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[2].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 3 (Pick your themes) › Description · EN",
+    "before": "—",
+    "after": "Choose the themes you want to work on. The Riga themes will be announced with the dates.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[2].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 3 (Pick your themes) › Description · LV",
+    "before": "—",
+    "after": "Izvēlies tēmas, ar kurām vēlies strādāt. Rīgas tēmas tiks paziņotas kopā ar datumiem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[3].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 4 (Kick off and build) › Title · EN",
+    "before": "—",
+    "after": "Kick off and build",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[3].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 4 (Kick off and build) › Title · LV",
+    "before": "—",
+    "after": "Sāc un veido",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[3].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 4 (Kick off and build) › Description · EN",
+    "before": "—",
+    "after": "A kickoff, then teamwork with checkpoints and mentors.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[3].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 4 (Kick off and build) › Description · LV",
+    "before": "—",
+    "after": "Atklāšana, pēc tam komandas darbs ar starpposmiem un mentoriem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[4].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 5 (Pitch at the finale) › Title · EN",
+    "before": "—",
+    "after": "Pitch at the finale",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[4].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 5 (Pitch at the finale) › Title · LV",
+    "before": "—",
+    "after": "Prezentē finālā",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[4].description.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 5 (Pitch at the finale) › Description · EN",
+    "before": "—",
+    "after": "Pitch your solution to the jury at the final.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].steps[4].description.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Steps 5 (Pitch at the finale) › Description · LV",
+    "before": "—",
+    "after": "Prezentē savu risinājumu žūrijai finālā.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].imageAlt.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Image description (alt text) · EN",
+    "before": "—",
+    "after": "An industry mentor giving feedback to a student team during a pitch",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].imageAlt.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Image description (alt text) · LV",
+    "before": "—",
+    "after": "Nozares mentors sniedz atgriezenisko saiti studentu komandai prezentācijas laikā",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].benefits[0].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Benefits 1 (Apply your expertise to real challenges) · EN",
+    "before": "—",
+    "after": "Apply your expertise to real challenges",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].benefits[0].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Benefits 1 (Apply your expertise to real challenges) · LV",
+    "before": "—",
+    "after": "Izmanto savas zināšanas reālu izaicinājumu risināšanā",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].benefits[1].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Benefits 2 (Mentor emerging talent) · EN",
+    "before": "—",
+    "after": "Mentor emerging talent",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].benefits[1].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Benefits 2 (Mentor emerging talent) · LV",
+    "before": "—",
+    "after": "Atbalsti jaunos talantus kā mentors",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].benefits[2].en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Benefits 3 (Discover new ideas and collaboration opportunities) · EN",
+    "before": "—",
+    "after": "Discover new ideas and collaboration opportunities",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].benefits[2].lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Benefits 3 (Discover new ideas and collaboration opportunities) · LV",
+    "before": "—",
+    "after": "Atklāj jaunas idejas un sadarbības iespējas",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].cta.label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Main button › Label · EN",
+    "before": "—",
+    "after": "Participate in Young InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].cta.label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Main button › Label · LV",
+    "before": "—",
+    "after": "Piedalīties Young InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].cta.href",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Main button › Link",
+    "before": "—",
+    "after": "/riga/register?tab=young-innohack",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].secondaryCta.label.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Second button (e.g. Become a Mentor; empty label hides it) › Label · EN",
+    "before": "—",
+    "after": "Become a Mentor",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].secondaryCta.label.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Second button (e.g. Become a Mentor; empty label hides it) › Label · LV",
+    "before": "—",
+    "after": "Kļūsti par mentoru",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].secondaryCta.href",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Second button (e.g. Become a Mentor; empty label hides it) › Link",
+    "before": "—",
+    "after": "/riga/register?tab=mentor",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].image",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Image",
+    "before": "—",
+    "after": "",
+    "media": true
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].imagePosition",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Image focus (the part kept in view when cropped)",
+    "before": "—",
+    "after": "center",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].benefitsHeading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Benefits heading · EN",
+    "before": "—",
+    "after": "Why participate?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].audiences[2].benefitsHeading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Audiences 3 (Professionals) › Benefits heading · LV",
+    "before": "—",
+    "after": "Kāpēc piedalīties?",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].scheduleHeading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Timeline heading · EN",
+    "before": "—",
+    "after": "Young InnoHack programme",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].scheduleHeading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Timeline heading · LV",
+    "before": "—",
+    "after": "Young InnoHack programma",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].schedule[0].date.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Timeline 1 (Item 1) › Date · EN",
+    "before": "—",
+    "after": "Dates to be announced",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].schedule[0].date.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Timeline 1 (Item 1) › Date · LV",
+    "before": "—",
+    "after": "Datumi tiks paziņoti",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].schedule[0].activity.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Timeline 1 (Item 1) › Activity · EN",
+    "before": "—",
+    "after": "Kickoff, teamwork with mentors and the final",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].schedule[0].activity.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Timeline 1 (Item 1) › Activity · LV",
+    "before": "—",
+    "after": "Atklāšana, komandas darbs ar mentoriem un fināls",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].schedule[0].detail.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Timeline 1 (Item 1) › Detail · EN",
+    "before": "—",
+    "after": "A University Grand Finale in Riga is under discussion. Dates and venue will be announced here.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].schedule[0].detail.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Timeline 1 (Item 1) › Detail · LV",
+    "before": "—",
+    "after": "Tiek apspriests Universitātes lielais fināls Rīgā. Datumi un norises vieta tiks paziņoti šeit.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challengesHeading.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Challenges heading · EN",
+    "before": "—",
+    "after": "Innovation themes",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challengesHeading.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Challenges heading · LV",
+    "before": "—",
+    "after": "Inovāciju tēmas",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challengesNote.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Text while no challenge is shown · EN",
+    "before": "—",
+    "after": "The Riga themes will be announced with the dates.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challengesNote.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Text while no challenge is shown · LV",
+    "before": "—",
+    "after": "Rīgas tēmas tiks paziņotas kopā ar datumiem.",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challenges[0].visible",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Company challenges 1 (Item 1) › Show this card",
+    "before": "—",
+    "after": "false",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challenges[0].company",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Company challenges 1 (Item 1) › Company",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challenges[0].logo",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Company challenges 1 (Item 1) › Logo",
+    "before": "—",
+    "after": "",
+    "media": true
+   },
+   {
+    "path": "programmes[1].tracks[1].challenges[0].title.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Company challenges 1 (Item 1) › Title · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challenges[0].title.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Company challenges 1 (Item 1) › Title · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challenges[0].problem.en",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Company challenges 1 (Item 1) › Problem statement · EN",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "programmes[1].tracks[1].challenges[0].problem.lv",
+    "field": "Programmes 2 (Future InnoHack) › Tracks 2 (Young InnoHack) › Company challenges 1 (Item 1) › Problem statement · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "dates[1].label.en",
+    "field": "Dates 2 (RoboKidovation) › Label · EN",
+    "before": "RoboKIDovation Final",
+    "after": "RoboKidovation",
+    "media": false
+   },
+   {
+    "path": "dates[1].label.lv",
+    "field": "Dates 2 (RoboKidovation) › Label · LV",
+    "before": "RoboKIDovation fināls",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "dates[1].value.en",
+    "field": "Dates 2 (RoboKidovation) › Value · EN",
+    "before": "6 February 2027 (International School of Riga)",
+    "after": "6 February 2027, school-level event (planned, International School of Riga)",
+    "media": false
+   },
+   {
+    "path": "dates[1].value.lv",
+    "field": "Dates 2 (RoboKidovation) › Value · LV",
+    "before": "2027. gada 6. februāris (International School of Riga)",
+    "after": "2027. gada 6. februāris, skolu līmeņa pasākums (plānots, Rīgas Starptautiskā skola)",
+    "media": false
+   },
+   {
+    "path": "dates[2].label.en",
+    "field": "Dates 3 (Kid InnoHack) › Label · EN",
+    "before": "Young InnoHack",
+    "after": "Kid InnoHack",
+    "media": false
+   },
+   {
+    "path": "dates[2].value.en",
+    "field": "Dates 3 (Kid InnoHack) › Value · EN",
+    "before": "12–13 February 2027 (dates and venue to be confirmed)",
+    "after": "Dates to be announced",
+    "media": false
+   },
+   {
+    "path": "dates[2].value.lv",
+    "field": "Dates 3 (Kid InnoHack) › Value · LV",
+    "before": "2027. gada 12.–13. februāris (datumi un norises vieta tiks precizēti)",
+    "after": "Datumi tiks paziņoti",
+    "media": false
+   },
+   {
+    "path": "dates[3].label.en",
+    "field": "Dates 4 (Young InnoHack) › Label · EN",
+    "before": "—",
+    "after": "Young InnoHack",
+    "media": false
+   },
+   {
+    "path": "dates[3].label.lv",
+    "field": "Dates 4 (Young InnoHack) › Label · LV",
+    "before": "—",
+    "after": "",
+    "media": false
+   },
+   {
+    "path": "dates[3].value.en",
+    "field": "Dates 4 (Young InnoHack) › Value · EN",
+    "before": "—",
+    "after": "University Grand Finale under discussion",
+    "media": false
+   },
+   {
+    "path": "dates[3].value.lv",
+    "field": "Dates 4 (Young InnoHack) › Value · LV",
+    "before": "—",
+    "after": "Universitātes lielais fināls tiek apspriests",
+    "media": false
+   },
+   {
+    "path": "audiences[0].steps[4].desc.en",
+    "field": "Audiences 1 (For Students) › Steps 5 (Compete in the Final) › Desc · EN",
+    "before": "Compete in the Final on 6 February 2027 in Riga.",
+    "after": "Compete in the Final on 6 February 2027 at the International School of Riga (planned).",
+    "media": false
+   },
+   {
+    "path": "audiences[0].steps[4].desc.lv",
+    "field": "Audiences 1 (For Students) › Steps 5 (Compete in the Final) › Desc · LV",
+    "before": "Sacenties finālā 2027. gada 6. februārī Rīgā.",
+    "after": "Sacenties finālā 2027. gada 6. februārī Rīgas Starptautiskajā skolā (plānots).",
+    "media": false
+   },
+   {
+    "path": "audiences[1].steps[4].desc.en",
+    "field": "Audiences 2 (For Parents) › Steps 5 (Finals Day Celebration) › Desc · EN",
+    "before": "Attend the Final on 6 February 2027 in Riga and celebrate student achievements.",
+    "after": "Attend the Final on 6 February 2027 at the International School of Riga (planned) and celebrate student achievements.",
+    "media": false
+   },
+   {
+    "path": "audiences[1].steps[4].desc.lv",
+    "field": "Audiences 2 (For Parents) › Steps 5 (Finals Day Celebration) › Desc · LV",
+    "before": "Apmeklē finālu 2027. gada 6. februārī Rīgā un svini skolēnu sasniegumus.",
+    "after": "Apmeklē finālu 2027. gada 6. februārī Rīgas Starptautiskajā skolā (plānots) un svini skolēnu sasniegumus.",
+    "media": false
+   },
+   {
+    "path": "audiences[2].eligibility.en",
+    "field": "Audiences 3 (For Teachers & Schools) › Eligibility · EN",
+    "before": "Primary, Middle, and Secondary schools, and educational associations across Latvia.",
+    "after": "Primary, middle and secondary schools, and educational associations.",
+    "media": false
+   },
+   {
+    "path": "audiences[2].eligibility.lv",
+    "field": "Audiences 3 (For Teachers & Schools) › Eligibility · LV",
+    "before": "Sākumskolas, pamatskolas un vidusskolas, kā arī izglītības biedrības visā Latvijā.",
+    "after": "Sākumskolas, pamatskolas un vidusskolas, kā arī izglītības biedrības.",
+    "media": false
+   },
+   {
+    "path": "audiences[2].steps[4].desc.en",
+    "field": "Audiences 3 (For Teachers & Schools) › Steps 5 (Represent Your School) › Desc · EN",
+    "before": "Up to 4 teams per school or association qualify for the Final on 6 February 2027 in Riga.",
+    "after": "Up to 4 teams per school or association qualify for the Final on 6 February 2027 at the International School of Riga (planned).",
+    "media": false
+   },
+   {
+    "path": "audiences[2].steps[4].desc.lv",
+    "field": "Audiences 3 (For Teachers & Schools) › Steps 5 (Represent Your School) › Desc · LV",
+    "before": "Līdz 4 komandām no katras skolas vai biedrības kvalificējas finālam 2027. gada 6. februārī Rīgā.",
+    "after": "Līdz 4 komandām no katras skolas vai biedrības kvalificējas finālam 2027. gada 6. februārī Rīgas Starptautiskajā skolā (plānots).",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "teams",
+  "changes": [
+   {
+    "path": "eyebrow.en",
+    "field": "Eyebrow · EN",
+    "before": "RoboKidovation 2027",
+    "after": "RoboKidovation Riga 2027",
+    "media": false
+   },
+   {
+    "path": "eyebrow.lv",
+    "field": "Eyebrow · LV",
+    "before": "",
+    "after": "RoboKidovation Rīga 2027",
+    "media": false
+   }
+  ]
+ },
+ {
+  "step": "footer",
+  "changes": [
+   {
+    "path": "description.en",
+    "field": "Description · EN",
+    "before": "Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Hosted by INIAC and SkillSkolan, with Blix as technology and kit partner.",
+    "after": "Hands-on STEM programme and robotics competition for schools, associations and independent teams in Riga. Organised by INIAC, with SkillSkolan as education and technology partner.",
+    "media": false
+   },
+   {
+    "path": "description.lv",
+    "field": "Description · LV",
+    "before": "Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC un SkillSkolan, tehnoloģiju un komplektu partneris – Blix.",
+    "after": "Praktiska STEM programma un robotikas sacensības Rīgas skolām, biedrībām un neatkarīgām komandām. Rīko INIAC, izglītības un tehnoloģiju partneris – SkillSkolan.",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[2].label.en",
+    "field": "Programme links 3 (Kid & Young InnoHack) › Label · EN",
+    "before": "Young InnoHack",
+    "after": "Kid & Young InnoHack",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[3].label.en",
+    "field": "Programme links 4 (Events) › Label · EN",
+    "before": "Categories & final day",
+    "after": "Events",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[3].label.lv",
+    "field": "Programme links 4 (Events) › Label · LV",
+    "before": "Kategorijas un fināla diena",
+    "after": "Pasākumi",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[3].href",
+    "field": "Programme links 4 (Events) › Link",
+    "before": "/riga#teams-final-day",
+    "after": "/riga/events",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[4].label.en",
+    "field": "Programme links 5 (Sweden 2026) › Label · EN",
+    "before": "Ideas & Vote",
+    "after": "Sweden 2026",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[4].label.lv",
+    "field": "Programme links 5 (Sweden 2026) › Label · LV",
+    "before": "Idejas un balsošana",
+    "after": "Zviedrija 2026",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[4].href",
+    "field": "Programme links 5 (Sweden 2026) › Link",
+    "before": "/riga/ideas",
+    "after": "/riga#season-2026",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[5].label.en",
+    "field": "Programme links 6 (Categories & final day) › Label · EN",
+    "before": "Register",
+    "after": "Categories & final day",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[5].label.lv",
+    "field": "Programme links 6 (Categories & final day) › Label · LV",
+    "before": "Reģistrācija",
+    "after": "Kategorijas un fināla diena",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[5].href",
+    "field": "Programme links 6 (Categories & final day) › Link",
+    "before": "/riga/register",
+    "after": "/riga#teams-final-day",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[6].label.en",
+    "field": "Programme links 7 (Ideas & Vote) › Label · EN",
+    "before": "—",
+    "after": "Ideas & Vote",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[6].label.lv",
+    "field": "Programme links 7 (Ideas & Vote) › Label · LV",
+    "before": "—",
+    "after": "Idejas un balsošana",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[6].href",
+    "field": "Programme links 7 (Ideas & Vote) › Link",
+    "before": "—",
+    "after": "/riga/ideas",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[7].label.en",
+    "field": "Programme links 8 (Register) › Label · EN",
+    "before": "—",
+    "after": "Register",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[7].label.lv",
+    "field": "Programme links 8 (Register) › Label · LV",
+    "before": "—",
+    "after": "Reģistrācija",
+    "media": false
+   },
+   {
+    "path": "programmeLinks[7].href",
+    "field": "Programme links 8 (Register) › Link",
+    "before": "—",
+    "after": "/riga/register",
+    "media": false
+   },
+   {
+    "path": "registerText.en",
+    "field": "Register text · EN",
+    "before": "Registration is open for schools, associations and independent teams ahead of the 6 February 2027 Final.",
+    "after": "Schools in Riga can register now. Planned: a school-level RoboKidovation event on 6 February 2027 at the International School of Riga.",
+    "media": false
+   },
+   {
+    "path": "registerText.lv",
+    "field": "Register text · LV",
+    "before": "Reģistrācija ir atvērta skolām, biedrībām un neatkarīgām komandām – fināls notiks 2027. gada 6. februārī.",
+    "after": "Rīgas skolas var reģistrēties jau tagad. Plānots: RoboKidovation skolu līmeņa pasākums 2027. gada 6. februārī Rīgas Starptautiskajā skolā.",
+    "media": false
+   },
+   {
+    "path": "register.label.en",
+    "field": "Register › Label · EN",
+    "before": "REGISTER SCHOOL, ASSOCIATION OR TEAM",
+    "after": "REGISTER YOUR SCHOOL",
+    "media": false
+   },
+   {
+    "path": "register.label.lv",
+    "field": "Register › Label · LV",
+    "before": "REĢISTRĒT SKOLU, BIEDRĪBU VAI KOMANDU",
+    "after": "REĢISTRĒT SKOLU",
+    "media": false
+   }
+  ]
+ }
+]

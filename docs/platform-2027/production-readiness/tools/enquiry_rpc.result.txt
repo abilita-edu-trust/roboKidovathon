@@ -1,0 +1,11 @@
+functions: submit_fut_inno_kid_innohack, submit_fut_inno_partner, submit_fut_inno_registration, submit_fut_inno_young_registration, submit_ibk_winter_splash, submit_kid_idea, submit_roboliga_registration, submit_vfi_volunteer
+OK   /register?tab=workshop           submit_fut_inno_registration   returned "EU-SWE-VAST-TEST"
+OK   /register?tab=partner            submit_fut_inno_partner        returned "EU-SWE-VAST-PART-001"
+OK   /register?tab=mentor             submit_vfi_volunteer           returned "EU-SWE-VAST-VOL-0001"
+OK   /riga/register?tab=workshop      submit_fut_inno_registration   returned "EU-LAT-RIGA-TEST"
+OK   /riga/register?tab=partner       submit_fut_inno_partner        returned "EU-LAT-RIGA-PART-001"
+OK   /riga/register?tab=mentor        submit_vfi_volunteer           returned "EU-LAT-RIGA-VOL-0002"
+OK   /riga/register?tab=competition   submit_fut_inno_registration   returned "EU-LAT-RIGA-TES2"
+registrations: [{"public_id":"EU-LAT-RIGA-TES2","form_type":"competition","city_of_city_id":"riga"},{"public_id":"EU-LAT-RIGA-TEST","form_type":"workshop","city_of_city_id":"riga"},{"public_id":"EU-SWE-VAST-TEST","form_type":"workshop","city_of_city_id":"vasteras"}]
+partners: [{"public_id":"EU-LAT-RIGA-PART-001","city_slug":"riga","city_of_city_id":"riga"},{"public_id":"EU-SWE-VAST-PART-001","city_slug":"vasteras","city_of_city_id":"vasteras"}]
+volunteers: [{"public_id":"EU-LAT-RIGA-VOL-0002","city_slug":"riga","city_of_city_id":"riga"},{"public_id":"EU-SWE-VAST-VOL-0001","city_slug":"vasteras","city_of_city_id":"vasteras"}]

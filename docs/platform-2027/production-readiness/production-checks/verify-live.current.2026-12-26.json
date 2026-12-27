@@ -1,0 +1,348 @@
+{
+ "stage": "current",
+ "at": "2026-12-26T10:37:24.282Z",
+ "shots": [
+  {
+   "file": "vfi-home-en-desktop.jpg",
+   "url": "https://vfi.iniac.se/",
+   "lang": "en",
+   "viewport": 1280,
+   "status": 200,
+   "sections": [
+    "choose-experience",
+    "teams-final-day",
+    "vote-ideas",
+    "contact-us"
+   ]
+  },
+  {
+   "file": "vfi-home-sv-desktop.jpg",
+   "url": "https://vfi.iniac.se/",
+   "lang": "sv",
+   "viewport": 1280,
+   "status": 200,
+   "sections": [
+    "choose-experience",
+    "teams-final-day",
+    "vote-ideas",
+    "contact-us"
+   ]
+  },
+  {
+   "file": "vfi-home-en-mobile.jpg",
+   "url": "https://vfi.iniac.se/",
+   "lang": "en",
+   "viewport": 390,
+   "status": 200,
+   "sections": [
+    "choose-experience",
+    "teams-final-day",
+    "vote-ideas",
+    "contact-us"
+   ]
+  },
+  {
+   "file": "vfi-home-sv-mobile.jpg",
+   "url": "https://vfi.iniac.se/",
+   "lang": "sv",
+   "viewport": 390,
+   "status": 200,
+   "sections": [
+    "choose-experience",
+    "teams-final-day",
+    "vote-ideas",
+    "contact-us"
+   ]
+  },
+  {
+   "file": "riga-home-en-desktop.jpg",
+   "url": "https://riga.iniac.se/riga",
+   "lang": "en",
+   "viewport": 1280,
+   "status": 200,
+   "sections": [
+    "choose-experience",
+    "teams-final-day",
+    "vote-ideas",
+    "jury",
+    "speakers",
+    "contact-us"
+   ]
+  },
+  {
+   "file": "riga-home-lv-desktop.jpg",
+   "url": "https://riga.iniac.se/riga",
+   "lang": "lv",
+   "viewport": 1280,
+   "status": 200,
+   "sections": [
+    "choose-experience",
+    "teams-final-day",
+    "vote-ideas",
+    "jury",
+    "speakers",
+    "contact-us"
+   ]
+  },
+  {
+   "file": "riga-home-en-mobile.jpg",
+   "url": "https://riga.iniac.se/riga",
+   "lang": "en",
+   "viewport": 390,
+   "status": 200,
+   "sections": [
+    "choose-experience",
+    "teams-final-day",
+    "vote-ideas",
+    "jury",
+    "speakers",
+    "contact-us"
+   ]
+  },
+  {
+   "file": "riga-home-lv-mobile.jpg",
+   "url": "https://riga.iniac.se/riga",
+   "lang": "lv",
+   "viewport": 390,
+   "status": 200,
+   "sections": [
+    "choose-experience",
+    "teams-final-day",
+    "vote-ideas",
+    "jury",
+    "speakers",
+    "contact-us"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "area": "Pages",
+   "what": "vfi-home-en-desktop.jpg: loads (HTTP 200) without script errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Layout",
+   "what": "vfi-home-en-desktop.jpg: no sideways scrolling",
+   "ok": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "area": "Pages",
+   "what": "vfi-home-sv-desktop.jpg: loads (HTTP 200) without script errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Layout",
+   "what": "vfi-home-sv-desktop.jpg: no sideways scrolling",
+   "ok": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "area": "Pages",
+   "what": "vfi-home-en-mobile.jpg: loads (HTTP 200) without script errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Layout",
+   "what": "vfi-home-en-mobile.jpg: no sideways scrolling",
+   "ok": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "area": "Pages",
+   "what": "vfi-home-sv-mobile.jpg: loads (HTTP 200) without script errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Layout",
+   "what": "vfi-home-sv-mobile.jpg: no sideways scrolling",
+   "ok": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "area": "Pages",
+   "what": "riga-home-en-desktop.jpg: loads (HTTP 200) without script errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Layout",
+   "what": "riga-home-en-desktop.jpg: no sideways scrolling",
+   "ok": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "area": "Pages",
+   "what": "riga-home-lv-desktop.jpg: loads (HTTP 200) without script errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Layout",
+   "what": "riga-home-lv-desktop.jpg: no sideways scrolling",
+   "ok": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "area": "Pages",
+   "what": "riga-home-en-mobile.jpg: loads (HTTP 200) without script errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Layout",
+   "what": "riga-home-en-mobile.jpg: no sideways scrolling",
+   "ok": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "area": "Pages",
+   "what": "riga-home-lv-mobile.jpg: loads (HTTP 200) without script errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Layout",
+   "what": "riga-home-lv-mobile.jpg: no sideways scrolling",
+   "ok": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "area": "Languages",
+   "what": "vfi offers English and Swedish only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Languages",
+   "what": "Riga offers English and Latvian only",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Site CMS",
+   "what": "https://vfi.iniac.se/cms/builtin/vfi.json",
+   "ok": null,
+   "detail": "not published yet (expected before #38)"
+  },
+  {
+   "area": "Site CMS",
+   "what": "https://riga.iniac.se/cms/builtin/riga.json",
+   "ok": null,
+   "detail": "not published yet (expected before #38)"
+  },
+  {
+   "area": "Sections",
+   "what": "vfi: season-2026, riga-2027, opportunities present, in this order",
+   "ok": null,
+   "detail": "choose-experience,teams-final-day,vote-ideas,contact-us"
+  },
+  {
+   "area": "Sections",
+   "what": "Riga: riga-2027, season-2026, opportunities present, in this order",
+   "ok": null,
+   "detail": "choose-experience,teams-final-day,vote-ideas,jury,speakers,contact-us"
+  },
+  {
+   "area": "Riga content",
+   "what": "Riga (en): no Swedish venues, partners, dates, prices or curriculum outside the Swedish journey",
+   "ok": null,
+   "detail": "Blix"
+  },
+  {
+   "area": "Riga content",
+   "what": "Riga (en): the earlier \"12–13 February\" date is gone",
+   "ok": null,
+   "detail": "8 mentions"
+  },
+  {
+   "area": "Riga content",
+   "what": "Riga (en): 6 February 2027 at the International School of Riga",
+   "ok": null,
+   "detail": ""
+  },
+  {
+   "area": "Riga content",
+   "what": "Riga (en): the University Grand Finale is under discussion",
+   "ok": null,
+   "detail": ""
+  },
+  {
+   "area": "Results",
+   "what": "Riga (en): \"See the winners\" shown",
+   "ok": null,
+   "detail": "no: results not published"
+  },
+  {
+   "area": "Riga content",
+   "what": "Riga (lv): no Swedish venues, partners, dates, prices or curriculum outside the Swedish journey",
+   "ok": null,
+   "detail": "Blix"
+  },
+  {
+   "area": "Riga content",
+   "what": "Riga (lv): the earlier \"12–13 February\" date is gone",
+   "ok": null,
+   "detail": "8 mentions"
+  },
+  {
+   "area": "Riga content",
+   "what": "Riga (lv): 6 February 2027 at the International School of Riga",
+   "ok": null,
+   "detail": ""
+  },
+  {
+   "area": "Riga content",
+   "what": "Riga (lv): the University Grand Finale is under discussion",
+   "ok": null,
+   "detail": ""
+  },
+  {
+   "area": "Results",
+   "what": "Riga (lv): \"See the winners\" shown",
+   "ok": null,
+   "detail": "no: results not published"
+  },
+  {
+   "area": "vfi content",
+   "what": "vfi hero: 2026 season completed",
+   "ok": null,
+   "detail": ""
+  },
+  {
+   "area": "vfi content",
+   "what": "vfi footer keeps contact@robokidovation.se",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "area": "Results",
+   "what": "vfi: \"See the winners\" shown",
+   "ok": null,
+   "detail": "no: results not published"
+  },
+  {
+   "area": "Other sites",
+   "what": "https://indiskbarnklubb.se/ibk loads without script errors",
+   "ok": true,
+   "detail": "HTTP 200"
+  },
+  {
+   "area": "Other sites",
+   "what": "https://esk.iniac.se/esk loads without script errors",
+   "ok": true,
+   "detail": "HTTP 200"
+  },
+  {
+   "area": "Other sites",
+   "what": "https://vxo.iniac.se/vxo loads without script errors",
+   "ok": true,
+   "detail": "HTTP 200"
+  }
+ ]
+}

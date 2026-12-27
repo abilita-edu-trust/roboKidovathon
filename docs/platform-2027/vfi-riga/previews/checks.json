@@ -1,0 +1,484 @@
+{
+  "shots": [
+    {
+      "file": "vfi-home-current-desktop.jpg",
+      "version": "current",
+      "page": "vfi-home",
+      "viewport": 1280,
+      "sections": [
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 9005
+    },
+    {
+      "file": "vfi-home-current-mobile.jpg",
+      "version": "current",
+      "page": "vfi-home",
+      "viewport": 390,
+      "sections": [
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 16222
+    },
+    {
+      "file": "vfi-events-current-desktop.jpg",
+      "version": "current",
+      "page": "vfi-events",
+      "viewport": 1280,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 4355
+    },
+    {
+      "file": "vfi-events-current-mobile.jpg",
+      "version": "current",
+      "page": "vfi-events",
+      "viewport": 390,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 7411
+    },
+    {
+      "file": "riga-home-current-desktop.jpg",
+      "version": "current",
+      "page": "riga-home",
+      "viewport": 1280,
+      "sections": [
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "jury",
+        "speakers",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 9379
+    },
+    {
+      "file": "riga-home-current-mobile.jpg",
+      "version": "current",
+      "page": "riga-home",
+      "viewport": 390,
+      "sections": [
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "jury",
+        "speakers",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 16492
+    },
+    {
+      "file": "riga-events-current-desktop.jpg",
+      "version": "current",
+      "page": "riga-events",
+      "viewport": 1280,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 1454
+    },
+    {
+      "file": "riga-events-current-mobile.jpg",
+      "version": "current",
+      "page": "riga-events",
+      "viewport": 390,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 2562
+    },
+    {
+      "file": "vfi-home-updated-desktop.jpg",
+      "version": "updated",
+      "page": "vfi-home",
+      "viewport": 1280,
+      "sections": [
+        "season-2026",
+        "riga-2027",
+        "opportunities",
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 11471
+    },
+    {
+      "file": "vfi-home-updated-mobile.jpg",
+      "version": "updated",
+      "page": "vfi-home",
+      "viewport": 390,
+      "sections": [
+        "season-2026",
+        "riga-2027",
+        "opportunities",
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 21779
+    },
+    {
+      "file": "vfi-events-updated-desktop.jpg",
+      "version": "updated",
+      "page": "vfi-events",
+      "viewport": 1280,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 3199
+    },
+    {
+      "file": "vfi-events-updated-mobile.jpg",
+      "version": "updated",
+      "page": "vfi-events",
+      "viewport": 390,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 6801
+    },
+    {
+      "file": "riga-home-updated-desktop.jpg",
+      "version": "updated",
+      "page": "riga-home",
+      "viewport": 1280,
+      "sections": [
+        "riga-2027",
+        "choose-experience",
+        "season-2026",
+        "opportunities",
+        "teams-final-day",
+        "vote-ideas",
+        "jury",
+        "speakers",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 12856
+    },
+    {
+      "file": "riga-home-updated-mobile.jpg",
+      "version": "updated",
+      "page": "riga-home",
+      "viewport": 390,
+      "sections": [
+        "riga-2027",
+        "choose-experience",
+        "season-2026",
+        "opportunities",
+        "teams-final-day",
+        "vote-ideas",
+        "jury",
+        "speakers",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 23620
+    },
+    {
+      "file": "riga-events-updated-desktop.jpg",
+      "version": "updated",
+      "page": "riga-events",
+      "viewport": 1280,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 2373
+    },
+    {
+      "file": "riga-events-updated-mobile.jpg",
+      "version": "updated",
+      "page": "riga-events",
+      "viewport": 390,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 5179
+    }
+  ],
+  "checks": [
+    {
+      "area": "Regional navigation",
+      "what": "vfi header has Sweden (current) and Riga",
+      "ok": true,
+      "detail": "[[\"sweden\",\"/\",\"page\"],[\"latvia\",\"/riga\",null]]"
+    },
+    {
+      "area": "Regional navigation",
+      "what": "clicking Riga opens the Riga site",
+      "ok": true,
+      "detail": "http://127.0.0.1:5302/riga"
+    },
+    {
+      "area": "Regional navigation",
+      "what": "Riga header marks Riga as current",
+      "ok": true,
+      "detail": "[[\"sweden\",null],[\"latvia\",\"page\"]]"
+    },
+    {
+      "area": "Regional navigation",
+      "what": "clicking Sweden returns to vfi",
+      "ok": true,
+      "detail": "http://127.0.0.1:5302/"
+    },
+    {
+      "area": "Regional navigation",
+      "what": "/ibk: no region switch (IBK and Eskilstuna keep their own header)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Regional navigation",
+      "what": "/esk: no region switch (IBK and Eskilstuna keep their own header)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Regional navigation",
+      "what": "mobile menu has the region switch",
+      "ok": true,
+      "detail": "[\"sweden\",\"latvia\"]"
+    },
+    {
+      "area": "Regional navigation",
+      "what": "production links go to the other domain",
+      "ok": true,
+      "detail": "covered by networkHref tests (network.test.ts)"
+    },
+    {
+      "area": "Event filters",
+      "what": "vfi: all events",
+      "ok": true,
+      "detail": "6 cards"
+    },
+    {
+      "area": "Event filters",
+      "what": "vfi: upcoming shows only planned, under discussion and open",
+      "ok": true,
+      "detail": "planned, discussion, open"
+    },
+    {
+      "area": "Event filters",
+      "what": "vfi: completed shows the three Swedish finals",
+      "ok": true,
+      "detail": "completed, completed, completed"
+    },
+    {
+      "area": "Event filters",
+      "what": "vfi: region filters",
+      "ok": true,
+      "detail": "Latvia 3, Sweden 3"
+    },
+    {
+      "area": "Registration routing",
+      "what": "vfi: completed events show results, no registration buttons",
+      "ok": true,
+      "detail": "See the Eskilstuna ideas | See the ideas and final votes | See the winners | See the ideas and final votes"
+    },
+    {
+      "area": "Event filters",
+      "what": "Riga: all events",
+      "ok": true,
+      "detail": "6 cards"
+    },
+    {
+      "area": "Event filters",
+      "what": "Riga: upcoming shows only planned, under discussion and open",
+      "ok": true,
+      "detail": "planned, discussion, open"
+    },
+    {
+      "area": "Event filters",
+      "what": "Riga: completed shows the three Swedish finals",
+      "ok": true,
+      "detail": "completed, completed, completed"
+    },
+    {
+      "area": "Event filters",
+      "what": "Riga: region filters",
+      "ok": true,
+      "detail": "Latvia 3, Sweden 3"
+    },
+    {
+      "area": "Registration routing",
+      "what": "Riga: completed events show results, no registration buttons",
+      "ok": true,
+      "detail": "See the Eskilstuna ideas | See the ideas and final votes | See the winners | See the ideas and final votes"
+    },
+    {
+      "area": "Swedish labelling",
+      "what": "Riga events page labels every Swedish event \"Took place in Sweden\"",
+      "ok": true,
+      "detail": "[true,true,true]"
+    },
+    {
+      "area": "Programme links",
+      "what": "vfi: section anchors exist (season-2026, riga-2027, opportunities, journey-robokidovation, journey-innohack, choose-experience, teams-final-day)",
+      "ok": true,
+      "detail": "all present"
+    },
+    {
+      "area": "Programme links",
+      "what": "vfi: Find your path has Kid InnoHack and Young InnoHack",
+      "ok": true,
+      "detail": "Kid InnoHackGrades 3–9 | Young InnoHackGymnasium, University and Professionals"
+    },
+    {
+      "area": "Programme links",
+      "what": "Riga: section anchors exist (riga-2027, season-2026, opportunities, journey-robokidovation, journey-innohack, choose-experience, teams-final-day)",
+      "ok": true,
+      "detail": "all present"
+    },
+    {
+      "area": "Programme links",
+      "what": "Riga: Find your path has Kid InnoHack and Young InnoHack",
+      "ok": true,
+      "detail": "Kid InnoHackGrades 3–9 | Young InnoHackGymnasium, University and Professionals"
+    },
+    {
+      "area": "Registration routing",
+      "what": "Riga: Riga 2027 and opportunities buttons go to /riga/register?tab=…",
+      "ok": true,
+      "detail": "Register your school → /riga/register?tab=competition | Talk to us as a university → /riga/register?tab=partner | Book a workshop or demo → /riga/register?tab=workshop | Register your school → /riga/register?tab=competition | Book a school workshop → /riga/register?tab=workshop | Partner, sponsor or mentor → /riga/register?tab=partner | SchoolsBook a robotics workshop or demo, then bring your teams to RoboKidovation. → /riga/register?tab=workshop | UniversitiesA University Grand Finale is under discussion. Host it, or bring student mentors. → /riga/register?tab=partner | SponsorsSupport robotics kits for schools, prizes or an event day. → /riga/register?tab=partner | Industry and mentorsBring a real challenge for the InnoHack teams, or mentor them. → /riga/register?tab=mentor"
+    },
+    {
+      "area": "Registration routing",
+      "what": "Riga: no button opens the vfi (Västerås) register page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Registration routing",
+      "what": "vfi: the Riga 2027 section sends schools to Riga’s register page, not Västerås’s",
+      "ok": true,
+      "detail": "Register your school → / | Talk to us as a university → /riga/register?tab=partner | Book a workshop or demo → /riga/register?tab=workshop | Register your school → /riga/register?tab=competition | Book a school workshop → /riga/register?tab=workshop | Partner, sponsor or mentor → /riga/register?tab=partner | Visit Riga Future Innovators → /riga"
+    },
+    {
+      "area": "Registration routing",
+      "what": "Riga register page opens (workshop tab), for Riga",
+      "ok": true,
+      "detail": "ROBOT CURSOR: OFF RIGA FUTURE INNOVATORS 2027 Home RoboKidovation InnoHack Events Sweden 2026 Contact 🇸🇪 Sweden 🇱🇻 Riga LV EN REGISTER ← BACK TO OVERVIEW ⭐ "
+    },
+    {
+      "area": "Language switching",
+      "what": "vfi: SV shows the new sections in Swedish",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Language switching",
+      "what": "vfi: only EN and SV offered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Language switching",
+      "what": "vfi: back to English",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Language switching",
+      "what": "Riga: LV shows the new sections in Latvian",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Language switching",
+      "what": "Riga: no Swedish text in Latvian mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Language switching",
+      "what": "Riga: only EN and LV offered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Swedish labelling",
+      "what": "Riga: Swedish venues appear only in the Swedish journey section",
+      "ok": true,
+      "detail": "7 mentions, all inside #season-2026"
+    },
+    {
+      "area": "Shared media",
+      "what": "Riga shows the highlights entered once on vfi (preview placeholders)",
+      "ok": true,
+      "detail": "see riga-home-updated screenshots; highlights are read from the vfi Site CMS"
+    },
+    {
+      "area": "Mobile and desktop layout",
+      "what": "vfi-home-updated-desktop.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Mobile and desktop layout",
+      "what": "vfi-home-updated-mobile.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Mobile and desktop layout",
+      "what": "vfi-events-updated-desktop.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Mobile and desktop layout",
+      "what": "vfi-events-updated-mobile.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Mobile and desktop layout",
+      "what": "riga-home-updated-desktop.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Mobile and desktop layout",
+      "what": "riga-home-updated-mobile.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Mobile and desktop layout",
+      "what": "riga-events-updated-desktop.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Mobile and desktop layout",
+      "what": "riga-events-updated-mobile.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    }
+  ]
+}

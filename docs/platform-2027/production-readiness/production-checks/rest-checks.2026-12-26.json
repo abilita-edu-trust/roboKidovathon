@@ -1,0 +1,174 @@
+{
+ "at": "2026-12-26T10:15:19.767Z",
+ "exit": 0,
+ "checks": [
+  {
+   "level": "PASS",
+   "area": "Service",
+   "name": "Database API",
+   "found": "200"
+  },
+  {
+   "level": "PASS",
+   "area": "Site CMS (C2, D2)",
+   "name": "vfi address (the Site CMS reads /cms/builtin there)",
+   "found": "https://vfi.iniac.se"
+  },
+  {
+   "level": "PASS",
+   "area": "Site CMS (C2, D2)",
+   "name": "riga address (the Site CMS reads /cms/builtin there)",
+   "found": "https://riga.iniac.se"
+  },
+  {
+   "level": "PASS",
+   "area": "Season closure (B1)",
+   "name": "esk registers on sweden/eskilstuna: registrations_open (pre-apply check for B1)",
+   "found": "true"
+  },
+  {
+   "level": "PASS",
+   "area": "Season closure (B1)",
+   "name": "ibk registers on sweden/vasteras: registrations_open (pre-apply check for B1)",
+   "found": "true"
+  },
+  {
+   "level": "PASS",
+   "area": "Season closure (B1)",
+   "name": "riga registers on latvia/riga: registrations_open (pre-apply check for B1)",
+   "found": "true"
+  },
+  {
+   "level": "PASS",
+   "area": "Season closure (B1)",
+   "name": "vfi registers on sweden/vasteras: registrations_open (pre-apply check for B1)",
+   "found": "true"
+  },
+  {
+   "level": "PASS",
+   "area": "Season closure (B1)",
+   "name": "vxo registers on sweden/vaxjo: registrations_open (pre-apply check for B1)",
+   "found": "true"
+  },
+  {
+   "level": "INFO",
+   "area": "Other sites",
+   "name": "ibk",
+   "found": "Indisk Barnklubb (IBK) Västerås, https://indiskbarnklubb.se"
+  },
+  {
+   "level": "INFO",
+   "area": "Other sites",
+   "name": "esk",
+   "found": "Eskilstuna Future Innovators, https://esk.iniac.se"
+  },
+  {
+   "level": "INFO",
+   "area": "Other sites",
+   "name": "vxo",
+   "found": "YNG RoboHack Växjö, https://vxo.iniac.se"
+  },
+  {
+   "level": "INFO",
+   "area": "Registration settings",
+   "name": "sweden/vasteras",
+   "found": "active true, registrations_open true, programmes null"
+  },
+  {
+   "level": "INFO",
+   "area": "Registration settings",
+   "name": "latvia/riga",
+   "found": "active true, registrations_open true, programmes null"
+  },
+  {
+   "level": "INFO",
+   "area": "Season closure (B1)",
+   "name": "Migration",
+   "found": "not applied (expected until #107 is approved; the sites treat this as open)"
+  },
+  {
+   "level": "PASS",
+   "area": "Site CMS (C2, D2)",
+   "name": "vfi saved content exported",
+   "found": "version 45, 15 sections, saved 2026-11-29T09:50:28.040658+00:00"
+  },
+  {
+   "level": "INFO",
+   "area": "Site CMS (C2, D2)",
+   "name": "vfi saved since the update was prepared",
+   "found": "version 45 (prepared from 13): rerun apply.ts and review before anyone saves"
+  },
+  {
+   "level": "INFO",
+   "area": "Site CMS (C2, D2)",
+   "name": "vfi D2 update",
+   "found": "not applied yet"
+  },
+  {
+   "level": "PASS",
+   "area": "Site CMS (C2, D2)",
+   "name": "riga saved content exported",
+   "found": "version 10, 15 sections, saved 2026-11-11T11:48:37.640261+00:00"
+  },
+  {
+   "level": "INFO",
+   "area": "Site CMS (C2, D2)",
+   "name": "riga saved since the update was prepared",
+   "found": "version 10 (prepared from 6): rerun apply.ts and review before anyone saves"
+  },
+  {
+   "level": "INFO",
+   "area": "Site CMS (C2, D2)",
+   "name": "riga D2 update",
+   "found": "not applied yet"
+  },
+  {
+   "level": "INFO",
+   "area": "Other sites",
+   "name": "ibk saved content (compare after the release: must be unchanged)",
+   "found": "version 36, saved 2026-11-29T09:50:28.040658+00:00"
+  },
+  {
+   "level": "INFO",
+   "area": "Other sites",
+   "name": "esk saved content (compare after the release: must be unchanged)",
+   "found": "version 10, saved 2026-11-01T07:25:30.121817+00:00"
+  },
+  {
+   "level": "INFO",
+   "area": "Other sites",
+   "name": "vxo saved content (compare after the release: must be unchanged)",
+   "found": "version 3, saved 2026-11-01T07:25:30.121817+00:00"
+  },
+  {
+   "level": "PASS",
+   "area": "Privacy",
+   "name": "Public ideas: fields",
+   "found": "1 ideas; id, public_id, track, title, problem, solution, image_url, school_name, country_slug, city_slug, votes_count, published_at"
+  },
+  {
+   "level": "PASS",
+   "area": "Results (D1)",
+   "name": "vasteras published results",
+   "found": "none published (the winners link stays hidden)"
+  },
+  {
+   "level": "PASS",
+   "area": "Results (D1)",
+   "name": "riga published results",
+   "found": "none published (the winners link stays hidden)"
+  },
+  {
+   "level": "INFO",
+   "area": "Site CMS (C1)",
+   "name": "https://vfi.iniac.se/cms/builtin/vfi.json",
+   "found": "not published yet (HTTP 200, HTML): expected until #38 is merged and deployed"
+  },
+  {
+   "level": "INFO",
+   "area": "Site CMS (C1)",
+   "name": "https://riga.iniac.se/cms/builtin/riga.json",
+   "found": "not published yet (HTTP 200, HTML): expected until #38 is merged and deployed"
+  }
+ ]
+}

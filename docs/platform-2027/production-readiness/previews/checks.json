@@ -1,0 +1,428 @@
+{
+  "shots": [
+    {
+      "file": "vfi-home-current-desktop.jpg",
+      "state": "current",
+      "page": "vfi-home",
+      "viewport": 1280,
+      "sections": [
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 8596
+    },
+    {
+      "file": "riga-home-current-desktop.jpg",
+      "state": "current",
+      "page": "riga-home",
+      "viewport": 1280,
+      "sections": [
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "jury",
+        "speakers",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 9482
+    },
+    {
+      "file": "vfi-home-release-desktop.jpg",
+      "state": "release",
+      "page": "vfi-home",
+      "viewport": 1280,
+      "sections": [
+        "season-2026",
+        "riga-2027",
+        "opportunities",
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 10722
+    },
+    {
+      "file": "riga-home-release-desktop.jpg",
+      "state": "release",
+      "page": "riga-home",
+      "viewport": 1280,
+      "sections": [
+        "riga-2027",
+        "choose-experience",
+        "season-2026",
+        "opportunities",
+        "teams-final-day",
+        "vote-ideas",
+        "jury",
+        "speakers",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 11584
+    },
+    {
+      "file": "vfi-home-final-desktop.jpg",
+      "state": "final",
+      "page": "vfi-home",
+      "viewport": 1280,
+      "sections": [
+        "season-2026",
+        "riga-2027",
+        "opportunities",
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 11018
+    },
+    {
+      "file": "vfi-home-final-mobile.jpg",
+      "state": "final",
+      "page": "vfi-home",
+      "viewport": 390,
+      "sections": [
+        "season-2026",
+        "riga-2027",
+        "opportunities",
+        "choose-experience",
+        "teams-final-day",
+        "vote-ideas",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 20959
+    },
+    {
+      "file": "riga-home-final-desktop.jpg",
+      "state": "final",
+      "page": "riga-home",
+      "viewport": 1280,
+      "sections": [
+        "riga-2027",
+        "choose-experience",
+        "season-2026",
+        "opportunities",
+        "teams-final-day",
+        "vote-ideas",
+        "jury",
+        "speakers",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 11958
+    },
+    {
+      "file": "riga-home-final-mobile.jpg",
+      "state": "final",
+      "page": "riga-home",
+      "viewport": 390,
+      "sections": [
+        "riga-2027",
+        "choose-experience",
+        "season-2026",
+        "opportunities",
+        "teams-final-day",
+        "vote-ideas",
+        "jury",
+        "speakers",
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 21448
+    },
+    {
+      "file": "vfi-events-final-desktop.jpg",
+      "state": "final",
+      "page": "vfi-events",
+      "viewport": 1280,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 3168
+    },
+    {
+      "file": "vfi-events-final-mobile.jpg",
+      "state": "final",
+      "page": "vfi-events",
+      "viewport": 390,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 6700
+    },
+    {
+      "file": "riga-events-final-desktop.jpg",
+      "state": "final",
+      "page": "riga-events",
+      "viewport": 1280,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 2373
+    },
+    {
+      "file": "riga-events-final-mobile.jpg",
+      "state": "final",
+      "page": "riga-events",
+      "viewport": 390,
+      "sections": [
+        "contact-us"
+      ],
+      "overflow": 0,
+      "height": 5031
+    }
+  ],
+  "checks": [
+    {
+      "area": "Riga content",
+      "what": "release before the Site CMS update (en): what the saved content still shows",
+      "ok": null,
+      "detail": "Blix; \"12–13 February\" 7×"
+    },
+    {
+      "area": "Riga content",
+      "what": "release before the Site CMS update (lv): what the saved content still shows",
+      "ok": null,
+      "detail": "Blix; \"12–13 February\" 7×"
+    },
+    {
+      "area": "Riga content",
+      "what": "final (en): no Swedish venues, partners, dates, prices or curriculum outside \"Our Swedish journey\"",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "area": "Riga content",
+      "what": "final (en): the earlier \"12–13 February\" hackathon date is gone",
+      "ok": true,
+      "detail": "0 mentions"
+    },
+    {
+      "area": "Riga content",
+      "what": "final (en): 6 February 2027 at the International School of Riga",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Riga content",
+      "what": "final (en): the University Grand Finale is under discussion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Riga content",
+      "what": "final (en): the Swedish journey is labelled as Sweden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Riga content",
+      "what": "final (lv): no Swedish venues, partners, dates, prices or curriculum outside \"Our Swedish journey\"",
+      "ok": true,
+      "detail": "none"
+    },
+    {
+      "area": "Riga content",
+      "what": "final (lv): the earlier \"12–13 February\" hackathon date is gone",
+      "ok": true,
+      "detail": "0 mentions"
+    },
+    {
+      "area": "Riga content",
+      "what": "final (lv): 6 February 2027 at the International School of Riga",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Riga content",
+      "what": "final (lv): the University Grand Finale is under discussion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Riga content",
+      "what": "final (lv): the Swedish journey is labelled as Sweden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Sections",
+      "what": "vfi: season-2026, riga-2027, opportunities present, in this order",
+      "ok": true,
+      "detail": "season-2026,riga-2027,opportunities,choose-experience,teams-final-day,vote-ideas,contact-us"
+    },
+    {
+      "area": "Sections",
+      "what": "Riga: riga-2027, season-2026, opportunities present, in this order",
+      "ok": true,
+      "detail": "riga-2027,choose-experience,season-2026,opportunities,teams-final-day,vote-ideas,jury,speakers,contact-us"
+    },
+    {
+      "area": "Shared content",
+      "what": "vfi: shows the two approved placeholders from vfi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Shared content",
+      "what": "vfi: the item without approval appears nowhere",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Shared content",
+      "what": "vfi: no \"See the winners\" link before results are published",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Shared content",
+      "what": "Riga: shows the two approved placeholders from vfi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Shared content",
+      "what": "Riga: the item without approval appears nowhere",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Shared content",
+      "what": "Riga: no \"See the winners\" link before results are published",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Enquiry routes",
+      "what": "vfi #opportunities: every button opens /register?tab=…",
+      "ok": true,
+      "detail": "SchoolsBook a robotics workshop or demo, then bring your teams to RoboKidovation. → /register?tab=workshop | UniversitiesHost a final, bring student mentors or a research challenge. → /register?tab=partner | SponsorsSupport robotics kits for schools, prizes or an event day. → /register?tab=partner | Industry and mentorsBring a real challenge for the InnoHack teams, or mentor them. → /register?tab=mentor"
+    },
+    {
+      "area": "Enquiry routes",
+      "what": "vfi #riga-2027: every button opens /riga…",
+      "ok": true,
+      "detail": "Register your school → /riga/register?tab=competition | Talk to us as a university → /riga/register?tab=partner | Book a workshop or demo → /riga/register?tab=workshop | Register your school → /riga/register?tab=competition | Book a school workshop → /riga/register?tab=workshop | Partner, sponsor or mentor → /riga/register?tab=partner | Visit Riga Future Innovators → /riga"
+    },
+    {
+      "area": "Enquiry routes",
+      "what": "Riga #opportunities: every button opens /riga/register?tab=…",
+      "ok": true,
+      "detail": "Register your school → /riga/register?tab=competition | Talk to us as a university → /riga/register?tab=partner | Book a workshop or demo → /riga/register?tab=workshop | Register your school → /riga/register?tab=competition | Book a school workshop → /riga/register?tab=workshop | Partner, sponsor or mentor → /riga/register?tab=partner | SchoolsBook a robotics workshop or demo, then bring your teams to RoboKidovation. → /riga/register?tab=workshop | UniversitiesA University Grand Finale is under discussion. Host it, or bring student mentors. → /riga/register?tab=partner | SponsorsSupport robotics kits for schools, prizes or an event day. → /riga/register?tab=partner | Industry and mentorsBring a real challenge for the InnoHack teams, or mentor them. → /riga/register?tab=mentor"
+    },
+    {
+      "area": "Enquiry routes",
+      "what": "vfi: the mentor form offers only current events",
+      "ok": true,
+      "detail": "Any VFI event"
+    },
+    {
+      "area": "Enquiry routes",
+      "what": "Riga: the mentor form offers only current events",
+      "ok": true,
+      "detail": "Riga Future Innovators events"
+    },
+    {
+      "area": "Languages",
+      "what": "vfi offers English and Swedish only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Languages",
+      "what": "Riga offers English and Latvian only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Languages",
+      "what": "Riga in Latvian: no Swedish words",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "area": "Layout",
+      "what": "vfi-home-final-desktop.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Layout",
+      "what": "vfi-home-final-mobile.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Layout",
+      "what": "riga-home-final-desktop.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Layout",
+      "what": "riga-home-final-mobile.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Layout",
+      "what": "vfi-events-final-desktop.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Layout",
+      "what": "vfi-events-final-mobile.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Layout",
+      "what": "riga-events-final-desktop.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Layout",
+      "what": "riga-events-final-mobile.jpg: no sideways scrolling",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "area": "Layout",
+      "what": "vfi (en): desktop header fits from 1280 to 1920 px, nothing cut off",
+      "ok": true,
+      "detail": "fits"
+    },
+    {
+      "area": "Layout",
+      "what": "vfi (sv): desktop header fits from 1280 to 1920 px, nothing cut off",
+      "ok": true,
+      "detail": "fits"
+    },
+    {
+      "area": "Layout",
+      "what": "Riga (en): desktop header fits from 1280 to 1920 px, nothing cut off",
+      "ok": true,
+      "detail": "fits"
+    },
+    {
+      "area": "Layout",
+      "what": "Riga (lv): desktop header fits from 1280 to 1920 px, nothing cut off",
+      "ok": true,
+      "detail": "fits"
+    }
+  ]
+}

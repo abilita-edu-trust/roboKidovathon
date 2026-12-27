@@ -1,0 +1,430 @@
+[
+ {
+  "list": "vfi opportunities",
+  "href": "/register?tab=workshop",
+  "form": "booking",
+  "call": [
+   "submit_fut_inno_registration",
+   {
+    "payload": {
+     "language": "en",
+     "registration_type": "school",
+     "country_slug": "sweden",
+     "city_slug": "vasteras",
+     "country_name": "Sweden",
+     "city_name": "Västerås",
+     "school_name": "Test School",
+     "team_name": null,
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "category_id": "vasteras-school-workshop",
+     "student_count": "25",
+     "preferred_date": "Custom Date: undefined",
+     "custom_time": "10:00",
+     "time_range": "10:00 – 12:30",
+     "workshop_slot": "custom",
+     "grade_group": "Årskurs 3–6 (RoboKido Junior · Ages 9–12)",
+     "consent_agreed": true,
+     "form_type": "workshop",
+     "intake_details": {
+      "site": "vfi"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "list": "vfi opportunities",
+  "href": "/register?tab=partner",
+  "form": "partner",
+  "call": [
+   "submit_fut_inno_partner",
+   {
+    "payload": {
+     "language": "en",
+     "country_slug": "sweden",
+     "city_slug": "vasteras",
+     "organisation": "Test School",
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "website": "",
+     "ways_to_help": [
+      "Sponsorship"
+     ],
+     "message": "Hello",
+     "consent_agreed": true
+    }
+   }
+  ]
+ },
+ {
+  "list": "vfi opportunities",
+  "href": "/register?tab=partner",
+  "form": "partner",
+  "call": [
+   "submit_fut_inno_partner",
+   {
+    "payload": {
+     "language": "en",
+     "country_slug": "sweden",
+     "city_slug": "vasteras",
+     "organisation": "Test School",
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "website": "",
+     "ways_to_help": [
+      "Sponsorship"
+     ],
+     "message": "Hello",
+     "consent_agreed": true
+    }
+   }
+  ]
+ },
+ {
+  "list": "vfi opportunities",
+  "href": "/register?tab=mentor",
+  "form": "mentor",
+  "call": [
+   "submit_vfi_volunteer",
+   {
+    "payload": {
+     "language": "en",
+     "full_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "age_group": "18-plus",
+     "guardian_name": "",
+     "guardian_phone": "",
+     "country_slug": "sweden",
+     "city_slug": "vasteras",
+     "country_name": "Sweden",
+     "city_name": "Västerås",
+     "events": [
+      "school-workshops-demos"
+     ],
+     "roles": [
+      "mentor"
+     ],
+     "availability": "full-day",
+     "languages": "",
+     "experience": "",
+     "tshirt_size": "M",
+     "consent_agreed": true,
+     "gdpr_agreed": true
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga opportunities",
+  "href": "/riga/register?tab=workshop",
+  "form": "booking",
+  "call": [
+   "submit_fut_inno_registration",
+   {
+    "payload": {
+     "language": "en",
+     "registration_type": "school",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "country_name": "Latvia",
+     "city_name": "Riga",
+     "school_name": "Test School",
+     "team_name": null,
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "category_id": "riga-school-workshop",
+     "student_count": "25",
+     "preferred_date": "Custom Date: undefined",
+     "custom_time": "10:00",
+     "time_range": "10:00 – 12:30",
+     "workshop_slot": "custom",
+     "grade_group": "Årskurs 3–6 (RoboKido Junior · Ages 9–12)",
+     "consent_agreed": true,
+     "form_type": "workshop",
+     "intake_details": null
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga opportunities",
+  "href": "/riga/register?tab=partner",
+  "form": "partner",
+  "call": [
+   "submit_fut_inno_partner",
+   {
+    "payload": {
+     "language": "en",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "organisation": "Test School",
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "website": "",
+     "ways_to_help": [
+      "Sponsorship"
+     ],
+     "message": "Hello",
+     "consent_agreed": true
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga opportunities",
+  "href": "/riga/register?tab=partner",
+  "form": "partner",
+  "call": [
+   "submit_fut_inno_partner",
+   {
+    "payload": {
+     "language": "en",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "organisation": "Test School",
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "website": "",
+     "ways_to_help": [
+      "Sponsorship"
+     ],
+     "message": "Hello",
+     "consent_agreed": true
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga opportunities",
+  "href": "/riga/register?tab=mentor",
+  "form": "mentor",
+  "call": [
+   "submit_vfi_volunteer",
+   {
+    "payload": {
+     "language": "en",
+     "full_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "age_group": "18-plus",
+     "guardian_name": "",
+     "guardian_phone": "",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "country_name": "Latvia",
+     "city_name": "Riga",
+     "events": [
+      "riga-future-innovators"
+     ],
+     "roles": [
+      "mentor"
+     ],
+     "availability": "full-day",
+     "languages": "",
+     "experience": "",
+     "tshirt_size": "M",
+     "consent_agreed": true,
+     "gdpr_agreed": true
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga 2027 buttons and events",
+  "href": "/riga/register?tab=competition",
+  "form": "competition",
+  "call": [
+   "submit_fut_inno_registration",
+   {
+    "payload": {
+     "language": "en",
+     "registration_type": "school",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "country_name": "Latvia",
+     "city_name": "Riga",
+     "school_name": "Test School",
+     "team_name": null,
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "category_id": "riga-robokidovation-competition",
+     "student_count": "1",
+     "preferred_date": "",
+     "workshop_slot": "",
+     "grade_group": "Årskurs 3–6 (RoboKido Junior · Ages 9–12)",
+     "consent_agreed": true,
+     "form_type": "competition",
+     "intake_details": {
+      "applicant_kind": "school",
+      "team_count": "1",
+      "team_members": [
+       "A (5)"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga 2027 buttons and events",
+  "href": "/riga/register?tab=workshop",
+  "form": "booking",
+  "call": [
+   "submit_fut_inno_registration",
+   {
+    "payload": {
+     "language": "en",
+     "registration_type": "school",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "country_name": "Latvia",
+     "city_name": "Riga",
+     "school_name": "Test School",
+     "team_name": null,
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "category_id": "riga-school-workshop",
+     "student_count": "25",
+     "preferred_date": "Custom Date: undefined",
+     "custom_time": "10:00",
+     "time_range": "10:00 – 12:30",
+     "workshop_slot": "custom",
+     "grade_group": "Årskurs 3–6 (RoboKido Junior · Ages 9–12)",
+     "consent_agreed": true,
+     "form_type": "workshop",
+     "intake_details": null
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga 2027 buttons and events",
+  "href": "/riga/register?tab=partner",
+  "form": "partner",
+  "call": [
+   "submit_fut_inno_partner",
+   {
+    "payload": {
+     "language": "en",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "organisation": "Test School",
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "website": "",
+     "ways_to_help": [
+      "Sponsorship"
+     ],
+     "message": "Hello",
+     "consent_agreed": true
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga 2027 buttons and events",
+  "href": "/riga/register?tab=competition",
+  "form": "competition",
+  "call": [
+   "submit_fut_inno_registration",
+   {
+    "payload": {
+     "language": "en",
+     "registration_type": "school",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "country_name": "Latvia",
+     "city_name": "Riga",
+     "school_name": "Test School",
+     "team_name": null,
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "category_id": "riga-robokidovation-competition",
+     "student_count": "1",
+     "preferred_date": "",
+     "workshop_slot": "",
+     "grade_group": "Årskurs 3–6 (RoboKido Junior · Ages 9–12)",
+     "consent_agreed": true,
+     "form_type": "competition",
+     "intake_details": {
+      "applicant_kind": "school",
+      "team_count": "1",
+      "team_members": [
+       "A (5)"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga 2027 buttons and events",
+  "href": "/riga/register?tab=partner",
+  "form": "partner",
+  "call": [
+   "submit_fut_inno_partner",
+   {
+    "payload": {
+     "language": "en",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "organisation": "Test School",
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "website": "",
+     "ways_to_help": [
+      "Sponsorship"
+     ],
+     "message": "Hello",
+     "consent_agreed": true
+    }
+   }
+  ]
+ },
+ {
+  "list": "Riga 2027 buttons and events",
+  "href": "/riga/register?tab=workshop",
+  "form": "booking",
+  "call": [
+   "submit_fut_inno_registration",
+   {
+    "payload": {
+     "language": "en",
+     "registration_type": "school",
+     "country_slug": "latvia",
+     "city_slug": "riga",
+     "country_name": "Latvia",
+     "city_name": "Riga",
+     "school_name": "Test School",
+     "team_name": null,
+     "contact_name": "Test Person",
+     "email": "t@example.org",
+     "phone": "+371 2000 0000",
+     "category_id": "riga-school-workshop",
+     "student_count": "25",
+     "preferred_date": "Custom Date: undefined",
+     "custom_time": "10:00",
+     "time_range": "10:00 – 12:30",
+     "workshop_slot": "custom",
+     "grade_group": "Årskurs 3–6 (RoboKido Junior · Ages 9–12)",
+     "consent_agreed": true,
+     "form_type": "workshop",
+     "intake_details": null
+    }
+   }
+  ]
+ }
+]
