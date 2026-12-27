@@ -15,8 +15,11 @@ import {
 type Step = 'choose' | 'details' | 'check';
 const STEPS: Step[] = ['choose', 'details', 'check'];
 const PRIVACY_HREF = '/ibk/winter-splash/privacy';
-/** The evening starts at 17:00 on 12 December; registration is shown as closed from then (text only, nothing closes). */
+/** The evening starts at 17:00 on 12 December. From then the page shows the event as taken place instead of the form,
+ *  even if the database switch is still on; the database refuses it once the season is closed (city form
+ *  'winter-splash' and the Winter Splash switch, SkillSkolan supabase/manual/fut_inno_close_2026_season.sql). */
 const EVENT_START = new Date('2026-12-12T17:00:00+01:00');
+export const wsEventOver = (now: number = Date.now()) => now >= EVENT_START.getTime();
 /** /ibk/winter-splash?test shows the form while registration is closed, for the organisers' one controlled test. The
  *  database accepts only its test address (vfi@iniac.se) until registration opens; anyone else is told it's closed. */
 const testLink = () => {
@@ -82,8 +85,9 @@ export const WinterSplashPage: React.FC<{ onNavigateHome: () => void }> = ({ onN
   const general = choice === 'general';
   const today = pub && pub !== 'error' ? { price: pub.price_now, band: pub.band_now } : wsPriceAt(new Date());
   const attendees = wsAttendees(values);
-  const publicOpen = pub !== null && pub !== 'error' && pub.registration_open;
-  const testMode = pub !== null && pub !== 'error' && !pub.registration_open && testLink();
+  const over = wsEventOver();
+  const publicOpen = !over && pub !== null && pub !== 'error' && pub.registration_open;
+  const testMode = !over && pub !== null && pub !== 'error' && !pub.registration_open && testLink();
   const open = publicOpen || testMode;
   const scrollUp = () => panel.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   const go = (s: Step) => { setStep(s); setError(''); scrollUp(); };
@@ -322,12 +326,31 @@ export const WinterSplashPage: React.FC<{ onNavigateHome: () => void }> = ({ onN
     </div>
   );
 
+  // After the evening: what happened and where to go next; no form, no "check back soon".
+  const overBody = (
+    <div className="py-4 space-y-3">
+      <h2 className="font-headline font-black text-2xl uppercase tracking-tight text-[#0A1930]">
+        {L('Winter Splash 2026 has taken place', 'Winter Splash 2026 har ägt rum')}
+      </h2>
+      <p className="text-sm text-slate-700">
+        {L('The evening was on 12 December 2026 at Växhuset in Västerås. Registration is closed. Thank you to everyone who came and took part.',
+          'Kvällen var den 12 december 2026 på Växhuset i Västerås. Anmälan är stängd. Tack till alla som kom och var med.')}
+      </p>
+      <div className="flex flex-wrap gap-3 pt-2">
+        <a href="/ibk/about" className={mainBtn}>
+          {L('Explore IBK’s activities', 'Upptäck IBK:s aktiviteter')} <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+        </a>
+        <button type="button" onClick={onNavigateHome} className={outlineBtn}>{L('Back to home', 'Tillbaka till startsidan')}</button>
+      </div>
+    </div>
+  );
+
   const closedBody = (
     <div className="py-4 space-y-3">
       <h2 className="font-headline font-black text-2xl uppercase tracking-tight text-[#0A1930]">
         {pub === 'error'
           ? L('Registration can’t be loaded right now', 'Anmälan kan inte visas just nu')
-          : Date.now() >= EVENT_START.getTime() ? L('Registration has closed', 'Anmälan är stängd') : L('Registration opens soon', 'Anmälan öppnar snart')}
+          : L('Registration opens soon', 'Anmälan öppnar snart')}
       </h2>
       <p className="text-sm text-slate-700">
         {pub === 'error'
@@ -348,8 +371,10 @@ export const WinterSplashPage: React.FC<{ onNavigateHome: () => void }> = ({ onN
           <div className="text-center space-y-2">
             <h1 className="font-headline font-black uppercase tracking-tight leading-tight" style={{ fontSize: 'clamp(1.9rem, 4.5vw, 3rem)' }}>Winter Splash 2026</h1>
             <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
-              {L('Register for the evening at Växhuset in Västerås. Choose how you are coming, fill in a short form, and you are done.',
-                'Anmäl dig till kvällen på Växhuset i Västerås. Välj hur du kommer, fyll i ett kort formulär, så är det klart.')}
+              {over
+                ? L('IBK’s winter evening at Växhuset in Västerås, 12 December 2026.', 'IBK:s vinterkväll på Växhuset i Västerås, 12 december 2026.')
+                : L('Register for the evening at Växhuset in Västerås. Choose how you are coming, fill in a short form, and you are done.',
+                    'Anmäl dig till kvällen på Växhuset i Västerås. Välj hur du kommer, fyll i ett kort formulär, så är det klart.')}
             </p>
           </div>
 
@@ -358,12 +383,12 @@ export const WinterSplashPage: React.FC<{ onNavigateHome: () => void }> = ({ onN
             <div className="flex items-center gap-4 p-4 sm:px-6 bg-slate-50 border-b border-slate-200">
               <img src={WS_BADGE} alt="" className="w-16 h-16 sm:w-20 sm:h-20 shrink-0 object-cover" style={{ clipPath: 'circle(49.1% at 49.9% 49.2%)' }} />
               <div className="min-w-0">
-                <span className="block text-xs font-mono-code font-bold uppercase tracking-wider text-slate-500">{L('You’re registering for', 'Du anmäler dig till')}</span>
+                <span className="block text-xs font-mono-code font-bold uppercase tracking-wider text-slate-500">{over ? L('Event', 'Evenemang') : L('You’re registering for', 'Du anmäler dig till')}</span>
                 <span className="block font-headline font-black text-lg sm:text-xl uppercase tracking-tight leading-tight text-[#006AA7]">Winter Splash 2026</span>
                 <span className="mt-1 flex flex-col sm:flex-row sm:flex-wrap gap-x-4 gap-y-0.5 text-[13px] font-mono-code font-semibold text-slate-600">
                   <span>{L(WS_EVENT.when.en, WS_EVENT.when.sv)}</span>
                   <span>{L(WS_EVENT.venue.en, WS_EVENT.venue.sv)}</span>
-                  <span>{L(WS_EVENT.closes.en, WS_EVENT.closes.sv)}</span>
+                  {!over && <span>{L(WS_EVENT.closes.en, WS_EVENT.closes.sv)}</span>}
                 </span>
               </div>
             </div>
@@ -373,7 +398,9 @@ export const WinterSplashPage: React.FC<{ onNavigateHome: () => void }> = ({ onN
                 {L('Test mode: registration is closed to the public. Only the organisers’ test address can be sent.', 'Testläge: anmälan är stängd för allmänheten. Bara arrangörernas testadress kan skickas.')}
               </p>
             )}
-            {pub === null ? (
+            {over && !receipt ? (
+              <div className="p-5 sm:p-8">{overBody}</div>
+            ) : pub === null ? (
               <div className="p-8 text-sm text-slate-500">{L('Loading…', 'Laddar…')}</div>
             ) : !open && !receipt ? (
               <div className="p-5 sm:p-8">{closedBody}</div>

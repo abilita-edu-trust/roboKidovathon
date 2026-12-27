@@ -125,7 +125,13 @@ export interface PublicIdea {
   city_slug: string;
   votes_count: number;
   published_at: string;
+  /** False once the idea's city has closed its public vote (the idea stays, with its final votes). Missing until
+   *  SkillSkolan migration 20261221100000 is applied: open, as before. */
+  voting_open?: boolean;
 }
+
+/** Whether visitors can still vote for the idea; the database refuses a vote either way once its city's vote closes. */
+export const canVote = (idea: Pick<PublicIdea, 'voting_open'>): boolean => idea.voting_open !== false;
 
 /** Published ideas for the public vote (most votes first), optionally for one city's site. vfi and IBK read the same list. */
 export async function fetchApprovedIdeas(filter?: IdeasCityFilter): Promise<PublicIdea[]> {

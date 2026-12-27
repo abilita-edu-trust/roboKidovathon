@@ -306,6 +306,8 @@ export function App() {
           <>
             <EventsPage
               onOpenRegister={() => handleNavigate('register')}
+              onBookWorkshop={() => handleNavigate('register', 'workshop')}
+              onNavigateVoting={() => handleNavigate('ideas')}
               onNavigateHome={() => handleNavigate('future-innovators')}
             />
             <section className="w-full bg-white px-4 sm:px-6 lg:px-10 pb-16">

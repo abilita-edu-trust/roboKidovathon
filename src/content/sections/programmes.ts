@@ -206,7 +206,7 @@ const baseExperience = (c: SiteConfig): ExperienceData => ({
         'From school workshops and internal competitions, up to **4 teams** from each participating school or association qualify for the Västerås RoboKidovation Final on **5 December 2026**.'
       ),
       cta: { label: bi('EXPLORE TRACK'), href: targetToHref('challenges') },
-      register: registerLink('robo'),
+      register: registerLink('robo', c.nav.registerRoute),
     },
     {
       theme: 'hack',
@@ -230,7 +230,7 @@ const baseExperience = (c: SiteConfig): ExperienceData => ({
         'Students work on real-world challenges around science, technology, sustainability and innovation. The final presentations take place on **11–12 December 2026**.'
       ),
       cta: { label: bi('EXPLORE TRACK'), href: targetToHref('workflow') },
-      register: registerLink('hack'),
+      register: registerLink('hack', c.nav.registerRoute),
     },
   ],
   venues: [

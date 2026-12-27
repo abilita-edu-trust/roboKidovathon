@@ -54,6 +54,11 @@ export interface VoteData {
   title: Bi;
   /** "{finals}" is where winning ideas go, e.g. "the Västerås Finals". */
   intro: Bi;
+  /** Title and intro once the city's public vote has closed (fut_inno_cities.idea_voting_open). */
+  closedTitle: Bi;
+  closedIntro: Bi;
+  /** In place of the vote button once the vote has closed. */
+  votingClosed: Bi;
   submitButton: Bi;
   allIdeasButton: Bi;
   categoryLabel: Bi;
@@ -92,6 +97,12 @@ export const voteDefaults = (): VoteData => ({
   eyebrow: bi('COMMUNITY VOTING ARENA // {city}'),
   title: bi('Vote for an Idea of Young Minds'),
   intro: bi('Explore innovations submitted by students across schools and vote to propel the best ideas to {finals}!'),
+  closedTitle: bi('Ideas of Young Minds', 'Unga idéer'),
+  closedIntro: bi(
+    'Public voting has closed. These are the published ideas with their final votes.',
+    'Den öppna omröstningen har stängt. Här är de publicerade idéerna med sina slutliga röster.',
+  ),
+  votingClosed: bi('Voting closed', 'Omröstningen är stängd'),
   submitButton: bi('+ Submit Idea'),
   allIdeasButton: bi('All Ideas Arena'),
   categoryLabel: bi('Category:'),
