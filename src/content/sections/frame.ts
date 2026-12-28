@@ -8,6 +8,7 @@ import { bi, pick, type Bi, type CmsLink } from '../core';
 import { wsPriceAt } from '../../lib/winterSplash';
 import type { SectionDoc } from '../document';
 import { toPartnerLogos, type PartnersData } from './simple';
+import { heroCardsDefaults, type HeroCards } from './platform';
 
 /** A route target (`route` or `route#section`, optionally on a register form) as a site path. */
 export const targetToHref = (target: string, tab?: string | null): string => {
@@ -64,6 +65,8 @@ export interface HeroData {
   video: string;
   /** A round promotional badge in the hero's top-right corner (e.g. a festival logo); hidden by default. */
   promo: HeroPromo;
+  /** vfi and Riga: two equal cards, the last completed season and what comes next, listing the events. */
+  cards?: HeroCards;
 }
 
 /** The hero's promotional badge: a round logo, shown only when switched on and given an image. */
@@ -164,6 +167,7 @@ export const heroDefaults = (c: SiteConfig): HeroData => ({
   video: '',
   // IBK: the caption under its Winter Fest badge (the badge itself is switched on in the Site CMS).
   promo: { visible: false, image: '', alt: bi(''), href: '', ...(c.nav.homeRoute === 'ibk' ? winterSplashCaption() : {}) },
+  ...(heroCardsDefaults(c) ? { cards: heroCardsDefaults(c) } : {}),
 });
 
 export const volunteerDefaults = (c: SiteConfig): VolunteerData => ({

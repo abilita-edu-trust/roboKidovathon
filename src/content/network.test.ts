@@ -101,24 +101,24 @@ describe('the vfi and Riga network: links between the sites', () => {
 });
 
 describe('the vfi and Riga network: home pages', () => {
-  it('puts the 2026 season, Riga 2027 and the opportunities on vfi, and keeps every earlier section', () => {
+  it('puts the region choice, what comes next, the programmes and the completed events first on vfi, and keeps every earlier section', () => {
     const types = sections('vfi').map((s) => s.id);
-    expect(types.slice(0, 5)).toEqual(['header', 'hero', 'season-2026', 'riga-2027', 'opportunities']);
-    for (const kept of ['partners', 'meet-us', 'journey', 'experience', 'teams', 'fees', 'jury', 'speakers', 'volunteer', 'read-more', 'footer']) {
+    expect(types.slice(0, 7)).toEqual(['header', 'hero', 'regions', 'events', 'journey', 'season-2026', 'opportunities']);
+    for (const kept of ['partners', 'meet-us', 'riga-2027', 'experience', 'teams', 'fees', 'vote', 'jury', 'speakers', 'volunteer', 'read-more', 'footer']) {
       expect(types, kept).toContain(kept);
     }
   });
 
-  it('puts Riga 2027 first on Riga, then the same programme sections, the Swedish journey and the opportunities', () => {
+  it('puts the region choice and Riga’s upcoming events first on Riga, then the programmes, the Swedish journey and the opportunities', () => {
     const types = sections('riga').map((s) => s.type);
-    expect(types.slice(0, 3)).toEqual(['header', 'hero', 'riga-2027']);
-    for (const t of ['journey', 'experience', 'season-2026', 'opportunities', 'teams', 'vote']) expect(types, t).toContain(t);
-    expect(types.indexOf('experience')).toBeLessThan(types.indexOf('season-2026'));
+    expect(types.slice(0, 4)).toEqual(['header', 'hero', 'regions', 'events']);
+    for (const t of ['journey', 'experience', 'riga-2027', 'season-2026', 'opportunities', 'teams', 'vote']) expect(types, t).toContain(t);
+    expect(types.indexOf('journey')).toBeLessThan(types.indexOf('season-2026'));
   });
 
   it('puts the new sections in the same place on a live site whose saved Site CMS document predates them', () => {
-    const NEW = ['season-2026', 'riga-2027', 'opportunities'];
-    for (const [site, after] of [['vfi', ['hero', 'season-2026', 'riga-2027', 'opportunities', 'partners']], ['riga', ['hero', 'riga-2027', 'partners']]] as const) {
+    const NEW = ['regions', 'events'];
+    for (const [site, after] of [['vfi', ['hero', 'regions', 'events', 'journey']], ['riga', ['hero', 'regions', 'events', 'partners']]] as const) {
       const env = envFor(site);
       const defaults = sections(site);
       // A saved document from before this change: the same sections without the new ones, edited text kept.
@@ -148,7 +148,8 @@ describe('the vfi and Riga network: home pages', () => {
     // Nor the Swedish curriculum (Lgr22).
     const leak = /MISV|Västerås|Mälardalen|\bMDU\b|Eskilstuna|Växhuset|(October|November|December) 2026|\bSEK\b|\bABF\b|lgr ?22/i;
     // The Swedish journey and the menu, hero and footer links to it are about Sweden on purpose.
-    const own = sections('riga').filter((s) => !['season-2026', 'header', 'hero', 'footer'].includes(s.type));
+    // The region choice names the Swedish cities on purpose too (its Sweden card links to vfi.iniac.se).
+    const own = sections('riga').filter((s) => !['season-2026', 'regions', 'header', 'hero', 'footer'].includes(s.type));
     for (const s of own)
       for (const [path, b] of texts(s.data)) {
         expect(b.en, `${s.type}${path}`).not.toMatch(leak);

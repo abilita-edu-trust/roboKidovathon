@@ -49,6 +49,17 @@ export interface SeasonData {
   /** Edited on vfi only; Riga shows vfi's list. */
   gallery: SeasonHighlight[];
   watchVideo: Bi;
+  /** The completed-events archive: labels under each event. */
+  photosLabel: Bi;
+  videosLabel: Bi;
+  resultsLabel: Bi;
+  cityPageLabel: Bi;
+  first: Bi;
+  second: Bi;
+  third: Bi;
+  /** Season figures, shown in their year once a value is entered (empty values stay hidden). */
+  impactTitle: Bi;
+  impact: { year: string; label: Bi; value: Bi }[];
 }
 
 export interface Riga2027Data {
@@ -72,10 +83,10 @@ export const seasonDefaults = (c: SiteConfig): SeasonData => {
   return {
     eyebrow: riga
       ? tri('OUR SWEDISH JOURNEY · 2026', 'VÅR RESA I SVERIGE · 2026', 'MŪSU CEĻŠ ZVIEDRIJĀ · 2026')
-      : tri('COMPLETED · SWEDEN 2026', 'GENOMFÖRT · SVERIGE 2026', 'NOTICIS · ZVIEDRIJA 2026'),
+      : tri('OUR JOURNEY', 'VÅR RESA', 'MŪSU CEĻŠ'),
     title: riga
       ? tri('Future Innovators 2026 in Sweden', 'Future Innovators 2026 i Sverige', 'Future Innovators 2026 Zviedrijā')
-      : tri('The 2026 season', 'Säsongen 2026', '2026. gada sezona'),
+      : tri('Completed events', 'Genomförda evenemang', 'Notikušie pasākumi'),
     intro: riga
       ? tri(
           'Before Riga, Future Innovators ran in Sweden. These three events took place in Eskilstuna and Västerås, Sweden, with Swedish schools, venues and partners.',
@@ -83,9 +94,9 @@ export const seasonDefaults = (c: SiteConfig): SeasonData => {
           'Pirms Rīgas Future Innovators norisinājās Zviedrijā. Šie trīs pasākumi notika Eskilstunā un Vesterosā, Zviedrijā, ar Zviedrijas skolām, norises vietām un partneriem.',
         )
       : tri(
-          'Three finals in two Swedish cities: RoboKidovation in Eskilstuna and Västerås, and the Future InnoHack Grand Finale at Mälardalen University.',
-          'Tre finaler i två svenska städer: RoboKidovation i Eskilstuna och Västerås, och Future InnoHacks stora final på Mälardalens universitet.',
-          'Trīs fināli divās Zviedrijas pilsētās: RoboKidovation Eskilstunā un Vesterosā un Future InnoHack lielais fināls Mälardalenas universitātē.',
+          'Every season stays online, by year, country, city and venue, with photos, videos and results under each event.',
+          'Varje säsong finns kvar här, efter år, land, stad och plats, med bilder, filmer och resultat under varje evenemang.',
+          'Katra sezona paliek šeit pēc gada, valsts, pilsētas un norises vietas, ar foto, video un rezultātiem pie katra pasākuma.',
         ),
     galleryTitle: tri('Highlights', 'Höjdpunkter', 'Spilgtākie mirkļi'),
     galleryEmpty: tri(
@@ -95,6 +106,20 @@ export const seasonDefaults = (c: SiteConfig): SeasonData => {
     ),
     gallery: [BLANK_HIGHLIGHT],
     watchVideo: tri('Watch the video', 'Se filmen', 'Skatīties video'),
+    photosLabel: tri('Photos', 'Bilder', 'Foto'),
+    videosLabel: tri('Videos', 'Filmer', 'Video'),
+    resultsLabel: tri('Results', 'Resultat', 'Rezultāti'),
+    cityPageLabel: tri('{city} page', 'Sidan för {city}', '{city} lapa'),
+    first: tri('1st', '1:a', '1. vieta'),
+    second: tri('2nd', '2:a', '2. vieta'),
+    third: tri('3rd', '3:e', '3. vieta'),
+    impactTitle: tri('What the {year} season achieved', 'Det här blev säsongen {year}', 'Ko sasniedza {year}. gada sezona'),
+    impact: [
+      { year: '2026', label: tri('Schools', 'Skolor', 'Skolas'), value: tri('', '', '') },
+      { year: '2026', label: tri('Teams', 'Lag', 'Komandas'), value: tri('', '', '') },
+      { year: '2026', label: tri('Pupils taking part', 'Deltagande elever', 'Skolēni, kas piedalījās'), value: tri('', '', '') },
+      { year: '2026', label: tri('Ideas submitted', 'Inskickade idéer', 'Iesniegtās idejas'), value: tri('', '', '') },
+    ],
   };
 };
 

@@ -3,6 +3,7 @@ import { motion, MotionConfig } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, ChevronDown } from 'lucide-react';
 import { useT } from '../content/useT';
 import { hasLabel, promoCaption, visiblePromo, type HeroData, type HeroPromo } from '../content/sections/frame';
+import { NetworkHeroCards } from './network/PlatformSections';
 
 interface RefHeroProps {
   /** Texts, buttons, facts and background from the Site CMS. */
@@ -11,9 +12,10 @@ interface RefHeroProps {
   go: (href: string) => void;
 }
 
-/** With event cards the hero shows the events layout; sites without them keep the classic one. */
+/** With event cards (or, on vfi and Riga, the two season cards) the hero shows the events layout; sites without
+ *  them keep the classic one. */
 export const RefHero: React.FC<RefHeroProps> = (props) =>
-  props.data.events?.length ? <EventsHero {...props} /> : <ClassicHero {...props} />;
+  props.data.cards || props.data.events?.length ? <EventsHero {...props} /> : <ClassicHero {...props} />;
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -208,8 +210,8 @@ const EventsHero: React.FC<RefHeroProps> = ({ data: hero, go }) => {
               {/* Phones and tablets: Winter Splash (IBK) straight after the intro, before the event cards */}
               {promo && <PromoStrip promo={promo} go={go} />}
 
-              {/* Event cards: side by side, stacked on phones */}
-              <motion.div {...fadeUp(0.24)} className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+              {/* Event cards: side by side, stacked on phones (vfi and Riga: the two season cards, full width below) */}
+              {!hero.cards && <motion.div {...fadeUp(0.24)} className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                 {hero.events.map((event, i) => (
                   <button
                     key={i}
@@ -244,7 +246,7 @@ const EventsHero: React.FC<RefHeroProps> = ({ data: hero, go }) => {
                     )}
                   </button>
                 ))}
-              </motion.div>
+              </motion.div>}
 
               {/* Main button */}
               {hasLabel(hero.primary) && (
@@ -264,6 +266,13 @@ const EventsHero: React.FC<RefHeroProps> = ({ data: hero, go }) => {
             {/* RIGHT: the fact boxes, unchanged from the classic hero */}
             <FactBoxes facts={hero.facts} />
           </div>
+
+          {/* vfi and Riga: the last season and what comes next, two equal cards from the event list */}
+          {hero.cards && (
+            <motion.div {...fadeUp(0.24)} className="mt-8">
+              <NetworkHeroCards cards={hero.cards} go={go} />
+            </motion.div>
+          )}
         </div>
       </section>
     </MotionConfig>

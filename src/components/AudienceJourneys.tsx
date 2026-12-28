@@ -399,6 +399,9 @@ const dayOf = (date: string) => (date.match(/\d{1,2}/) ?? [''])[0];
 const SessionCard: React.FC<{ s: TrackSession; index: number }> = ({ s, index }) => {
   const { t, L } = useT();
   const Mode = s.online ? Monitor : MapPin;
+  // A programme without dates (vfi, between seasons) numbers its sessions instead.
+  const day = dayOf(t(s.date));
+  const when = [t(s.weekday), t(s.date)].filter(Boolean);
   return (
     <div className="flex lg:flex-col gap-4 lg:gap-3 min-w-0">
       <div
@@ -407,14 +410,16 @@ const SessionCard: React.FC<{ s: TrackSession; index: number }> = ({ s, index })
         }`}
         aria-hidden="true"
       >
-        <span className="font-headline font-black text-2xl lg:text-[28px] leading-none">{dayOf(t(s.date))}</span>
-        <span className={`mt-0.5 text-[11px] font-semibold ${s.online ? 'text-[#006AA7]' : 'text-white/80'}`}>{index + 1}/5</span>
+        <span className="font-headline font-black text-2xl lg:text-[28px] leading-none">{day || index + 1}</span>
+        {day && <span className={`mt-0.5 text-[11px] font-semibold ${s.online ? 'text-[#006AA7]' : 'text-white/80'}`}>{index + 1}/5</span>}
       </div>
       <div className="min-w-0 pt-0.5 lg:pt-0 space-y-1.5">
         <p className="font-headline font-black text-lg text-[#0A1930] leading-tight">{t(s.title)}</p>
-        <p className="text-[15px] font-semibold text-[#0A1930]">
-          <span className="capitalize">{t(s.weekday)}</span> {t(s.date)}
-        </p>
+        {when.length > 0 && (
+          <p className="text-[15px] font-semibold text-[#0A1930]">
+            <span className="capitalize">{t(s.weekday)}</span> {t(s.date)}
+          </p>
+        )}
         <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-700">
           {t(s.time) && <span className="inline-flex items-center gap-1.5"><Clock className="w-4 h-4 text-[#006AA7]" aria-hidden="true" />{t(s.time)}</span>}
           <span className="inline-flex items-center gap-1.5">

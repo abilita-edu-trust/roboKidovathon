@@ -46,7 +46,9 @@ import { teamsDefaults, type TeamsData } from './sections/teams';
 import { experienceDefaults, programmeDefaults, type ExperienceData, type ProgrammeData } from './sections/programmes';
 import { journeyDefaults, type JourneyData } from './sections/journey';
 import { opportunitiesDefaults, riga2027Defaults, seasonDefaults, type Riga2027Data, type SeasonData } from './sections/network';
-import { Riga2027Section, SeasonSection } from '../components/network/NetworkSections';
+import { Riga2027Section } from '../components/network/NetworkSections';
+import { EventArchiveSection, RegionsSection, UpcomingEventsSection } from '../components/network/PlatformSections';
+import { eventsDefaults, regionsDefaults, type EventsData, type RegionsData } from './sections/platform';
 import {
   meetUsDefaults, voteDefaults, winnersDefaults, type MeetUsData, type VoteData, type WinnersData,
 } from './sections/live';
@@ -144,7 +146,11 @@ export const SECTION_DEFS: Record<string, SectionDef> = {
   media: def<MediaData>({ defaults: mediaDefaults, render: (d, env, section) => <MediaBlock id={section.id} data={d} go={env.go} /> }),
   volunteer: def<VolunteerData>({ defaults: (env) => volunteerDefaults(env.config), render: (d, env) => <VolunteerCta data={d} go={env.go} /> }),
   // The Future Innovators network (vfi and Riga): the 2026 season in Sweden, Riga 2027 and the opportunities.
-  'season-2026': def<SeasonData>({ defaults: (env) => seasonDefaults(env.config), render: (d, env) => <SeasonSection data={d} siteKey={env.siteKey} go={env.go} /> }),
+  // The completed events by year, country, city and venue, each with its photos, videos and results.
+  'season-2026': def<SeasonData>({ defaults: (env) => seasonDefaults(env.config), render: (d, env) => <EventArchiveSection data={d} siteKey={env.siteKey} go={env.go} /> }),
+  // The platform's region choice and upcoming events (the event list itself is kept in vfi's events section).
+  regions: def<RegionsData>({ defaults: (env) => regionsDefaults(env.config), render: (d, env) => <RegionsSection data={d} go={env.go} /> }),
+  events: def<EventsData>({ defaults: (env) => eventsDefaults(env.config), render: (d, env) => <UpcomingEventsSection data={d} go={env.go} /> }),
   'riga-2027': def<Riga2027Data>({ defaults: (env) => riga2027Defaults(env.config), render: (d, env) => <Riga2027Section data={d} go={env.go} /> }),
   opportunities: def<ReadMoreData>({
     defaults: (env) => opportunitiesDefaults(env.config),
@@ -185,13 +191,14 @@ const CityProgramme: React.FC<{ data: ProgrammeData; env: SectionEnv }> = ({ dat
   </section>
 );
 
-// vfi: the completed 2026 season, its results and ideas, Riga 2027 and the opportunities first; then the full
-// programme information (journeys, programmes and venues, categories, fees), people and links.
-// The earlier sections keep their order; the three network sections come straight after the hero. A saved Site CMS
-// document gets them in the same place (resolveDocument puts a missing section after the one before it here).
+// vfi, the Future Innovators platform: the two hero cards, the region choice and what's next first; then the
+// programmes (Which programme suits you?), the completed events with their photos, videos and results, and the
+// ways to take part. The sections the platform no longer shows on its home page by default (Riga 2027, the 2026
+// programme cards, categories, fees, the vote, people and links) stay available and are switched off in the Site
+// CMS. A saved document gets a missing section after the one before it here (resolveDocument).
 const VFI_HOME = [
-  'hero', 'season-2026', 'riga-2027', 'opportunities', 'partners', 'meet-us', 'journey', 'experience', 'winners',
-  'teams', 'fees', 'vote', 'jury', 'speakers', 'volunteer', 'read-more',
+  'hero', 'regions', 'events', 'journey', 'season-2026', 'opportunities', 'volunteer', 'partners',
+  'riga-2027', 'experience', 'meet-us', 'winners', 'teams', 'fees', 'vote', 'jury', 'speakers', 'read-more',
 ];
 
 /** The site's home sections in their default order, each with its default data. */

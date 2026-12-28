@@ -230,80 +230,226 @@
       "lv": ""
      },
      "href": ""
+    },
+    "cards": {
+     "past": {
+      "kicker": {
+       "en": "2026 · Our journey in Sweden",
+       "lv": "2026 · Mūsu ceļš Zviedrijā"
+      },
+      "chip": {
+       "en": "Completed",
+       "lv": "Noticis"
+      },
+      "title": {
+       "en": "Three finals in Sweden",
+       "lv": "Trīs fināli Zviedrijā"
+      },
+      "text": {
+       "en": "",
+       "lv": ""
+      },
+      "cta": {
+       "label": {
+        "en": "Our Swedish journey 2026",
+        "lv": "Mūsu ceļš Zviedrijā 2026"
+       },
+       "href": "/riga#season-2026"
+      },
+      "altCta": {
+       "label": {
+        "en": "",
+        "lv": ""
+       },
+       "href": ""
+      }
+     },
+     "next": {
+      "kicker": {
+       "en": "2027 · Upcoming in Riga",
+       "lv": "2027 · Gaidāmais Rīgā"
+      },
+      "chip": {
+       "en": "Planned",
+       "lv": "Plānots"
+      },
+      "title": {
+       "en": "Riga Future Innovators 2027",
+       "lv": "Riga Future Innovators 2027"
+      },
+      "text": {
+       "en": "Registrations and enquiries for Riga stay on this site.",
+       "lv": "Rīgas reģistrācijas un jautājumi tiek apstrādāti šajā vietnē."
+      },
+      "cta": {
+       "label": {
+        "en": "See Riga events",
+        "lv": "Skatīt Rīgas pasākumus"
+       },
+       "href": "/riga#events"
+      },
+      "altCta": {
+       "label": {
+        "en": "Register your school",
+        "lv": "Reģistrēt savu skolu"
+       },
+       "href": "/riga/register"
+      }
+     }
     }
    }
   },
   {
-   "id": "riga-2027",
-   "type": "riga-2027",
+   "id": "regions",
+   "type": "regions",
    "visible": true,
    "data": {
     "eyebrow": {
-     "en": "RIGA, LATVIA · 2027",
-     "lv": "RĪGA, LATVIJA · 2027"
+     "en": "Choose your region",
+     "lv": "Izvēlies reģionu"
     },
     "title": {
-     "en": "Riga Future Innovators 2027",
-     "lv": "Riga Future Innovators 2027"
+     "en": "Where does your school take part?",
+     "lv": "Kur piedalās jūsu skola?"
     },
     "intro": {
-     "en": "The same three programmes, now for schools in Riga: a school-level RoboKidovation event at the International School of Riga, school workshops, and a University Grand Finale under discussion.",
-     "lv": "Tās pašas trīs programmas, tagad Rīgas skolām: RoboKidovation skolu līmeņa pasākums Rīgas Starptautiskajā skolā, skolu darbnīcas un universitātes lielais fināls, kas vēl tiek apspriests."
+     "en": "Riga has its own site and its own registration. Future Innovators in Sweden is on vfi.iniac.se.",
+     "lv": "Rīgai ir sava vietne un sava reģistrācija. Future Innovators Zviedrijā ir vietnē vfi.iniac.se."
     },
-    "programmesTitle": {
-     "en": "Three programmes",
-     "lv": "Trīs programmas"
+    "here": {
+     "en": "You are here",
+     "lv": "Jūs esat šeit"
     },
-    "programmes": [
+    "cards": [
      {
-      "id": "robo",
-      "status": {
-       "en": "Planned · 6 February 2027",
-       "lv": "Plānots · 2027. gada 6. februāris"
+      "region": "latvia",
+      "title": {
+       "en": "Latvia · Riga",
+       "lv": "Latvija · Rīga"
       },
       "text": {
-       "en": "Robotics for school teams: workshops, then a school-level competition at the International School of Riga.",
-       "lv": "Robotika skolu komandām: darbnīcas, pēc tam skolu līmeņa sacensības Rīgas Starptautiskajā skolā."
+       "en": "Programmes, events and registration for schools in Riga, in English and Latvian.",
+       "lv": "Programmas, pasākumi un reģistrācija Rīgas skolām angļu un latviešu valodā."
+      },
+      "places": [
+       {
+        "name": {
+         "en": "Riga",
+         "lv": "Rīga"
+        },
+        "href": ""
+       },
+       {
+        "name": {
+         "en": "International School of Riga",
+         "lv": "Rīgas Starptautiskā skola"
+        },
+        "href": ""
+       }
+      ],
+      "button": {
+       "label": {
+        "en": "Riga events",
+        "lv": "Rīgas pasākumi"
+       },
+       "href": "/riga#events"
       }
      },
      {
-      "id": "kid",
-      "status": {
-       "en": "Dates to be announced",
-       "lv": "Datumi tiks paziņoti"
+      "region": "sweden",
+      "title": {
+       "en": "Sweden",
+       "lv": "Zviedrija"
       },
       "text": {
-       "en": "Children develop their own idea for a problem they care about.",
-       "lv": "Bērni izstrādā savu ideju problēmai, kas viņiem rūp."
-      }
-     },
-     {
-      "id": "young",
-      "status": {
-       "en": "University Grand Finale under discussion",
-       "lv": "Universitātes lielais fināls tiek apspriests"
+       "en": "Future Innovators in Sweden: programmes, the 2026 season and Swedish events.",
+       "lv": "Future Innovators Zviedrijā: programmas, 2026. gada sezona un pasākumi Zviedrijā."
       },
-      "text": {
-       "en": "Students and young innovators solve real challenges with mentors.",
-       "lv": "Skolēni un jaunie inovatori kopā ar mentoriem risina reālus izaicinājumus."
+      "places": [
+       {
+        "name": {
+         "en": "Västerås",
+         "lv": "Vesterosa"
+        },
+        "href": "/#season-2026"
+       },
+       {
+        "name": {
+         "en": "Eskilstuna",
+         "lv": "Eskilstuna"
+        },
+        "href": "/esk"
+       },
+       {
+        "name": {
+         "en": "Växjö",
+         "lv": "Vekše"
+        },
+        "href": "/vxo"
+       }
+      ],
+      "button": {
+       "label": {
+        "en": "Go to vfi.iniac.se",
+        "lv": "Uz vfi.iniac.se"
+       },
+       "href": "/"
       }
      }
-    ],
-    "registerSchool": {
-     "en": "Register your school",
-     "lv": "Reģistrēt savu skolu"
+    ]
+   }
+  },
+  {
+   "id": "events",
+   "type": "events",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "What's next",
+     "lv": "Gaidāmais"
     },
-    "bookWorkshop": {
-     "en": "Book a school workshop",
-     "lv": "Pieteikt skolas darbnīcu"
+    "title": {
+     "en": "Upcoming events in Riga",
+     "lv": "Gaidāmie pasākumi Rīgā"
     },
-    "partner": {
-     "en": "Partner, sponsor or mentor",
-     "lv": "Partneris, atbalstītājs vai mentors"
+    "intro": {
+     "en": "",
+     "lv": ""
     },
-    "visit": {
-     "en": "Visit Riga Future Innovators",
-     "lv": "Apmeklēt Riga Future Innovators"
+    "all": {
+     "en": "All",
+     "lv": "Visi"
+    },
+    "empty": {
+     "en": "New dates are announced here.",
+     "lv": "Jaunie datumi tiks paziņoti šeit."
+    },
+    "note": {
+     "en": "",
+     "lv": ""
+    },
+    "dateLabel": {
+     "en": "Date",
+     "lv": "Datums"
+    },
+    "eventLabel": {
+     "en": "Event",
+     "lv": "Pasākums"
+    },
+    "placeLabel": {
+     "en": "Where",
+     "lv": "Kur"
+    },
+    "statusLabel": {
+     "en": "Status",
+     "lv": "Statuss"
+    },
+    "allEvents": {
+     "label": {
+      "en": "All events",
+      "lv": "Visi pasākumi"
+     },
+     "href": "/riga/events"
     }
    }
   },
@@ -1988,418 +2134,6 @@
    }
   },
   {
-   "id": "experience",
-   "type": "experience",
-   "visible": true,
-   "data": {
-    "banner": "",
-    "categoriesLabel": {
-     "en": "RoboKidovation categories",
-     "lv": "RoboKidovation kategorijas"
-    },
-    "categories": [],
-    "finalLabel": {
-     "en": "Final day",
-     "lv": "Fināla diena"
-    },
-    "roboFinal": {
-     "date": {
-      "en": "6 February 2027 · planned",
-      "lv": "2027. gada 6. februāris · plānots"
-     },
-     "venue": {
-      "en": "International School of Riga (ISR)",
-      "lv": "Rīgas Starptautiskā skola (ISR)"
-     },
-     "cta": {
-      "label": {
-       "en": "Categories and rules",
-       "lv": "Kategorijas un noteikumi"
-      },
-      "href": "/riga#teams-final-day"
-     }
-    },
-    "hackFinal": {
-     "date": {
-      "en": "Under discussion",
-      "lv": "Tiek apspriests"
-     },
-     "venue": {
-      "en": "University Grand Finale · Riga",
-      "lv": "Universitātes lielais fināls · Rīga"
-     }
-    },
-    "trackPanels": [
-     {
-      "id": "kid",
-      "icon": "Users",
-      "description": {
-       "en": "Your own idea for a problem you care about.",
-       "lv": "Tava ideja problēmai, kas tev rūp."
-      }
-     },
-     {
-      "id": "young",
-      "icon": "GraduationCap",
-      "description": {
-       "en": "Solve a real challenge, alone or in a team.",
-       "lv": "Atrisini reālu izaicinājumu – viens pats vai komandā."
-      }
-     }
-    ],
-    "cards": [
-     {
-      "theme": "robo",
-      "icon": "Bot",
-      "title": {
-       "en": "RoboKidovation",
-       "lv": ""
-      },
-      "tagline": {
-       "en": "LEARN. TEST. IMPROVE. COMPETE.",
-       "lv": ""
-      },
-      "intro": [
-       {
-        "en": "Hands-on robotics challenge for teams from schools and associations.",
-        "lv": ""
-       },
-       {
-        "en": "No previous experience needed.",
-        "lv": ""
-       },
-       {
-        "en": "Junior: grades 3–6 · Senior: grades 7–9 · GYM: programmable bot.",
-        "lv": ""
-       }
-      ],
-      "steps": [
-       {
-        "icon": "Presentation",
-        "title": {
-         "en": "School Demo",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "See the robots, try simple challenges",
-         "lv": ""
-        },
-        "date": {
-         "en": "To be announced",
-         "lv": "Tiks paziņots"
-        },
-        "highlight": false
-       },
-       {
-        "icon": "Cpu",
-        "title": {
-         "en": "Hands-On Workshop",
-         "lv": "Praktiska darbnīca"
-        },
-        "subtitle": {
-         "en": "Learn and build with real robots",
-         "lv": ""
-        },
-        "date": {
-         "en": "To be announced",
-         "lv": "Tiks paziņots"
-        },
-        "highlight": false
-       },
-       {
-        "icon": "Users",
-        "title": {
-         "en": "Team Formation",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "Form teams and start practising",
-         "lv": ""
-        },
-        "date": {
-         "en": "To be announced",
-         "lv": "Tiks paziņots"
-        },
-        "highlight": false
-       },
-       {
-        "icon": "Award",
-        "title": {
-         "en": "School Qualification",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "Internal challenge to select best teams",
-         "lv": ""
-        },
-        "date": {
-         "en": "To be announced",
-         "lv": "Tiks paziņots"
-        },
-        "highlight": false
-       },
-       {
-        "icon": "Wrench",
-        "title": {
-         "en": "Final Preparation",
-         "lv": ""
-        },
-        "subtitle": {
-         "en": "Practise and get final-ready",
-         "lv": ""
-        },
-        "date": {
-         "en": "To be announced",
-         "lv": "Tiks paziņots"
-        },
-        "highlight": false
-       },
-       {
-        "icon": "Trophy",
-        "title": {
-         "en": "Riga school-level event",
-         "lv": "Rīgas skolu līmeņa pasākums"
-        },
-        "subtitle": {
-         "en": "Compete, showcase & celebrate innovation",
-         "lv": ""
-        },
-        "date": {
-         "en": "6 February 2027 · planned",
-         "lv": "2027. gada 6. februāris · plānots"
-        },
-        "highlight": true
-       }
-      ],
-      "callout": {
-       "en": "From school workshops and internal competitions, the best teams go on to the school-level event at the International School of Riga, planned for **6 February 2027**.",
-       "lv": "Pēc skolu darbnīcām un iekšējām sacensībām labākās komandas piedalās skolu līmeņa pasākumā Rīgas Starptautiskajā skolā, kas plānots **2027. gada 6. februārī**."
-      },
-      "cta": {
-       "label": {
-        "en": "EXPLORE TRACK",
-        "lv": "IEPAZĪT VIRZIENU"
-       },
-       "href": "/competition"
-      },
-      "register": {
-       "label": {
-        "en": "REGISTER",
-        "lv": "REĢISTRĒTIES"
-       },
-       "href": "/riga/register?tab=competition"
-      }
-     },
-     {
-      "theme": "hack",
-      "icon": "Lightbulb",
-      "title": {
-       "en": "Future InnoHack",
-       "lv": ""
-      },
-      "tagline": {
-       "en": "IDEAS TODAY. A BRIGHTER TOMORROW.",
-       "lv": "IDEJAS ŠODIEN. GAIŠĀKA NĀKOTNE."
-      },
-      "intro": [
-       {
-        "en": "An innovation programme with two tracks.",
-        "lv": "Inovāciju programma ar diviem virzieniem."
-       },
-       {
-        "en": "Kid InnoHack: grades 3–9, in teams of four. Dates to be announced.",
-        "lv": "Kid InnoHack: 3.–9. klase, četru dalībnieku komandās. Datumi tiks paziņoti."
-       },
-       {
-        "en": "Young InnoHack: gymnasium, university and professionals. A University Grand Finale is under discussion.",
-        "lv": "Young InnoHack: ģimnāzisti, studenti un profesionāļi. Tiek apspriests Universitātes lielais fināls."
-       }
-      ],
-      "steps": [],
-      "callout": {
-       "en": "A **University Grand Finale** in Riga is under discussion. Dates and venue will be announced.",
-       "lv": "Tiek apspriests **Universitātes lielais fināls** Rīgā. Datumi un norises vieta tiks paziņoti."
-      },
-      "cta": {
-       "label": {
-        "en": "SEE THE STEPS",
-        "lv": "SKATĪT SOĻUS"
-       },
-       "href": "/riga#journey-innohack"
-      },
-      "register": {
-       "label": {
-        "en": "REGISTER",
-        "lv": "REĢISTRĒTIES"
-       },
-       "href": "/riga/register?tab=hackathon"
-      }
-     }
-    ],
-    "venues": [
-     {
-      "label": {
-       "en": "RoboKidovation · school-level event (planned)",
-       "lv": "RoboKidovation · skolu līmeņa pasākums (plānots)"
-      },
-      "name": {
-       "en": "International School of Riga (ISR)",
-       "lv": "Rīgas Starptautiskā skola (ISR)"
-      },
-      "detail": {
-       "en": "6 February 2027 · planned",
-       "lv": "2027. gada 6. februāris · plānots"
-      },
-      "image": "",
-      "theme": "robo"
-     },
-     {
-      "label": {
-       "en": "Future InnoHack · University Grand Finale",
-       "lv": "Future InnoHack · Universitātes lielais fināls"
-      },
-      "name": {
-       "en": "To be confirmed",
-       "lv": "Tiks precizēts"
-      },
-      "detail": {
-       "en": "University Grand Finale under discussion",
-       "lv": "Universitātes lielais fināls tiek apspriests"
-      },
-      "image": "",
-      "theme": "hack"
-     }
-    ],
-    "noImage": {
-     "en": "Image coming soon",
-     "lv": ""
-    },
-    "stripLeft": {
-     "en": "// RIGA FUTURE INNOVATORS 2027",
-     "lv": "// RĪGA FUTURE INNOVATORS 2027"
-    },
-    "stripMiddle": {
-     "en": "Students Today. A Brighter Tomorrow.",
-     "lv": ""
-    },
-    "stripRight": {
-     "en": "RIGA, LATVIA | 2027",
-     "lv": "RĪGA, LATVIJA | 2027"
-    }
-   }
-  },
-  {
-   "id": "season-2026",
-   "type": "season-2026",
-   "visible": true,
-   "data": {
-    "eyebrow": {
-     "en": "OUR SWEDISH JOURNEY · 2026",
-     "lv": "MŪSU CEĻŠ ZVIEDRIJĀ · 2026"
-    },
-    "title": {
-     "en": "Future Innovators 2026 in Sweden",
-     "lv": "Future Innovators 2026 Zviedrijā"
-    },
-    "intro": {
-     "en": "Before Riga, Future Innovators ran in Sweden. These three events took place in Eskilstuna and Västerås, Sweden, with Swedish schools, venues and partners.",
-     "lv": "Pirms Rīgas Future Innovators norisinājās Zviedrijā. Šie trīs pasākumi notika Eskilstunā un Vesterosā, Zviedrijā, ar Zviedrijas skolām, norises vietām un partneriem."
-    },
-    "galleryTitle": {
-     "en": "Highlights",
-     "lv": "Spilgtākie mirkļi"
-    },
-    "galleryEmpty": {
-     "en": "Approved photos and videos from the 2026 events will appear here.",
-     "lv": "Šeit būs redzami apstiprināti 2026. gada pasākumu foto un video."
-    },
-    "gallery": [
-     {
-      "title": {
-       "en": "",
-       "lv": ""
-      },
-      "caption": {
-       "en": "",
-       "lv": ""
-      },
-      "image": "",
-      "video": "",
-      "approved": false
-     }
-    ],
-    "watchVideo": {
-     "en": "Watch the video",
-     "lv": "Skatīties video"
-    }
-   }
-  },
-  {
-   "id": "opportunities",
-   "type": "opportunities",
-   "visible": true,
-   "data": {
-    "eyebrow": {
-     "en": "GET INVOLVED · RIGA 2027",
-     "lv": "IESAISTIES · RĪGA 2027"
-    },
-    "title": {
-     "en": "Opportunities",
-     "lv": "Iespējas"
-    },
-    "links": [
-     {
-      "icon": "School",
-      "title": {
-       "en": "Schools",
-       "lv": "Skolas"
-      },
-      "text": {
-       "en": "Book a robotics workshop or demo, then bring your teams to RoboKidovation.",
-       "lv": "Piesakiet robotikas darbnīcu vai demonstrāciju un pēc tam vediet savas komandas uz RoboKidovation."
-      },
-      "href": "/riga/register?tab=workshop"
-     },
-     {
-      "icon": "GraduationCap",
-      "title": {
-       "en": "Universities",
-       "lv": "Universitātes"
-      },
-      "text": {
-       "en": "A University Grand Finale is under discussion. Host it, or bring student mentors.",
-       "lv": "Tiek apspriests universitātes lielais fināls. Uzņemiet to vai iesaistiet studentus kā mentorus."
-      },
-      "href": "/riga/register?tab=partner"
-     },
-     {
-      "icon": "Handshake",
-      "title": {
-       "en": "Sponsors",
-       "lv": "Atbalstītāji"
-      },
-      "text": {
-       "en": "Support robotics kits for schools, prizes or an event day.",
-       "lv": "Atbalstiet robotikas komplektus skolām, balvas vai pasākuma dienu."
-      },
-      "href": "/riga/register?tab=partner"
-     },
-     {
-      "icon": "Lightbulb",
-      "title": {
-       "en": "Industry and mentors",
-       "lv": "Nozare un mentori"
-      },
-      "text": {
-       "en": "Bring a real challenge for the InnoHack teams, or mentor them.",
-       "lv": "Piedāvājiet reālu izaicinājumu InnoHack komandām vai kļūstiet par to mentoru."
-      },
-      "href": "/riga/register?tab=mentor"
-     }
-    ]
-   }
-  },
-  {
    "id": "teams",
    "type": "teams",
    "visible": true,
@@ -2970,6 +2704,570 @@
     "bannerButton": {
      "en": "View All Ideas & Leaderboard",
      "lv": ""
+    }
+   }
+  },
+  {
+   "id": "season-2026",
+   "type": "season-2026",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "OUR SWEDISH JOURNEY · 2026",
+     "lv": "MŪSU CEĻŠ ZVIEDRIJĀ · 2026"
+    },
+    "title": {
+     "en": "Future Innovators 2026 in Sweden",
+     "lv": "Future Innovators 2026 Zviedrijā"
+    },
+    "intro": {
+     "en": "Before Riga, Future Innovators ran in Sweden. These three events took place in Eskilstuna and Västerås, Sweden, with Swedish schools, venues and partners.",
+     "lv": "Pirms Rīgas Future Innovators norisinājās Zviedrijā. Šie trīs pasākumi notika Eskilstunā un Vesterosā, Zviedrijā, ar Zviedrijas skolām, norises vietām un partneriem."
+    },
+    "galleryTitle": {
+     "en": "Highlights",
+     "lv": "Spilgtākie mirkļi"
+    },
+    "galleryEmpty": {
+     "en": "Approved photos and videos from the 2026 events will appear here.",
+     "lv": "Šeit būs redzami apstiprināti 2026. gada pasākumu foto un video."
+    },
+    "gallery": [
+     {
+      "title": {
+       "en": "",
+       "lv": ""
+      },
+      "caption": {
+       "en": "",
+       "lv": ""
+      },
+      "image": "",
+      "video": "",
+      "approved": false
+     }
+    ],
+    "watchVideo": {
+     "en": "Watch the video",
+     "lv": "Skatīties video"
+    },
+    "photosLabel": {
+     "en": "Photos",
+     "lv": "Foto"
+    },
+    "videosLabel": {
+     "en": "Videos",
+     "lv": "Video"
+    },
+    "resultsLabel": {
+     "en": "Results",
+     "lv": "Rezultāti"
+    },
+    "cityPageLabel": {
+     "en": "{city} page",
+     "lv": "{city} lapa"
+    },
+    "first": {
+     "en": "1st",
+     "lv": "1. vieta"
+    },
+    "second": {
+     "en": "2nd",
+     "lv": "2. vieta"
+    },
+    "third": {
+     "en": "3rd",
+     "lv": "3. vieta"
+    },
+    "impactTitle": {
+     "en": "What the {year} season achieved",
+     "lv": "Ko sasniedza {year}. gada sezona"
+    },
+    "impact": [
+     {
+      "year": "2026",
+      "label": {
+       "en": "Schools",
+       "lv": "Skolas"
+      },
+      "value": {
+       "en": "",
+       "lv": ""
+      }
+     },
+     {
+      "year": "2026",
+      "label": {
+       "en": "Teams",
+       "lv": "Komandas"
+      },
+      "value": {
+       "en": "",
+       "lv": ""
+      }
+     },
+     {
+      "year": "2026",
+      "label": {
+       "en": "Pupils taking part",
+       "lv": "Skolēni, kas piedalījās"
+      },
+      "value": {
+       "en": "",
+       "lv": ""
+      }
+     },
+     {
+      "year": "2026",
+      "label": {
+       "en": "Ideas submitted",
+       "lv": "Iesniegtās idejas"
+      },
+      "value": {
+       "en": "",
+       "lv": ""
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "opportunities",
+   "type": "opportunities",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "GET INVOLVED · RIGA 2027",
+     "lv": "IESAISTIES · RĪGA 2027"
+    },
+    "title": {
+     "en": "Opportunities",
+     "lv": "Iespējas"
+    },
+    "links": [
+     {
+      "icon": "School",
+      "title": {
+       "en": "Schools",
+       "lv": "Skolas"
+      },
+      "text": {
+       "en": "Book a robotics workshop or demo, then bring your teams to RoboKidovation.",
+       "lv": "Piesakiet robotikas darbnīcu vai demonstrāciju un pēc tam vediet savas komandas uz RoboKidovation."
+      },
+      "href": "/riga/register?tab=workshop"
+     },
+     {
+      "icon": "GraduationCap",
+      "title": {
+       "en": "Universities",
+       "lv": "Universitātes"
+      },
+      "text": {
+       "en": "A University Grand Finale is under discussion. Host it, or bring student mentors.",
+       "lv": "Tiek apspriests universitātes lielais fināls. Uzņemiet to vai iesaistiet studentus kā mentorus."
+      },
+      "href": "/riga/register?tab=partner"
+     },
+     {
+      "icon": "Handshake",
+      "title": {
+       "en": "Sponsors",
+       "lv": "Atbalstītāji"
+      },
+      "text": {
+       "en": "Support robotics kits for schools, prizes or an event day.",
+       "lv": "Atbalstiet robotikas komplektus skolām, balvas vai pasākuma dienu."
+      },
+      "href": "/riga/register?tab=partner"
+     },
+     {
+      "icon": "Lightbulb",
+      "title": {
+       "en": "Industry and mentors",
+       "lv": "Nozare un mentori"
+      },
+      "text": {
+       "en": "Bring a real challenge for the InnoHack teams, or mentor them.",
+       "lv": "Piedāvājiet reālu izaicinājumu InnoHack komandām vai kļūstiet par to mentoru."
+      },
+      "href": "/riga/register?tab=mentor"
+     }
+    ]
+   }
+  },
+  {
+   "id": "riga-2027",
+   "type": "riga-2027",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "RIGA, LATVIA · 2027",
+     "lv": "RĪGA, LATVIJA · 2027"
+    },
+    "title": {
+     "en": "Riga Future Innovators 2027",
+     "lv": "Riga Future Innovators 2027"
+    },
+    "intro": {
+     "en": "The same three programmes, now for schools in Riga: a school-level RoboKidovation event at the International School of Riga, school workshops, and a University Grand Finale under discussion.",
+     "lv": "Tās pašas trīs programmas, tagad Rīgas skolām: RoboKidovation skolu līmeņa pasākums Rīgas Starptautiskajā skolā, skolu darbnīcas un universitātes lielais fināls, kas vēl tiek apspriests."
+    },
+    "programmesTitle": {
+     "en": "Three programmes",
+     "lv": "Trīs programmas"
+    },
+    "programmes": [
+     {
+      "id": "robo",
+      "status": {
+       "en": "Planned · 6 February 2027",
+       "lv": "Plānots · 2027. gada 6. februāris"
+      },
+      "text": {
+       "en": "Robotics for school teams: workshops, then a school-level competition at the International School of Riga.",
+       "lv": "Robotika skolu komandām: darbnīcas, pēc tam skolu līmeņa sacensības Rīgas Starptautiskajā skolā."
+      }
+     },
+     {
+      "id": "kid",
+      "status": {
+       "en": "Dates to be announced",
+       "lv": "Datumi tiks paziņoti"
+      },
+      "text": {
+       "en": "Children develop their own idea for a problem they care about.",
+       "lv": "Bērni izstrādā savu ideju problēmai, kas viņiem rūp."
+      }
+     },
+     {
+      "id": "young",
+      "status": {
+       "en": "University Grand Finale under discussion",
+       "lv": "Universitātes lielais fināls tiek apspriests"
+      },
+      "text": {
+       "en": "Students and young innovators solve real challenges with mentors.",
+       "lv": "Skolēni un jaunie inovatori kopā ar mentoriem risina reālus izaicinājumus."
+      }
+     }
+    ],
+    "registerSchool": {
+     "en": "Register your school",
+     "lv": "Reģistrēt savu skolu"
+    },
+    "bookWorkshop": {
+     "en": "Book a school workshop",
+     "lv": "Pieteikt skolas darbnīcu"
+    },
+    "partner": {
+     "en": "Partner, sponsor or mentor",
+     "lv": "Partneris, atbalstītājs vai mentors"
+    },
+    "visit": {
+     "en": "Visit Riga Future Innovators",
+     "lv": "Apmeklēt Riga Future Innovators"
+    }
+   }
+  },
+  {
+   "id": "experience",
+   "type": "experience",
+   "visible": true,
+   "data": {
+    "banner": "",
+    "categoriesLabel": {
+     "en": "RoboKidovation categories",
+     "lv": "RoboKidovation kategorijas"
+    },
+    "categories": [],
+    "finalLabel": {
+     "en": "Final day",
+     "lv": "Fināla diena"
+    },
+    "roboFinal": {
+     "date": {
+      "en": "6 February 2027 · planned",
+      "lv": "2027. gada 6. februāris · plānots"
+     },
+     "venue": {
+      "en": "International School of Riga (ISR)",
+      "lv": "Rīgas Starptautiskā skola (ISR)"
+     },
+     "cta": {
+      "label": {
+       "en": "Categories and rules",
+       "lv": "Kategorijas un noteikumi"
+      },
+      "href": "/riga#teams-final-day"
+     }
+    },
+    "hackFinal": {
+     "date": {
+      "en": "Under discussion",
+      "lv": "Tiek apspriests"
+     },
+     "venue": {
+      "en": "University Grand Finale · Riga",
+      "lv": "Universitātes lielais fināls · Rīga"
+     }
+    },
+    "trackPanels": [
+     {
+      "id": "kid",
+      "icon": "Users",
+      "description": {
+       "en": "Your own idea for a problem you care about.",
+       "lv": "Tava ideja problēmai, kas tev rūp."
+      }
+     },
+     {
+      "id": "young",
+      "icon": "GraduationCap",
+      "description": {
+       "en": "Solve a real challenge, alone or in a team.",
+       "lv": "Atrisini reālu izaicinājumu – viens pats vai komandā."
+      }
+     }
+    ],
+    "cards": [
+     {
+      "theme": "robo",
+      "icon": "Bot",
+      "title": {
+       "en": "RoboKidovation",
+       "lv": ""
+      },
+      "tagline": {
+       "en": "LEARN. TEST. IMPROVE. COMPETE.",
+       "lv": ""
+      },
+      "intro": [
+       {
+        "en": "Hands-on robotics challenge for teams from schools and associations.",
+        "lv": ""
+       },
+       {
+        "en": "No previous experience needed.",
+        "lv": ""
+       },
+       {
+        "en": "Junior: grades 3–6 · Senior: grades 7–9 · GYM: programmable bot.",
+        "lv": ""
+       }
+      ],
+      "steps": [
+       {
+        "icon": "Presentation",
+        "title": {
+         "en": "School Demo",
+         "lv": ""
+        },
+        "subtitle": {
+         "en": "See the robots, try simple challenges",
+         "lv": ""
+        },
+        "date": {
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
+        },
+        "highlight": false
+       },
+       {
+        "icon": "Cpu",
+        "title": {
+         "en": "Hands-On Workshop",
+         "lv": "Praktiska darbnīca"
+        },
+        "subtitle": {
+         "en": "Learn and build with real robots",
+         "lv": ""
+        },
+        "date": {
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
+        },
+        "highlight": false
+       },
+       {
+        "icon": "Users",
+        "title": {
+         "en": "Team Formation",
+         "lv": ""
+        },
+        "subtitle": {
+         "en": "Form teams and start practising",
+         "lv": ""
+        },
+        "date": {
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
+        },
+        "highlight": false
+       },
+       {
+        "icon": "Award",
+        "title": {
+         "en": "School Qualification",
+         "lv": ""
+        },
+        "subtitle": {
+         "en": "Internal challenge to select best teams",
+         "lv": ""
+        },
+        "date": {
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
+        },
+        "highlight": false
+       },
+       {
+        "icon": "Wrench",
+        "title": {
+         "en": "Final Preparation",
+         "lv": ""
+        },
+        "subtitle": {
+         "en": "Practise and get final-ready",
+         "lv": ""
+        },
+        "date": {
+         "en": "To be announced",
+         "lv": "Tiks paziņots"
+        },
+        "highlight": false
+       },
+       {
+        "icon": "Trophy",
+        "title": {
+         "en": "Riga school-level event",
+         "lv": "Rīgas skolu līmeņa pasākums"
+        },
+        "subtitle": {
+         "en": "Compete, showcase & celebrate innovation",
+         "lv": ""
+        },
+        "date": {
+         "en": "6 February 2027 · planned",
+         "lv": "2027. gada 6. februāris · plānots"
+        },
+        "highlight": true
+       }
+      ],
+      "callout": {
+       "en": "From school workshops and internal competitions, the best teams go on to the school-level event at the International School of Riga, planned for **6 February 2027**.",
+       "lv": "Pēc skolu darbnīcām un iekšējām sacensībām labākās komandas piedalās skolu līmeņa pasākumā Rīgas Starptautiskajā skolā, kas plānots **2027. gada 6. februārī**."
+      },
+      "cta": {
+       "label": {
+        "en": "EXPLORE TRACK",
+        "lv": "IEPAZĪT VIRZIENU"
+       },
+       "href": "/competition"
+      },
+      "register": {
+       "label": {
+        "en": "REGISTER",
+        "lv": "REĢISTRĒTIES"
+       },
+       "href": "/riga/register?tab=competition"
+      }
+     },
+     {
+      "theme": "hack",
+      "icon": "Lightbulb",
+      "title": {
+       "en": "Future InnoHack",
+       "lv": ""
+      },
+      "tagline": {
+       "en": "IDEAS TODAY. A BRIGHTER TOMORROW.",
+       "lv": "IDEJAS ŠODIEN. GAIŠĀKA NĀKOTNE."
+      },
+      "intro": [
+       {
+        "en": "An innovation programme with two tracks.",
+        "lv": "Inovāciju programma ar diviem virzieniem."
+       },
+       {
+        "en": "Kid InnoHack: grades 3–9, in teams of four. Dates to be announced.",
+        "lv": "Kid InnoHack: 3.–9. klase, četru dalībnieku komandās. Datumi tiks paziņoti."
+       },
+       {
+        "en": "Young InnoHack: gymnasium, university and professionals. A University Grand Finale is under discussion.",
+        "lv": "Young InnoHack: ģimnāzisti, studenti un profesionāļi. Tiek apspriests Universitātes lielais fināls."
+       }
+      ],
+      "steps": [],
+      "callout": {
+       "en": "A **University Grand Finale** in Riga is under discussion. Dates and venue will be announced.",
+       "lv": "Tiek apspriests **Universitātes lielais fināls** Rīgā. Datumi un norises vieta tiks paziņoti."
+      },
+      "cta": {
+       "label": {
+        "en": "SEE THE STEPS",
+        "lv": "SKATĪT SOĻUS"
+       },
+       "href": "/riga#journey-innohack"
+      },
+      "register": {
+       "label": {
+        "en": "REGISTER",
+        "lv": "REĢISTRĒTIES"
+       },
+       "href": "/riga/register?tab=hackathon"
+      }
+     }
+    ],
+    "venues": [
+     {
+      "label": {
+       "en": "RoboKidovation · school-level event (planned)",
+       "lv": "RoboKidovation · skolu līmeņa pasākums (plānots)"
+      },
+      "name": {
+       "en": "International School of Riga (ISR)",
+       "lv": "Rīgas Starptautiskā skola (ISR)"
+      },
+      "detail": {
+       "en": "6 February 2027 · planned",
+       "lv": "2027. gada 6. februāris · plānots"
+      },
+      "image": "",
+      "theme": "robo"
+     },
+     {
+      "label": {
+       "en": "Future InnoHack · University Grand Finale",
+       "lv": "Future InnoHack · Universitātes lielais fināls"
+      },
+      "name": {
+       "en": "To be confirmed",
+       "lv": "Tiks precizēts"
+      },
+      "detail": {
+       "en": "University Grand Finale under discussion",
+       "lv": "Universitātes lielais fināls tiek apspriests"
+      },
+      "image": "",
+      "theme": "hack"
+     }
+    ],
+    "noImage": {
+     "en": "Image coming soon",
+     "lv": ""
+    },
+    "stripLeft": {
+     "en": "// RIGA FUTURE INNOVATORS 2027",
+     "lv": "// RĪGA FUTURE INNOVATORS 2027"
+    },
+    "stripMiddle": {
+     "en": "Students Today. A Brighter Tomorrow.",
+     "lv": ""
+    },
+    "stripRight": {
+     "en": "RIGA, LATVIA | 2027",
+     "lv": "RĪGA, LATVIJA | 2027"
     }
    }
   },
