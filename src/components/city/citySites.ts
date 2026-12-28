@@ -73,10 +73,11 @@ export const CITY_SITES: Record<string, CitySite> = {
     route: 'riga',
     meta: SITE_META.riga,
     site: rigaSite,
-    // Riga 2027 first; then the three programmes (journey), programmes and venues, the Swedish 2026 journey,
-    // the opportunities, the categories and the ideas vote.
-    lead: ['riga-2027'],
-    home: ['experience', 'season-2026', 'opportunities', 'teams', 'vote'],
+    // The region choice and Riga's upcoming events first; then the programmes (journey), the categories, the ideas
+    // vote, the Swedish 2026 journey (labelled as having taken place in Sweden) and the opportunities. The older
+    // Riga 2027 and programme-card sections stay available in the Site CMS.
+    lead: ['regions', 'events'],
+    home: ['teams', 'vote', 'season-2026', 'opportunities', 'riga-2027', 'experience'],
     details: [],
   },
   // indiskbarnklubb.se — Indisk Barnklubb (IBK) Västerås: the vfi site under IBK's name, with its board and contact

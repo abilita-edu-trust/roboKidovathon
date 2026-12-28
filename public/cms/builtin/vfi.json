@@ -259,299 +259,523 @@
       "sv": ""
      },
      "href": ""
-    }
-   }
-  },
-  {
-   "id": "season-2026",
-   "type": "season-2026",
-   "visible": true,
-   "data": {
-    "eyebrow": {
-     "en": "COMPLETED · SWEDEN 2026",
-     "sv": "GENOMFÖRT · SVERIGE 2026"
     },
-    "title": {
-     "en": "The 2026 season",
-     "sv": "Säsongen 2026"
-    },
-    "intro": {
-     "en": "Three finals in two Swedish cities: RoboKidovation in Eskilstuna and Västerås, and the Future InnoHack Grand Finale at Mälardalen University.",
-     "sv": "Tre finaler i två svenska städer: RoboKidovation i Eskilstuna och Västerås, och Future InnoHacks stora final på Mälardalens universitet."
-    },
-    "galleryTitle": {
-     "en": "Highlights",
-     "sv": "Höjdpunkter"
-    },
-    "galleryEmpty": {
-     "en": "Approved photos and videos from the 2026 events will appear here.",
-     "sv": "Godkända bilder och filmer från evenemangen 2026 visas här."
-    },
-    "gallery": [
-     {
+    "cards": {
+     "past": {
+      "kicker": {
+       "en": "2026 · Our journey",
+       "sv": "2026 · Vår resa"
+      },
+      "chip": {
+       "en": "Completed",
+       "sv": "Genomfört"
+      },
       "title": {
-       "en": "",
-       "sv": ""
-      },
-      "caption": {
-       "en": "",
-       "sv": ""
-      },
-      "image": "",
-      "video": "",
-      "approved": false
-     }
-    ],
-    "watchVideo": {
-     "en": "Watch the video",
-     "sv": "Se filmen"
-    }
-   }
-  },
-  {
-   "id": "riga-2027",
-   "type": "riga-2027",
-   "visible": true,
-   "data": {
-    "eyebrow": {
-     "en": "NEXT · RIGA, LATVIA 2027",
-     "sv": "NÄSTA · RIGA, LETTLAND 2027"
-    },
-    "title": {
-     "en": "Riga Future Innovators 2027",
-     "sv": "Riga Future Innovators 2027"
-    },
-    "intro": {
-     "en": "The same three programmes, now for schools in Riga: a school-level RoboKidovation event at the International School of Riga, school workshops, and a University Grand Finale under discussion.",
-     "sv": "Samma tre program, nu för skolor i Riga: ett RoboKidovation-evenemang på skolnivå på International School of Riga, skolworkshoppar och en stor final på universitet som diskuteras."
-    },
-    "programmesTitle": {
-     "en": "Three programmes",
-     "sv": "Tre program"
-    },
-    "programmes": [
-     {
-      "id": "robo",
-      "status": {
-       "en": "Planned · 6 February 2027",
-       "sv": "Planerat · 6 februari 2027"
+       "en": "Three finals in Sweden",
+       "sv": "Tre finaler i Sverige"
       },
       "text": {
-       "en": "Robotics for school teams: workshops, then a school-level competition at the International School of Riga.",
-       "sv": "Robotik för skollag: workshoppar, sedan en tävling på skolnivå på International School of Riga."
+       "en": "Eskilstuna and Västerås · December 2026",
+       "sv": "Eskilstuna och Västerås · december 2026"
+      },
+      "cta": {
+       "label": {
+        "en": "Explore the 2026 journey",
+        "sv": "Utforska resan 2026"
+       },
+       "href": "/#season-2026"
+      },
+      "altCta": {
+       "label": {
+        "en": "",
+        "sv": ""
+       },
+       "href": ""
       }
      },
-     {
-      "id": "kid",
-      "status": {
-       "en": "Dates to be announced",
-       "sv": "Datum meddelas senare"
+     "next": {
+      "kicker": {
+       "en": "2027 · Upcoming events",
+       "sv": "2027 · Kommande evenemang"
+      },
+      "chip": {
+       "en": "Planned",
+       "sv": "Planerat"
+      },
+      "title": {
+       "en": "Riga, Latvia, then new Swedish dates",
+       "sv": "Riga i Lettland, sedan nya datum i Sverige"
       },
       "text": {
-       "en": "Children develop their own idea for a problem they care about.",
-       "sv": "Barn utvecklar en egen idé om ett problem de bryr sig om."
-      }
-     },
-     {
-      "id": "young",
-      "status": {
-       "en": "University Grand Finale under discussion",
-       "sv": "Stor final på universitet diskuteras"
+       "en": "Each event has its own date, venue and registration.",
+       "sv": "Varje evenemang har eget datum, egen plats och egen anmälan."
       },
-      "text": {
-       "en": "Students and young innovators solve real challenges with mentors.",
-       "sv": "Elever och unga innovatörer löser verkliga utmaningar med mentorer."
+      "cta": {
+       "label": {
+        "en": "See all upcoming events",
+        "sv": "Se alla kommande evenemang"
+       },
+       "href": "/#events"
+      },
+      "altCta": {
+       "label": {
+        "en": "Book a workshop",
+        "sv": "Boka en workshop"
+       },
+       "href": "/register?tab=workshop"
       }
      }
-    ],
-    "registerSchool": {
-     "en": "Register your school",
-     "sv": "Anmäl din skola"
-    },
-    "bookWorkshop": {
-     "en": "Book a school workshop",
-     "sv": "Boka en skolworkshop"
-    },
-    "partner": {
-     "en": "Partner, sponsor or mentor",
-     "sv": "Partner, sponsor eller mentor"
-    },
-    "visit": {
-     "en": "Visit Riga Future Innovators",
-     "sv": "Besök Riga Future Innovators"
     }
    }
   },
   {
-   "id": "opportunities",
-   "type": "opportunities",
+   "id": "regions",
+   "type": "regions",
    "visible": true,
    "data": {
     "eyebrow": {
-     "en": "GET INVOLVED · 2027",
-     "sv": "VAR MED · 2027"
+     "en": "Choose your region",
+     "sv": "Välj region"
     },
     "title": {
-     "en": "Opportunities",
-     "sv": "Möjligheter"
+     "en": "Where does your school take part?",
+     "sv": "Var deltar din skola?"
     },
-    "links": [
+    "intro": {
+     "en": "One platform for every Swedish city. Latvia has its own site, with its own registration and enquiries.",
+     "sv": "En plattform för alla svenska städer. Lettland har en egen webbplats, med egen anmälan och egna frågor."
+    },
+    "here": {
+     "en": "You are here",
+     "sv": "Du är här"
+    },
+    "cards": [
      {
-      "icon": "School",
+      "region": "sweden",
       "title": {
-       "en": "Schools",
-       "sv": "Skolor"
+       "en": "Sweden",
+       "sv": "Sverige"
       },
       "text": {
-       "en": "Book a robotics workshop or demo, then bring your teams to RoboKidovation.",
-       "sv": "Boka en robotworkshop eller demo och ta sedan med era lag till RoboKidovation."
+       "en": "Programmes, events, photos and results for every Swedish city, on this site.",
+       "sv": "Program, evenemang, bilder och resultat för alla svenska städer, på den här webbplatsen."
       },
-      "href": "/register?tab=workshop"
+      "places": [
+       {
+        "name": {
+         "en": "Västerås",
+         "sv": "Västerås"
+        },
+        "href": "/#season-2026"
+       },
+       {
+        "name": {
+         "en": "Eskilstuna",
+         "sv": "Eskilstuna"
+        },
+        "href": "/esk"
+       },
+       {
+        "name": {
+         "en": "Växjö",
+         "sv": "Växjö"
+        },
+        "href": "/vxo"
+       }
+      ],
+      "button": {
+       "label": {
+        "en": "Swedish events",
+        "sv": "Svenska evenemang"
+       },
+       "href": "/#events"
+      }
      },
      {
-      "icon": "GraduationCap",
+      "region": "latvia",
       "title": {
-       "en": "Universities",
-       "sv": "Universitet"
+       "en": "Latvia · Riga",
+       "sv": "Lettland · Riga"
       },
       "text": {
-       "en": "Host a final, bring student mentors or a research challenge.",
-       "sv": "Var värd för en final, bidra med studentmentorer eller en forskningsutmaning."
+       "en": "Riga Future Innovators 2027 has its own website in English and Latvian. Registrations stay separate.",
+       "sv": "Riga Future Innovators 2027 har en egen webbplats på engelska och lettiska. Anmälningarna hålls separata."
       },
-      "href": "/register?tab=partner"
-     },
-     {
-      "icon": "Handshake",
-      "title": {
-       "en": "Sponsors",
-       "sv": "Sponsorer"
-      },
-      "text": {
-       "en": "Support robotics kits for schools, prizes or an event day.",
-       "sv": "Stöd robotkit till skolor, priser eller en evenemangsdag."
-      },
-      "href": "/register?tab=partner"
-     },
-     {
-      "icon": "Lightbulb",
-      "title": {
-       "en": "Industry and mentors",
-       "sv": "Näringsliv och mentorer"
-      },
-      "text": {
-       "en": "Bring a real challenge for the InnoHack teams, or mentor them.",
-       "sv": "Bidra med en verklig utmaning till InnoHack-lagen, eller var mentor."
-      },
-      "href": "/register?tab=mentor"
+      "places": [
+       {
+        "name": {
+         "en": "Riga",
+         "sv": "Riga"
+        },
+        "href": ""
+       },
+       {
+        "name": {
+         "en": "International School of Riga",
+         "sv": "International School of Riga"
+        },
+        "href": ""
+       }
+      ],
+      "button": {
+       "label": {
+        "en": "Go to riga.iniac.se",
+        "sv": "Till riga.iniac.se"
+       },
+       "href": "/riga"
+      }
      }
     ]
    }
   },
   {
-   "id": "partners",
-   "type": "partners",
-   "visible": true,
-   "data": {
-    "logos": [
-     {
-      "name": "Indisk BarnKlubb (IBK) Västerås",
-      "logo": "/ibk logo.png",
-      "role": {
-       "en": "Co-host",
-       "sv": ""
-      },
-      "href": "https://iniac.se"
-     },
-     {
-      "name": "INIAC",
-      "logo": "/iniac logo.png",
-      "role": {
-       "en": "Programme & Pedagogy Partner",
-       "sv": ""
-      },
-      "href": "https://iniac.se"
-     },
-     {
-      "name": "SkillSkolan",
-      "logo": "/skillskolan logo.png",
-      "role": {
-       "en": "Education & Technology Partner",
-       "sv": ""
-      },
-      "href": "https://iniac.se"
-     },
-     {
-      "name": "Blix",
-      "logo": "/blix a thon logo.png",
-      "role": {
-       "en": "Robotics-Kit Partner",
-       "sv": ""
-      },
-      "href": "https://iniac.se"
-     },
-     {
-      "name": "ABF Västerås",
-      "logo": "/ibk-assets/abf.png",
-      "role": {
-       "en": "Venue Partner",
-       "sv": ""
-      },
-      "href": "https://iniac.se"
-     }
-    ]
-   }
-  },
-  {
-   "id": "meet-us",
-   "type": "meet-us",
+   "id": "events",
+   "type": "events",
    "visible": true,
    "data": {
     "eyebrow": {
-     "en": "Workshops & demos near you",
-     "sv": ""
+     "en": "What's next",
+     "sv": "På gång"
     },
     "title": {
-     "en": "Meet Us At",
+     "en": "Upcoming events",
+     "sv": "Kommande evenemang"
+    },
+    "intro": {
+     "en": "",
      "sv": ""
     },
-    "studentsLabel": {
-     "en": "Students Registered",
-     "sv": ""
+    "all": {
+     "en": "All",
+     "sv": "Alla"
     },
-    "schoolsLabel": {
-     "en": "Schools Registered",
-     "sv": ""
+    "empty": {
+     "en": "New dates are announced here.",
+     "sv": "Nya datum meddelas här."
     },
-    "ideasLabel": {
-     "en": "Ideas Submitted",
-     "sv": ""
+    "note": {
+     "en": "When a Swedish city confirms a date, it is added here with its own venue and registration.",
+     "sv": "När en svensk stad bekräftar ett datum läggs det till här, med egen plats och anmälan."
     },
-    "morning": {
-     "en": "Morning",
-     "sv": ""
+    "dateLabel": {
+     "en": "Date",
+     "sv": "Datum"
     },
-    "afternoon": {
-     "en": "Afternoon",
-     "sv": ""
+    "eventLabel": {
+     "en": "Event",
+     "sv": "Evenemang"
     },
-    "kinds": {
-     "demo": {
-      "en": "Demo",
-      "sv": ""
+    "placeLabel": {
+     "en": "Where",
+     "sv": "Var"
+    },
+    "statusLabel": {
+     "en": "Status",
+     "sv": "Status"
+    },
+    "allEvents": {
+     "label": {
+      "en": "All events",
+      "sv": "Alla evenemang"
      },
-     "workshop": {
-      "en": "Workshop",
-      "sv": ""
+     "href": "/events"
+    },
+    "items": [
+     {
+      "id": "ies-eskilstuna-2026",
+      "status": "completed",
+      "region": "sweden",
+      "isoDate": "2026-12-02",
+      "date": {
+       "en": "2 December 2026",
+       "sv": "2 december 2026"
+      },
+      "title": {
+       "en": "RoboKidovation Eskilstuna final",
+       "sv": "RoboKidovation, final i Eskilstuna"
+      },
+      "city": {
+       "en": "Eskilstuna",
+       "sv": "Eskilstuna"
+      },
+      "cityPage": "/esk",
+      "venue": {
+       "en": "IES Eskilstuna (Internationella Engelska Skolan)",
+       "sv": "IES Eskilstuna (Internationella Engelska Skolan)"
+      },
+      "robo": true,
+      "kid": false,
+      "young": false,
+      "summary": {
+       "en": "The RoboKidovation final for school teams in Eskilstuna.",
+       "sv": "RoboKidovation-finalen för skollag i Eskilstuna."
+      },
+      "links": [
+       {
+        "label": {
+         "en": "See the Eskilstuna ideas",
+         "sv": "Se idéerna från Eskilstuna"
+        },
+        "href": "/esk/ideas"
+       }
+      ],
+      "results": "",
+      "photos": [],
+      "videos": []
      },
-     "hackathon": {
-      "en": "Future InnoHack",
-      "sv": ""
+     {
+      "id": "misv-vasteras-2026",
+      "status": "completed",
+      "region": "sweden",
+      "isoDate": "2026-12-05",
+      "date": {
+       "en": "5 December 2026",
+       "sv": "5 december 2026"
+      },
+      "title": {
+       "en": "RoboKidovation Västerås final",
+       "sv": "RoboKidovation, final i Västerås"
+      },
+      "city": {
+       "en": "Västerås",
+       "sv": "Västerås"
+      },
+      "cityPage": "",
+      "venue": {
+       "en": "MISV (Mälardalen International School Västerås)",
+       "sv": "MISV (Mälardalen International School Västerås)"
+      },
+      "robo": true,
+      "kid": true,
+      "young": false,
+      "summary": {
+       "en": "The RoboKidovation final, with Build & Play and the Kid InnoHack kickoff.",
+       "sv": "RoboKidovation-finalen med Build & Play, och kickoff för Kid InnoHack."
+      },
+      "links": [
+       {
+        "label": {
+         "en": "See the ideas and final votes",
+         "sv": "Se idéerna och slutrösterna"
+        },
+        "href": "/ideas"
+       }
+      ],
+      "results": "",
+      "photos": [],
+      "videos": []
      },
-     "association": {
-      "en": "Association",
-      "sv": ""
+     {
+      "id": "mdu-grand-finale-2026",
+      "status": "completed",
+      "region": "sweden",
+      "isoDate": "2026-12-12",
+      "date": {
+       "en": "12 December 2026",
+       "sv": "12 december 2026"
+      },
+      "title": {
+       "en": "Future InnoHack Grand Finale",
+       "sv": "Future InnoHack, stora finalen"
+      },
+      "city": {
+       "en": "Västerås",
+       "sv": "Västerås"
+      },
+      "cityPage": "",
+      "venue": {
+       "en": "Mälardalen University (MDU)",
+       "sv": "Mälardalens universitet (MDU)"
+      },
+      "robo": false,
+      "kid": true,
+      "young": true,
+      "summary": {
+       "en": "The Grand Finale of Future InnoHack, for Kid InnoHack and Young InnoHack.",
+       "sv": "Future InnoHacks stora final, för Kid InnoHack och Young InnoHack."
+      },
+      "links": [
+       {
+        "label": {
+         "en": "See the ideas and final votes",
+         "sv": "Se idéerna och slutrösterna"
+        },
+        "href": "/ideas"
+       }
+      ],
+      "results": "sweden/vasteras",
+      "photos": [],
+      "videos": []
+     },
+     {
+      "id": "isr-riga-2027",
+      "status": "planned",
+      "region": "latvia",
+      "isoDate": "2027-02-06",
+      "date": {
+       "en": "6 February 2027",
+       "sv": "6 februari 2027"
+      },
+      "title": {
+       "en": "RoboKidovation Riga school-level event",
+       "sv": "RoboKidovation Riga, skolnivå"
+      },
+      "city": {
+       "en": "Riga",
+       "sv": "Riga"
+      },
+      "cityPage": "",
+      "venue": {
+       "en": "International School of Riga (ISR)",
+       "sv": "International School of Riga (ISR)"
+      },
+      "robo": true,
+      "kid": false,
+      "young": false,
+      "summary": {
+       "en": "Planned: school teams from Riga compete with the robots they build in the programme.",
+       "sv": "Planerat: skollag från Riga tävlar med robotarna de bygger i programmet."
+      },
+      "links": [
+       {
+        "label": {
+         "en": "Register your school",
+         "sv": "Anmäl din skola"
+        },
+        "href": "/riga/register?tab=competition"
+       }
+      ],
+      "results": "",
+      "photos": [],
+      "videos": []
+     },
+     {
+      "id": "riga-university-final-2027",
+      "status": "discussion",
+      "region": "latvia",
+      "isoDate": "",
+      "date": {
+       "en": "Date to be confirmed",
+       "sv": "Datum ej bestämt"
+      },
+      "title": {
+       "en": "University Grand Finale",
+       "sv": "Stora finalen på universitet"
+      },
+      "city": {
+       "en": "Riga",
+       "sv": "Riga"
+      },
+      "cityPage": "",
+      "venue": {
+       "en": "University in Riga · under discussion",
+       "sv": "Universitet i Riga · diskuteras"
+      },
+      "robo": false,
+      "kid": true,
+      "young": true,
+      "summary": {
+       "en": "A Grand Finale for Kid and Young InnoHack at a Riga university is under discussion. Universities that want to take part: talk to us.",
+       "sv": "En stor final för Kid och Young InnoHack på ett universitet i Riga diskuteras. Universitet som vill vara med: hör av er."
+      },
+      "links": [
+       {
+        "label": {
+         "en": "Talk to us as a university",
+         "sv": "Kontakta oss som universitet"
+        },
+        "href": "/riga/register?tab=partner"
+       }
+      ],
+      "results": "",
+      "photos": [],
+      "videos": []
+     },
+     {
+      "id": "riga-school-workshops-2027",
+      "status": "open",
+      "region": "latvia",
+      "isoDate": "",
+      "date": {
+       "en": "Bookable now",
+       "sv": "Bokningsbart nu"
+      },
+      "title": {
+       "en": "School workshops and demos in Riga",
+       "sv": "Skolworkshoppar och demo i Riga"
+      },
+      "city": {
+       "en": "Riga",
+       "sv": "Riga"
+      },
+      "cityPage": "",
+      "venue": {
+       "en": "At your school",
+       "sv": "På din skola"
+      },
+      "robo": true,
+      "kid": false,
+      "young": false,
+      "summary": {
+       "en": "Hands-on robotics workshops and demos that prepare school teams for RoboKidovation.",
+       "sv": "Praktiska robotworkshoppar och demo som förbereder skollag för RoboKidovation."
+      },
+      "links": [
+       {
+        "label": {
+         "en": "Book a workshop or demo",
+         "sv": "Boka workshop eller demo"
+        },
+        "href": "/riga/register?tab=workshop"
+       }
+      ],
+      "results": "",
+      "photos": [],
+      "videos": []
+     },
+     {
+      "id": "sweden-2027",
+      "status": "tba",
+      "region": "sweden",
+      "isoDate": "",
+      "date": {
+       "en": "2027",
+       "sv": "2027"
+      },
+      "title": {
+       "en": "Sweden 2027",
+       "sv": "Sverige 2027"
+      },
+      "city": {
+       "en": "Sweden",
+       "sv": "Sverige"
+      },
+      "cityPage": "",
+      "venue": {
+       "en": "Cities and venues to be announced",
+       "sv": "Städer och platser meddelas senare"
+      },
+      "robo": true,
+      "kid": true,
+      "young": true,
+      "summary": {
+       "en": "New Swedish dates are added here as soon as they are confirmed. Schools can book a workshop now.",
+       "sv": "Nya datum i Sverige läggs till här så snart de är bekräftade. Skolor kan boka en workshop redan nu."
+      },
+      "links": [
+       {
+        "label": {
+         "en": "Book a workshop",
+         "sv": "Boka en workshop"
+        },
+        "href": "/register?tab=workshop"
+       }
+      ],
+      "results": "",
+      "photos": [],
+      "videos": []
      }
-    }
+    ]
    }
   },
   {
@@ -2292,6 +2516,349 @@
    }
   },
   {
+   "id": "season-2026",
+   "type": "season-2026",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "OUR JOURNEY",
+     "sv": "VÅR RESA"
+    },
+    "title": {
+     "en": "Completed events",
+     "sv": "Genomförda evenemang"
+    },
+    "intro": {
+     "en": "Every season stays online, by year, country, city and venue, with photos, videos and results under each event.",
+     "sv": "Varje säsong finns kvar här, efter år, land, stad och plats, med bilder, filmer och resultat under varje evenemang."
+    },
+    "galleryTitle": {
+     "en": "Highlights",
+     "sv": "Höjdpunkter"
+    },
+    "galleryEmpty": {
+     "en": "Approved photos and videos from the 2026 events will appear here.",
+     "sv": "Godkända bilder och filmer från evenemangen 2026 visas här."
+    },
+    "gallery": [
+     {
+      "title": {
+       "en": "",
+       "sv": ""
+      },
+      "caption": {
+       "en": "",
+       "sv": ""
+      },
+      "image": "",
+      "video": "",
+      "approved": false
+     }
+    ],
+    "watchVideo": {
+     "en": "Watch the video",
+     "sv": "Se filmen"
+    },
+    "photosLabel": {
+     "en": "Photos",
+     "sv": "Bilder"
+    },
+    "videosLabel": {
+     "en": "Videos",
+     "sv": "Filmer"
+    },
+    "resultsLabel": {
+     "en": "Results",
+     "sv": "Resultat"
+    },
+    "cityPageLabel": {
+     "en": "{city} page",
+     "sv": "Sidan för {city}"
+    },
+    "first": {
+     "en": "1st",
+     "sv": "1:a"
+    },
+    "second": {
+     "en": "2nd",
+     "sv": "2:a"
+    },
+    "third": {
+     "en": "3rd",
+     "sv": "3:e"
+    },
+    "impactTitle": {
+     "en": "What the {year} season achieved",
+     "sv": "Det här blev säsongen {year}"
+    },
+    "impact": [
+     {
+      "year": "2026",
+      "label": {
+       "en": "Schools",
+       "sv": "Skolor"
+      },
+      "value": {
+       "en": "",
+       "sv": ""
+      }
+     },
+     {
+      "year": "2026",
+      "label": {
+       "en": "Teams",
+       "sv": "Lag"
+      },
+      "value": {
+       "en": "",
+       "sv": ""
+      }
+     },
+     {
+      "year": "2026",
+      "label": {
+       "en": "Pupils taking part",
+       "sv": "Deltagande elever"
+      },
+      "value": {
+       "en": "",
+       "sv": ""
+      }
+     },
+     {
+      "year": "2026",
+      "label": {
+       "en": "Ideas submitted",
+       "sv": "Inskickade idéer"
+      },
+      "value": {
+       "en": "",
+       "sv": ""
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "opportunities",
+   "type": "opportunities",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "GET INVOLVED · 2027",
+     "sv": "VAR MED · 2027"
+    },
+    "title": {
+     "en": "Opportunities",
+     "sv": "Möjligheter"
+    },
+    "links": [
+     {
+      "icon": "School",
+      "title": {
+       "en": "Schools",
+       "sv": "Skolor"
+      },
+      "text": {
+       "en": "Book a robotics workshop or demo, then bring your teams to RoboKidovation.",
+       "sv": "Boka en robotworkshop eller demo och ta sedan med era lag till RoboKidovation."
+      },
+      "href": "/register?tab=workshop"
+     },
+     {
+      "icon": "GraduationCap",
+      "title": {
+       "en": "Universities",
+       "sv": "Universitet"
+      },
+      "text": {
+       "en": "Host a final, bring student mentors or a research challenge.",
+       "sv": "Var värd för en final, bidra med studentmentorer eller en forskningsutmaning."
+      },
+      "href": "/register?tab=partner"
+     },
+     {
+      "icon": "Handshake",
+      "title": {
+       "en": "Sponsors",
+       "sv": "Sponsorer"
+      },
+      "text": {
+       "en": "Support robotics kits for schools, prizes or an event day.",
+       "sv": "Stöd robotkit till skolor, priser eller en evenemangsdag."
+      },
+      "href": "/register?tab=partner"
+     },
+     {
+      "icon": "Lightbulb",
+      "title": {
+       "en": "Industry and mentors",
+       "sv": "Näringsliv och mentorer"
+      },
+      "text": {
+       "en": "Bring a real challenge for the InnoHack teams, or mentor them.",
+       "sv": "Bidra med en verklig utmaning till InnoHack-lagen, eller var mentor."
+      },
+      "href": "/register?tab=mentor"
+     }
+    ]
+   }
+  },
+  {
+   "id": "volunteer",
+   "type": "volunteer",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "VOLUNTEERS // VÄSTERÅS 2026",
+     "sv": "VOLONTÄRER // VÄSTERÅS 2026"
+    },
+    "title": {
+     "en": "Volunteer with Västerås Future Innovators",
+     "sv": "Bli volontär hos Västerås Future Innovators"
+    },
+    "body": {
+     "en": "Help us run robotics finals, hackathons and school events across Västerås. Pick your role, your time and the events you want to support.",
+     "sv": "Hjälp oss att genomföra robotikfinaler, hackathons och skolevenemang i Västerås. Välj din roll, din tid och de evenemang du vill stötta."
+    },
+    "button": {
+     "label": {
+      "en": "REGISTER AS A VOLUNTEER",
+      "sv": "ANMÄL DIG SOM VOLONTÄR"
+     },
+     "href": "/register?tab=volunteer"
+    }
+   }
+  },
+  {
+   "id": "partners",
+   "type": "partners",
+   "visible": true,
+   "data": {
+    "logos": [
+     {
+      "name": "Indisk BarnKlubb (IBK) Västerås",
+      "logo": "/ibk logo.png",
+      "role": {
+       "en": "Co-host",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "INIAC",
+      "logo": "/iniac logo.png",
+      "role": {
+       "en": "Programme & Pedagogy Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "SkillSkolan",
+      "logo": "/skillskolan logo.png",
+      "role": {
+       "en": "Education & Technology Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "Blix",
+      "logo": "/blix a thon logo.png",
+      "role": {
+       "en": "Robotics-Kit Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     },
+     {
+      "name": "ABF Västerås",
+      "logo": "/ibk-assets/abf.png",
+      "role": {
+       "en": "Venue Partner",
+       "sv": ""
+      },
+      "href": "https://iniac.se"
+     }
+    ]
+   }
+  },
+  {
+   "id": "riga-2027",
+   "type": "riga-2027",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "NEXT · RIGA, LATVIA 2027",
+     "sv": "NÄSTA · RIGA, LETTLAND 2027"
+    },
+    "title": {
+     "en": "Riga Future Innovators 2027",
+     "sv": "Riga Future Innovators 2027"
+    },
+    "intro": {
+     "en": "The same three programmes, now for schools in Riga: a school-level RoboKidovation event at the International School of Riga, school workshops, and a University Grand Finale under discussion.",
+     "sv": "Samma tre program, nu för skolor i Riga: ett RoboKidovation-evenemang på skolnivå på International School of Riga, skolworkshoppar och en stor final på universitet som diskuteras."
+    },
+    "programmesTitle": {
+     "en": "Three programmes",
+     "sv": "Tre program"
+    },
+    "programmes": [
+     {
+      "id": "robo",
+      "status": {
+       "en": "Planned · 6 February 2027",
+       "sv": "Planerat · 6 februari 2027"
+      },
+      "text": {
+       "en": "Robotics for school teams: workshops, then a school-level competition at the International School of Riga.",
+       "sv": "Robotik för skollag: workshoppar, sedan en tävling på skolnivå på International School of Riga."
+      }
+     },
+     {
+      "id": "kid",
+      "status": {
+       "en": "Dates to be announced",
+       "sv": "Datum meddelas senare"
+      },
+      "text": {
+       "en": "Children develop their own idea for a problem they care about.",
+       "sv": "Barn utvecklar en egen idé om ett problem de bryr sig om."
+      }
+     },
+     {
+      "id": "young",
+      "status": {
+       "en": "University Grand Finale under discussion",
+       "sv": "Stor final på universitet diskuteras"
+      },
+      "text": {
+       "en": "Students and young innovators solve real challenges with mentors.",
+       "sv": "Elever och unga innovatörer löser verkliga utmaningar med mentorer."
+      }
+     }
+    ],
+    "registerSchool": {
+     "en": "Register your school",
+     "sv": "Anmäl din skola"
+    },
+    "bookWorkshop": {
+     "en": "Book a school workshop",
+     "sv": "Boka en skolworkshop"
+    },
+    "partner": {
+     "en": "Partner, sponsor or mentor",
+     "sv": "Partner, sponsor eller mentor"
+    },
+    "visit": {
+     "en": "Visit Riga Future Innovators",
+     "sv": "Besök Riga Future Innovators"
+    }
+   }
+  },
+  {
    "id": "experience",
    "type": "experience",
    "visible": true,
@@ -2672,6 +3239,59 @@
     "stripRight": {
      "en": "VÄSTERÅS | 5–12 DECEMBER 2026",
      "sv": ""
+    }
+   }
+  },
+  {
+   "id": "meet-us",
+   "type": "meet-us",
+   "visible": true,
+   "data": {
+    "eyebrow": {
+     "en": "Workshops & demos near you",
+     "sv": ""
+    },
+    "title": {
+     "en": "Meet Us At",
+     "sv": ""
+    },
+    "studentsLabel": {
+     "en": "Students Registered",
+     "sv": ""
+    },
+    "schoolsLabel": {
+     "en": "Schools Registered",
+     "sv": ""
+    },
+    "ideasLabel": {
+     "en": "Ideas Submitted",
+     "sv": ""
+    },
+    "morning": {
+     "en": "Morning",
+     "sv": ""
+    },
+    "afternoon": {
+     "en": "Afternoon",
+     "sv": ""
+    },
+    "kinds": {
+     "demo": {
+      "en": "Demo",
+      "sv": ""
+     },
+     "workshop": {
+      "en": "Workshop",
+      "sv": ""
+     },
+     "hackathon": {
+      "en": "Future InnoHack",
+      "sv": ""
+     },
+     "association": {
+      "en": "Association",
+      "sv": ""
+     }
     }
    }
   },
@@ -3589,32 +4209,6 @@
     "sv": "Talarna presenteras snart."
    },
    "people": []
-  },
-  {
-   "id": "volunteer",
-   "type": "volunteer",
-   "visible": true,
-   "data": {
-    "eyebrow": {
-     "en": "VOLUNTEERS // VÄSTERÅS 2026",
-     "sv": "VOLONTÄRER // VÄSTERÅS 2026"
-    },
-    "title": {
-     "en": "Volunteer with Västerås Future Innovators",
-     "sv": "Bli volontär hos Västerås Future Innovators"
-    },
-    "body": {
-     "en": "Help us run robotics finals, hackathons and school events across Västerås. Pick your role, your time and the events you want to support.",
-     "sv": "Hjälp oss att genomföra robotikfinaler, hackathons och skolevenemang i Västerås. Välj din roll, din tid och de evenemang du vill stötta."
-    },
-    "button": {
-     "label": {
-      "en": "REGISTER AS A VOLUNTEER",
-      "sv": "ANMÄL DIG SOM VOLONTÄR"
-     },
-     "href": "/register?tab=volunteer"
-    }
-   }
   },
   {
    "id": "read-more",

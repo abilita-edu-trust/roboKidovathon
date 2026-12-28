@@ -12,8 +12,9 @@ export const tri = (en: string, sv: string, lv: string): Bi => ({ en, sv, lv });
 
 export type NetworkSite = 'vfi' | 'riga';
 export type Region = 'sweden' | 'latvia';
-/** completed: took place · planned: announced by the organisers · discussion: not decided · open: running now. */
-export type EventStatus = 'completed' | 'planned' | 'discussion' | 'open';
+/** completed: took place · planned: announced by the organisers · discussion: not decided · open: running now ·
+ *  tba: dates and venues to be announced. */
+export type EventStatus = 'completed' | 'planned' | 'discussion' | 'open' | 'tba';
 export type ProgrammeId = 'robo' | 'kid' | 'young';
 
 export interface NetworkLink {
@@ -70,6 +71,7 @@ export const STATUS_LABELS: Record<EventStatus, Bi> = {
   planned: tri('Planned', 'Planerat', 'Plānots'),
   discussion: tri('Under discussion', 'Diskuteras', 'Tiek apspriests'),
   open: tri('Open now', 'Öppet nu', 'Atvērts tagad'),
+  tba: tri('To be announced', 'Meddelas senare', 'Tiks paziņots'),
 };
 
 const SWEDEN = tri('Took place in Sweden', 'Genomfört i Sverige', 'Notika Zviedrijā');

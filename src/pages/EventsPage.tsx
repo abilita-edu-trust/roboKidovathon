@@ -6,7 +6,8 @@ import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { UPCOMING_EVENTS } from '../data/roboData';
 import { useT } from '../content/useT';
 import { useSite } from '../context/SiteContext';
-import { eventsFor, networkSiteOf, tri, REGIONS, type Region } from '../content/network';
+import { networkSiteOf, tri, REGIONS, type Region } from '../content/network';
+import { isUpcoming, useSiteEvents } from '../content/events';
 import { NetworkEventCard } from '../components/network/NetworkSections';
 
 interface EventsPageProps {
@@ -61,8 +62,16 @@ export const EventsPage: React.FC<EventsPageProps> = ({ onNavigateHome, go }) =>
   const [when, setWhen] = useState<When>('all');
   const [region, setRegion] = useState<Region | 'all'>('all');
   // Upcoming first: the next events matter most for outreach; then the completed ones.
-  const list = eventsFor({ region, when });
-  const ordered = [...list.filter((e) => e.status !== 'completed'), ...list.filter((e) => e.status === 'completed')];
+  // One list for both sites, edited in vfi's Site CMS (content/events.ts).
+  // Riga lists its own upcoming events and the completed ones in Sweden (as its home page does), never Swedish
+  // events still to come: those register on vfi.
+  const list = useSiteEvents().filter(
+    (e) =>
+      (!onRiga || e.region === 'latvia' || !isUpcoming(e)) &&
+      (region === 'all' || e.region === region) &&
+      (when === 'all' || (when === 'completed' ? !isUpcoming(e) : isUpcoming(e))),
+  );
+  const ordered = [...list.filter(isUpcoming), ...list.filter((e) => !isUpcoming(e))];
 
   return (
     <div className="w-full min-h-screen bg-white text-[#0A1930] pt-28 pb-24 px-3 sm:px-6">
