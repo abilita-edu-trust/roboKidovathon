@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useInView } from 'framer-motion';
 import { CalendarClock, MapPin, School } from 'lucide-react';
 import { supabase } from '../lib/supabase';
+import { fetchApprovedIdeas } from '../lib/ideasService';
 import { useT } from '../content/useT';
 import { useSite } from '../context/SiteContext';
 import type { MeetUsData } from '../content/sections/live';
@@ -167,10 +168,11 @@ export const CollaboratorsMarquee: React.FC<CollaboratorsMarqueeProps> = ({ data
     let cancelled = false;
 
     (async () => {
-      const [schoolsRes, statsRes, ideasRes] = await Promise.all([
+      // Ideas are counted from the public list (published ideas): visitors can't read the ideas table itself.
+      const [schoolsRes, statsRes, ideas] = await Promise.all([
         supabase.from('approved_schools').select('*'),
         supabase.from('registration_stats').select('*'),
-        supabase.from('idea_submissions').select('id', { count: 'exact', head: true }),
+        fetchApprovedIdeas(),
       ]);
 
       if (cancelled) return;
@@ -185,12 +187,7 @@ export const CollaboratorsMarquee: React.FC<CollaboratorsMarqueeProps> = ({ data
         setStats(statsRes.data[0] as RegistrationStats);
       }
 
-      if (ideasRes && typeof ideasRes.count === 'number') {
-        setIdeasCount(ideasRes.count);
-      } else {
-        // Fallback default if empty
-        setIdeasCount(12);
-      }
+      setIdeasCount(ideas.length);
 
       setLoaded(true);
     })();
@@ -202,7 +199,6 @@ export const CollaboratorsMarquee: React.FC<CollaboratorsMarqueeProps> = ({ data
 
   const schoolsCount = stats?.schools_count ?? 0;
   const studentsCount = stats?.students_count ?? 0;
-  const displayIdeasCount = ideasCount > 0 ? ideasCount : 12;
   // The counts are for all cities, so a site that lists only its own city's bookings leaves them out.
   const showCounts = !meetUsCity;
   const hasContent = schools.length > 0 || (showCounts && (schoolsCount > 0 || studentsCount > 0));
@@ -244,7 +240,7 @@ export const CollaboratorsMarquee: React.FC<CollaboratorsMarqueeProps> = ({ data
         </div>
       ) : null}
 
-      {showCounts && (schoolsCount > 0 || studentsCount > 0 || displayIdeasCount > 0) && (
+      {showCounts && (schoolsCount > 0 || studentsCount > 0 || ideasCount > 0) && (
         <>
           <div className="border-t border-slate-200" />
           <div className="flex justify-center">
@@ -261,12 +257,14 @@ export const CollaboratorsMarquee: React.FC<CollaboratorsMarqueeProps> = ({ data
                 inView={isInView}
                 accentClass="text-[#0A1930]"
               />
-              <CountUpStat
-                target={displayIdeasCount}
-                label={t(data.ideasLabel)}
-                inView={isInView}
-                accentClass="text-emerald-600"
-              />
+              {ideasCount > 0 && (
+                <CountUpStat
+                  target={ideasCount}
+                  label={t(data.ideasLabel)}
+                  inView={isInView}
+                  accentClass="text-emerald-600"
+                />
+              )}
             </div>
           </div>
         </>
