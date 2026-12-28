@@ -40,6 +40,21 @@ describe('the CMS event list', () => {
     expect(b.title).toEqual({ en: 'Riga edited', sv: riga.title.sv, lv: 'Rīga labota' });
   });
 
+  it('keeps the built-in Latvian and Swedish button texts of a saved event, matched by address', () => {
+    const riga = DEFAULT_EVENTS.find((e) => e.id === 'riga-university-final-2027')!;
+    const misv = DEFAULT_EVENTS.find((e) => e.id === 'misv-vasteras-2026')!;
+    const saved = [
+      { ...misv, links: [{ label: { en: misv.links[0].label.en, sv: 'Se idéerna' }, href: misv.links[0].href }, { label: { en: 'New', sv: 'Ny' }, href: '/new' }] },
+      { ...riga, links: [{ label: { en: riga.links[0].label.en, lv: riga.links[0].label.lv }, href: riga.links[0].href }] },
+    ];
+    const [a, b] = eventsFromSaved(JSON.parse(JSON.stringify(saved)));
+    expect(a.links[0].label).toEqual({ en: misv.links[0].label.en, sv: 'Se idéerna', lv: misv.links[0].label.lv });
+    expect(a.links[0].label.lv).toBeTruthy();
+    expect(a.links[1].label).toEqual({ en: 'New', sv: 'Ny', lv: '' });
+    expect(b.links[0].label.sv).toBe('Kontakta oss som universitet');
+    expect(b.links[0].label.lv).toBe('Sazināties kā universitātei');
+  });
+
   it('accepts a new event the built-in list does not know, and only shows approved photos and valid videos', () => {
     const [e] = siteEvents(
       eventsFromSaved([
