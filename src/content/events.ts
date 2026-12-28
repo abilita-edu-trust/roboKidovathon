@@ -121,14 +121,24 @@ export const DEFAULT_EVENTS: CmsEvent[] = [...NETWORK_EVENTS.map(fromNetwork), S
 /**
  * A saved list laid over the built-in item shape (missing fields filled, wrong types ignored). A saved event
  * with a built-in id is laid over that built-in event, so a language the CMS does not edit on vfi (Latvian
- * for Swedish events, Swedish for Riga events) keeps its built-in text.
+ * for Swedish events, Swedish for Riga events) keeps its built-in text; its buttons too, matched by address.
  */
 export const eventsFromSaved = (saved: unknown): CmsEvent[] => {
   if (!Array.isArray(saved)) return DEFAULT_EVENTS;
   const builtIn = new Map(DEFAULT_EVENTS.map((e) => [e.id, e]));
   return mergeData<CmsEvent[]>(DEFAULT_EVENTS, saved).map((e, i) => {
     const base = builtIn.get(e.id);
-    return base ? mergeData<CmsEvent>(base, saved[i]) : e;
+    if (!base) return e;
+    const merged = mergeData<CmsEvent>(base, saved[i]);
+    const savedLinks: unknown[] = Array.isArray((saved[i] as { links?: unknown })?.links) ? (saved[i] as { links: unknown[] }).links : [];
+    return {
+      ...merged,
+      links: merged.links.map((l, j) => {
+        const same = base.links.find((b) => b.href === l.href);
+        const label = (savedLinks[j] as { label?: unknown } | undefined)?.label;
+        return same ? { ...l, label: mergeData<Bi>(same.label, label) } : l;
+      }),
+    };
   });
 };
 
