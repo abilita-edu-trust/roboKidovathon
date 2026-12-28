@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
   location: { origin: 'https://vfi.iniac.se', hostname: 'localhost', pathname: '/', search: '', hash: '' },
 };
 const { DEFAULT_EVENTS, eventsFromSaved, isUpcoming, siteEvents, youtubeId } = await import('./events');
+const { pick } = await import('./core');
 
 describe('the CMS event list', () => {
   it('reads the common YouTube address forms and rejects anything else', () => {
@@ -71,6 +72,30 @@ describe('the CMS event list', () => {
     expect(e.status).toBe('tba');
     expect(e.site).toBe('riga');
     expect(isUpcoming(e)).toBe(true);
+  });
+
+  it('shows a new Riga event added in the CMS in Latvian and English', () => {
+    const [e] = siteEvents(
+      eventsFromSaved([
+        {
+          id: '',
+          status: 'planned',
+          region: 'latvia',
+          isoDate: '2027-04-10',
+          title: { en: 'Daugavpils workshop day', lv: 'Daugavpils darbnīcu diena' },
+          city: { en: 'Daugavpils', lv: 'Daugavpils' },
+          venue: { en: 'City library', lv: 'Pilsētas bibliotēka' },
+          photos: [{ image: 'https://example.com/a.jpg', title: { en: 'Teams', lv: 'Komandas' }, caption: { en: '', lv: '' }, approved: true }],
+          videos: [{ title: { en: 'Highlights', lv: 'Spilgtākie brīži' }, youtube: 'https://youtu.be/dQw4w9WgXcQ' }],
+        },
+      ]),
+    );
+    expect(e.site).toBe('riga');
+    expect(pick(e.title, 'lv')).toBe('Daugavpils darbnīcu diena');
+    expect(pick(e.title, 'en')).toBe('Daugavpils workshop day');
+    expect(pick(e.venue, 'lv')).toBe('Pilsētas bibliotēka');
+    expect(pick(e.photos[0].title, 'lv')).toBe('Komandas');
+    expect(pick(e.videos[0].title, 'lv')).toBe('Spilgtākie brīži');
   });
 
   it('lists undated events last', () => {
