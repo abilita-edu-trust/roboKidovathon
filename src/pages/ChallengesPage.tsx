@@ -83,7 +83,7 @@ export const ChallengesPage: React.FC<ChallengesPageProps> = ({
           </h1>
 
           <p className="mt-4 text-sm sm:text-base text-slate-600 font-light max-w-2xl leading-relaxed">
-            Standardized Swedish school arena regulations. Junior and Senior share the official 244 × 122 cm (8 × 4 ft) ball-transfer court in head-to-head 3-minute heats. Build & Play (preschool–grade 2) is a free parent-and-child activity, not a competition.
+            Junior and Senior play head-to-head 3-minute heats on a 244 × 122 cm (8 × 4 ft) arena. Junior scores ball transfers and Senior scores cup placements. Build & Play (preschool–grade 2) is a free activity for parents and children.
           </p>
           </div>
 
@@ -235,6 +235,14 @@ export const ChallengesPage: React.FC<ChallengesPageProps> = ({
                           </ul>
                         </div>
 
+                        <div className="space-y-2 border-t border-slate-100 pt-4 text-sm">
+                          <h3 className="font-headline font-black uppercase text-[#0A1930]">Scoring and tie-breaks</h3>
+                          <p>{cat.scoring}</p>
+                          <ol className="list-decimal space-y-1 pl-5">
+                            {cat.tieBreak.map((rule) => <li key={rule}>{rule}</li>)}
+                          </ol>
+                        </div>
+
                         {/* Judging Weights */}
                         <div className="space-y-3 pt-4 border-t border-slate-100">
                           <h3 className="font-headline font-black text-sm uppercase tracking-wider text-[#0A1930]">
@@ -366,7 +374,7 @@ export const ChallengesPage: React.FC<ChallengesPageProps> = ({
               <li>Students may not step into the arena or physically interact with game balls.</li>
               <li>If a machine is disabled, the referee may permit one controlled reset to the start box without stopping the match timer.</li>
               <li>Robots may push or redirect balls, but cannot permanently trap or enclose them.</li>
-              <li>A ball scores when it has completely crossed the central barrier line into the opponent half.</li>
+              <li>In Junior, a ball scores when it has completely crossed the central barrier line into the opponent’s half.</li>
             </ol>
           </div>
 
